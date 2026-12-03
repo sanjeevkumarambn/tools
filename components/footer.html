@@ -1,98 +1,59 @@
 <style>
-    .footer-locked-wrapper {
-        background-color: #f8f8ff!important;
-        padding: 25px 0!important;
-        font-family: 'Lora', serif !important;
-        width: 100% !important;
-    }
-    .row-settings.footer-flex {
-        display: flex !important;
-        justify-content: space-between !important;
-        align-items: flex-start !important;
-    }
-    .footer-about-box { width: 50% !important; }
-    .footer-about-box img { 
-        height: auto !important; 
-        width: 313px !important; 
-        margin-bottom: 10px !important; 
-    }
-    .footer-about-box .about-heading { 
-        font-size: 35px !important; 
-        font-weight: bold !important; 
-        text-transform: uppercase !important; 
-        margin-bottom: 5px !important; 
-        letter-spacing: 1px !important; 
-    }
-    .footer-about-box p { 
-        font-size: 15px !important; 
-        line-height: 1.6 !important; 
-        color: #333333 !important; 
-        margin-bottom: 10px !important; 
-    }
-    .footer-copyright-text { 
-        font-size: 15px !important; 
-        color: #333333 !important; 
-    }
-    .footer-links-grid { 
-        width: 50% !important; 
-        display: flex !important; 
-        justify-content: space-between !important; 
-    }
-    .footer-link-col h3 { 
-        font-style: italic !important; 
-        font-weight: bold !important; 
-        font-size: 28px !important; 
-        margin-bottom: 10px !important; 
-    }
-    .footer-link-col a { 
-        display: block !important; 
-        color: #00079e !important; 
-        font-style: italic !important; 
-        font-size: 18px !important; 
-        line-height: 2em !important; 
-    }
-    .footer-link-col a:hover { color: #333333 !important; }
-    @media (max-width: 768px) {
-        .row-settings.footer-flex { flex-direction: column !important; text-align: center !important; }
-        .footer-about-box, .footer-links-grid { width: 100% !important; }
-        .footer-about-box img { margin: 0 auto 10px auto !important; display: block !important; }
-        .footer-links-grid { flex-direction: column !important; gap: 20px !important; margin-top: 20px !important; }
-    }
-</style>
+.footer-locked-wrapper{background-color:#f8f8ff!important;padding:25px 0!important;font-family:'Lora',serif!important;width:100%!important;}
 
-<footer class="footer-locked-wrapper">
-    <div class="row-settings footer-flex">
-        <div class="footer-about-box">
-            <img src="https://tools.rojgarsangam.in/images/rojgar-sangam-logo.png" 
-                 alt="Rojgar Sangam"
-                 width="313" height="115">
-            <div class="about-heading">TOOLS ROJGAR SANGAM</div>
-            <p>Rojgar Sangam Tools Runs as a Free Digital Utility Platform Built for PDF Work, Image Editing, Open to Use from Any Device without Any Sign-up.</p>
-        </div>
-        <div class="footer-links-grid">
-            <div class="footer-link-col">
-                <h3>Know Company</h3>
-                <a href="https://tools.rojgarsangam.in/legal/about-us">About Us ↙</a>
-                <a href="https://tools.rojgarsangam.in/legal/contact-us">Contact Us ↙</a>
-                <a href="https://rojgarsangam.in/">Official Website ↗</a>
-            </div>
-            <div class="footer-link-col">
-                <h3>Policies</h3>
-                <a href="https://tools.rojgarsangam.in/legal/privacy-policy">Privacy Policy ↙</a>
-                <a href="https://tools.rojgarsangam.in/legal/terms-and-conditions">Terms of Use ↙</a>
-                <a href="https://tools.rojgarsangam.in/legal/disclaimer">Disclaimer ↙</a>
-            </div>
-            <div class="footer-link-col">
-                <h3>Follow us</h3>
-                <a href="https://twitter.com/RojgarSangam">Twitter ↗</a>
-                <a href="https://www.whatsapp.com/channel/0029VaAiVAIKwqSJx6uXtM3L">WhatsApp ↗</a>
-                <a href="https://t.me/rojgarsangamin">Telegram ↗</a>
-                <a href="https://aratt.ai/@rojgarsangam">Arattai ↗</a>
-                <a href="https://mastodon.social/@rojgarsangam">Mastodon ↗</a>
-            </div>
-        </div>
-    </div>
-    <div class="row-settings footer-flex">
-        <div class="footer-copyright-text">Copyright © 2017 – 2026 All Rights Reserved. <a href="https://rojgarsangam.in" target="_blank" class="nav-link" style="font-weight: bold;">RojgarSangam.in</a></div>
-    </div>
-</footer>
+.row-settings.footer-flex{display:flex!important;justify-content:space-between!important;align-items:flex-start!important;}
+
+.footer-about-box{width:50%!important;}
+
+.footer-about-box img{height:auto!important;width:313px!important;margin-bottom:10px!important;}
+
+.footer-about-box .about-heading{font-size:35px!important;font-weight:bold!important;text-transform:uppercase!important;margin-bottom:5px!important;letter-spacing:1px!important;}
+
+.footer-about-box p{font-size:15px!important;line-height:1.7!important;color:#333333!important;margin-bottom:10px!important;}
+
+.footer-copyright-text{font-size:15px!important;color:#333333!important;}
+
+.footer-links-grid{width:50%!important;display:flex!important;justify-content:space-between!important;}
+
+.footer-link-col h3{font-style:normal!important;font-weight:bold!important;font-size:26px!important;margin-bottom:10px!important;}
+
+.footer-link-col a{display:block!important;color:#00079e!important;font-style:normal!important;font-size:18px!important;line-height:2em!important;}
+
+.footer-link-col a:hover{color:#333333!important;}
+
+@media (max-width:768px){.row-settings.footer-flex{flex-direction:column!important;text-align:center!important;}.footer-about-box,.footer-links-grid{width:100%!important;}.footer-about-box img{margin:0 auto 10px auto!important;display:block!important;}.footer-links-grid{flex-direction:column!important;gap:20px!important;margin-top:20px!important;}}
+</style>
+<div class="footer-locked-wrapper">
+<div class="row-settings footer-flex">
+<div class="footer-about-box">
+<img src="/images/rojgar-sangam-logo.png" alt="Rojgar Sangam" width="313" height="115">
+<div class="about-heading">Rojgar Sangam Tools</div>
+<p>Rojgar Sangam Tools एक फ्री वेबसाइट है। यहाँ PDF और फोटो के सभी काम किसी भी मोबाइल या कंप्यूटर पर बिना साइन-अप के हो जाते हैं।</p>
+</div>
+<div class="footer-links-grid">
+<div class="footer-link-col">
+<h3>जानकारी</h3>
+<a href="/legal/about-us">About Us ↙</a>
+<a href="/legal/contact-us">Contact Us ↙</a>
+<a href="https://rojgarsangam.in/">मुख्य वेबसाइट ↗</a>
+</div>
+<div class="footer-link-col">
+<h3>पॉलिसी</h3>
+<a href="/legal/privacy-policy">Privacy Policy ↙</a>
+<a href="/legal/terms-and-conditions">Terms and Conditions ↙</a>
+<a href="/legal/disclaimer">Disclaimer ↙</a>
+</div>
+<div class="footer-link-col">
+<h3>सोशल मीडिया</h3>
+<a href="https://twitter.com/RojgarSangam">Twitter ↗</a>
+<a href="https://www.whatsapp.com/channel/0029VaAiVAIKwqSJx6uXtM3L">WhatsApp ↗</a>
+<a href="https://t.me/rojgarsangamin">Telegram ↗</a>
+<a href="https://aratt.ai/@rojgarsangam">Arattai ↗</a>
+<a href="https://mastodon.social/@rojgarsangam">Mastodon ↗</a>
+</div>
+</div>
+</div>
+<div class="row-settings footer-flex">
+<div class="footer-copyright-text">Copyright © 2017 – <span id="footer-year">2026</span> सभी अधिकार सुरक्षित। <a href="https://rojgarsangam.in" target="_blank" rel="noopener" class="nav-link" style="font-weight:bold;">RojgarSangam.in</a></div>
+</div>
+</div>
