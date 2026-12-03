@@ -1,52 +1,46 @@
 # Rojgar Sangam Tools
 
-Free online PDF and image tools built for students and government job seekers across India. All tools are browser-based — no file upload to any server, no signup required.
+भारत के छात्रों और सरकारी नौकरी की तैयारी करने वालों के लिए फ्री ऑनलाइन PDF और फोटो Tools। सभी Tools ब्राउज़र में चलते हैं। साइन-अप की ज़रूरत नहीं पड़ती और फ़ाइल किसी सर्वर पर अपलोड नहीं होती।
 
-**Live Website:** [tools.rojgarsangam.in](https://tools.rojgarsangam.in)
+**वेबसाइट:** [tools.rojgarsangam.in](https://tools.rojgarsangam.in)
 
 ---
 
-## Available Tools
+## Tools
 
 ### PDF Tools
-- **Merge PDF** — Combine multiple PDF files into one
-- **Split PDF** — Extract pages from a PDF
-- **Compress PDF** — Reduce PDF file size
-- **Word to PDF** — Convert DOC/DOCX to PDF
-- **JPG to PDF** — Convert images to PDF
-- **PDF to JPG** — Extract images from PDF
+- **Merge PDF** — कई PDF फ़ाइलों को एक PDF में जोड़ें
+- **Split PDF** — PDF के चुने हुए पेज अलग निकालें
+- **Compress PDF** — PDF का साइज़ घटाएँ
+- **Word to PDF** — DOC और DOCX फ़ाइल को PDF में बदलें
+- **JPG to PDF** — JPG, PNG और WebP फोटो को PDF में बदलें
+- **PDF to JPG** — PDF के हर पेज को JPG, PNG या WebP फोटो में बदलें
 
 ### Photo Tools
-- **Image Resizer** — Resize images to exact pixel and KB size
-- **Remove Background** — Remove image background automatically
-- **Age Calculator** — Calculate exact age from date of birth
-- **Name & DOB on Photo** — Add name and date of birth on passport photo
-- **Photo Signature Joiner** — Combine passport photo and signature
-- **CGPA to Percentage** — Convert CGPA to percentage for job forms
+- **Image Resizer** — फोटो को तय पिक्सल और KB साइज़ में बदलें
+- **Remove Background** — फोटो का बैकग्राउंड अपने आप हटाएँ
+- **Age Calculator** — जन्मतिथि से किसी भी तारीख पर सही उम्र निकालें
+- **Name and DOB on Photo** — फोटो पर नाम और जन्मतिथि लिखें
+- **Photo and Signature Joiner** — फोटो और सिग्नेचर को एक फ़ाइल में जोड़ें
+- **Percentage and CGPA Converter** — CGPA, SGPA और Percentage एक-दूसरे में बदलें
 
 ---
 
 ## Tech Stack
 
-- HTML, CSS, JavaScript — no frameworks
-- Hosted on GitHub Pages + Cloudflare CDN
-- PDF processing: PDF-Lib, PDF.js
-- Image processing: Canvas API
-- No backend, no database, no server
+- HTML, CSS और JavaScript, कोई Framework नहीं
+- Static होस्टिंग, GitHub Repo से Deploy
+- PDF के लिए PDF-Lib, PDF.js, jsPDF और JSZip
+- Word फ़ाइल के लिए Mammoth
+- फोटो के लिए Canvas API, Cropper.js और Transformers.js (Remove Background)
+- कोई Backend नहीं, कोई Database नहीं, कोई Server नहीं
 
 ---
 
 ## Privacy
 
-All file processing happens entirely inside the user's browser. No file is ever uploaded to any server. No personal data is stored.
+हर Tool फ़ाइल को यूज़र के ब्राउज़र में ही प्रोसेस करता है। कोई फ़ाइल किसी सर्वर पर अपलोड नहीं होती। साइट यूज़र का कोई निजी डेटा सेव नहीं करती। Remove Background पहली बार चलाने पर ब्राउज़र में AI मॉडल डाउनलोड करता है, पर फोटो अपलोड नहीं करता।
 
 ---
 
-## Blog
-
-Step-by-step guides for document preparation for government job applications.
-[tools.rojgarsangam.in/blog](https://tools.rojgarsangam.in/blog)
-
----
-
-Built by [Sanjeev Kumar](https://rojgarsangam.in/about-us/) — Uttar Pradesh, India.
+[Sanjeev Kumar](https://rojgarsangam.in/about-us/) ने इसे बनाया है, उत्तर प्रदेश, भारत।
