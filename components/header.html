@@ -1,59 +1,42 @@
 <style>
-   .header-content-flex {
-      display: flex !important;
-      flex-direction: row !important;
-      justify-content: space-between !important;
-      align-items: center !important;
-      max-width: 95% !important;
-      width: 1080px !important;
-      height: 90px !important;
-    }
-    .nav-group-right {
-        display: flex!important;
-        align-items: center!important;
-    }
-    .nav-links-desktop {
-        display: flex!important;
-        align-items: center!important;
-    }
-    .header-logo-img {
-        height: auto !important;
-        max-width: 100% !important;
-        width: 140px !important;
-    }
-    @media (max-width: 768px) {
-        .nav-links-desktop {
-            display: none!important;
-        }
-        .header-content-flex {
-            flex-direction: row !important;
-            text-align: left !important;
-        }
-    }
+.header-content-flex{display:flex!important;flex-direction:row!important;justify-content:space-between!important;align-items:center!important;position:static!important;max-width:95%!important;width:1080px!important;height:90px!important;}
+
+.header-logo-link{display:flex;align-items:center;text-decoration:none;}
+
+.header-logo-img{height:auto!important;max-width:100%!important;width:140px!important;}
+
+.nav-group-right{display:flex!important;align-items:center!important;}
+
+.nav-links{display:flex!important;align-items:baseline!important;}
+
+.nav-links .nav-link{margin-left:15px!important;font-weight:bold!important;}
+
+.header-brand-btn{margin-left:35px!important;white-space:nowrap;}
+
+.nav-toggle-input{position:absolute;opacity:0;width:0;height:0;pointer-events:none;}
+
+.nav-toggle-btn{display:none;width:42px;height:38px;margin-left:10px;flex-direction:column;justify-content:center;align-items:center;gap:4px;background:#eff6ef;border:2px solid #667799;border-radius:10px;cursor:pointer;}
+
+.nav-toggle-btn span{display:block;width:20px;height:2px;background:#333333;border-radius:2px;}
+
+.nav-toggle-btn:hover{background:#fdece5;}
+
+.nav-toggle-input:focus-visible~.nav-toggle-btn{outline:2px solid #00079e;outline-offset:2px;}
+
+@media (max-width:768px){.header-logo-img{width:110px!important;}.nav-toggle-btn{display:flex;}.header-brand-btn{margin-left:0!important;padding:6px 12px!important;font-size:11px!important;}.nav-links{display:none!important;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch!important;background:#ffffff;padding:8px 15px;border-bottom:1px solid rgba(0,0,0,0.06);box-shadow:0 12px 24px rgba(0,0,0,0.08);z-index:1001;}.nav-links .nav-link{margin-left:0!important;padding:12px 4px;border-bottom:1px solid #f0f0f0;}.nav-links .nav-link:last-child{border-bottom:none;}.nav-toggle-input:checked~.nav-links{display:flex!important;}}
 </style>
 <div class="row-settings header-content-flex">
-    <a href="https://tools.rojgarsangam.in" 
-       aria-label="Home - Rojgar Sangam Tools"
-       style="display: flex; align-items: center; text-decoration: none;">
-        <img src="https://tools.rojgarsangam.in/images/rojgar-sangam-logo.png"
-           class="header-logo-img"
-           alt="Rojgar Sangam"
-           width="313" height="115">
-    </a>
-    <div class="nav-group-right">
-        <nav class="nav-links-desktop">
-            <a href="https://tools.rojgarsangam.in" 
-               aria-label="Home - Rojgar Sangam Tools"
-               class="nav-link" style="margin-left: 15px !important; font-weight: bold !important; color: #333333 !important;">HOME</a>
-            <a href="https://tools.rojgarsangam.in#pdf-tools" class="nav-link" style="margin-left: 15px !important; font-weight: bold !important;">PDF TOOLS</a>
-            <a href="https://tools.rojgarsangam.in/#photo-tools" class="nav-link" style="margin-left: 15px !important; font-weight: bold !important;">PHOTO TOOLS</a>
-            <a href="https://tools.rojgarsangam.in/legal/about-us" class="nav-link" style="margin-left: 15px !important; font-weight: bold !important;">ABOUT US</a>
-            <a href="https://tools.rojgarsangam.in/#blog-section" class="nav-link" style="margin-left: 15px !important; font-weight: bold !important;">BLOG</a>
-        </nav>
-        <a href="https://rojgarsangam.in/about-us/" 
-           aria-label="Visit Rojgar Sangam Main Website"
-           class="btn-brand" style="margin-left: 35px !important; white-space: nowrap;">
-            ROJGAR SANGAM ↗
-        </a>
-    </div>
+<a href="/" aria-label="होम - Rojgar Sangam Tools" class="header-logo-link"><img src="/images/rojgar-sangam-logo.png" class="header-logo-img" alt="Rojgar Sangam" width="313" height="115"></a>
+<div class="nav-group-right">
+<input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="मेन्यू खोलें या बंद करें">
+<nav class="nav-links" aria-label="मुख्य मेन्यू">
+<a href="/" aria-label="होम - Rojgar Sangam Tools" class="nav-link">होम</a>
+<a href="/#pdf-tools" class="nav-link">PDF Tools</a>
+<a href="/#photo-tools" class="nav-link">Photo Tools</a>
+<a href="/legal/about-us" class="nav-link">About Us</a>
+<a href="/legal/contact-us" class="nav-link">Contact Us</a>
+</nav>
+<a href="https://rojgarsangam.in/about-us/" aria-label="मुख्य वेबसाइट Rojgar Sangam खोलें" class="btn-brand header-brand-btn">ROJGAR SANGAM ↗</a>
+<label for="nav-toggle" class="nav-toggle-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+</div>
 </div>
