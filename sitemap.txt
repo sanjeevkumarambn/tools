@@ -5,14 +5,14 @@ https://tools.rojgarsangam.in/tools/compress-pdf
 https://tools.rojgarsangam.in/tools/word-to-pdf
 https://tools.rojgarsangam.in/tools/jpg-to-pdf
 https://tools.rojgarsangam.in/tools/pdf-to-jpg
-https://tools.rojgarsangam.in/tools/image-resizer
 https://tools.rojgarsangam.in/tools/remove-bg
+https://tools.rojgarsangam.in/tools/image-resizer
 https://tools.rojgarsangam.in/tools/age-calculator
 https://tools.rojgarsangam.in/tools/name-dob-on-photo
 https://tools.rojgarsangam.in/tools/photo-signature-joiner
 https://tools.rojgarsangam.in/tools/percentage-cgpa-converter
-https://tools.rojgarsangam.in/legal/about-us
-https://tools.rojgarsangam.in/legal/contact-us
 https://tools.rojgarsangam.in/legal/privacy-policy
 https://tools.rojgarsangam.in/legal/terms-and-conditions
 https://tools.rojgarsangam.in/legal/disclaimer
+https://tools.rojgarsangam.in/legal/contact-us
+https://tools.rojgarsangam.in/legal/about-us
