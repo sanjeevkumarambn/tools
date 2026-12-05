@@ -1,35 +1,35 @@
-# tools.rojgarsangam.in
-यह साइट ज़रूरी और उपयोगी टूल देती है।
-- [होमपेज](https://tools.rojgarsangam.in/)
-
 # Rojgar Sangam Tools
-> Free online PDF and Photo tools for form filling. No sign-up required.
 
-## About Website
-Rojgar Sangam Tools (https://tools.rojgarsangam.in) provides 12 free utilities to process PDFs and images for online recruitment and admission forms. All processing happens locally in the user's browser, meaning no files are uploaded to any server and user data remains 100% secure.
+> Rojgar Sangam Tools पर आप भर्ती और Admission फॉर्म के लिए PDF और फोटो से जुड़े 12 टूल मुफ़्त इस्तेमाल करें। ये टूल ब्राउज़र में काम करते हैं। आपको रजिस्ट्रेशन करने या फ़ाइल सर्वर पर अपलोड करने की ज़रूरत नहीं है।
 
-## PDF Tools
-- [Merge PDF](https://tools.rojgarsangam.in/tools/merge-pdf): Combine multiple PDFs into a single file.
-- [Split PDF](https://tools.rojgarsangam.in/tools/split-pdf): Extract specific pages from a PDF.
-- [Compress PDF](https://tools.rojgarsangam.in/tools/compress-pdf): Reduce PDF file size while maintaining readability.
-- [Word to PDF](https://tools.rojgarsangam.in/tools/word-to-pdf): Convert DOC and DOCX files to PDF.
-- [JPG to PDF](https://tools.rojgarsangam.in/tools/jpg-to-pdf): Convert JPG images into PDF format.
-- [PDF to JPG](https://tools.rojgarsangam.in/tools/pdf-to-jpg): Convert PDF pages into JPG images.
+## PDF टूल
 
-## Photo Tools
-- [Remove Background](https://tools.rojgarsangam.in/tools/remove-bg): AI-powered background removal tool.
-- [Image Resizer](https://tools.rojgarsangam.in/tools/image-resizer): Resize photos to specific pixels and KB sizes.
-- [Age Calculator](https://tools.rojgarsangam.in/tools/age-calculator): Calculate exact age on a specific date.
-- [Name and DOB on Photo](https://tools.rojgarsangam.in/tools/name-dob-on-photo): Print full name and date of birth on photos.
-- [Photo and Signature Joiner](https://tools.rojgarsangam.in/tools/photo-signature-joiner): Combine a photo and signature into a single image file.
-- [Percentage and CGPA Converter](https://tools.rojgarsangam.in/tools/percentage-cgpa-converter): Convert CGPA to percentage and vice versa.
+- [Merge PDF](https://tools.rojgarsangam.in/tools/merge-pdf): कई PDF जोड़कर एक PDF बनाएँ।
+- [Split PDF](https://tools.rojgarsangam.in/tools/split-pdf): PDF के पेज अलग करें।
+- [Compress PDF](https://tools.rojgarsangam.in/tools/compress-pdf): PDF का साइज़ घटाएँ।
+- [Word to PDF](https://tools.rojgarsangam.in/tools/word-to-pdf): Word फ़ाइल को PDF में बदलें।
+- [JPG to PDF](https://tools.rojgarsangam.in/tools/jpg-to-pdf): फोटो से PDF बनाएँ।
+- [PDF to JPG](https://tools.rojgarsangam.in/tools/pdf-to-jpg): PDF के पेज को फोटो में बदलें।
 
-## Legal & Contact
-- [Privacy Policy](https://tools.rojgarsangam.in/legal/privacy-policy)
-- [Terms and Conditions](https://tools.rojgarsangam.in/legal/terms-and-conditions)
+## फोटो और फॉर्म टूल
+
+- [Remove Background](https://tools.rojgarsangam.in/tools/remove-bg): फोटो का Background हटाएँ।
+- [Image Resizer](https://tools.rojgarsangam.in/tools/image-resizer): फोटो का साइज़ बदलें।
+- [Age Calculator](https://tools.rojgarsangam.in/tools/age-calculator): अपनी आयु निकालें।
+- [Name और DOB on Photo](https://tools.rojgarsangam.in/tools/name-dob-on-photo): फोटो पर नाम और जन्म तारीख लिखें।
+- [Photo और Signature Joiner](https://tools.rojgarsangam.in/tools/photo-signature-joiner): फोटो और Signature जोड़ें।
+- [Percentage और CGPA Converter](https://tools.rojgarsangam.in/tools/percentage-cgpa-converter): Percentage और CGPA बदलें।
+
+## जानकारी और नीतियाँ
+
+- [हमारे बारे में](https://tools.rojgarsangam.in/legal/about-us)
+- [संपर्क करें](https://tools.rojgarsangam.in/legal/contact-us): ईमेल support@rojgarsangam.in
+- [गोपनीयता नीति](https://tools.rojgarsangam.in/legal/privacy-policy)
+- [उपयोग की शर्तें](https://tools.rojgarsangam.in/legal/terms-and-conditions)
 - [Disclaimer](https://tools.rojgarsangam.in/legal/disclaimer)
-- [Contact Us](https://tools.rojgarsangam.in/legal/contact-us)
-- [About Us](https://tools.rojgarsangam.in/legal/about-us)
 
-## Contact Information
-- Email: support@rojgarsangam.in
+## Optional
+
+- [Rojgar Sangam](https://rojgarsangam.in/): Sarkari Jobs और शिक्षा समाचार
+- [RGSG PDF](https://pdf.rojgarsangam.in/): सरकारी नोटिफिकेशन की PDF
+- [Sitemap](https://tools.rojgarsangam.in/sitemap.txt)
