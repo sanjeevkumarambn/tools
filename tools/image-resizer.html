@@ -382,6 +382,11 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
                             <button type="button" class="tab-btn" data-tab="fmt" role="tab" aria-selected="false">फॉर्मेट</button>
                         </div>
                         <div id="tab-size" class="tab-content active">
+                            <label class="lbl" for="preset">जल्दी चुनें: फॉर्म, सोशल मीडिया और प्रिंट के Preset</label><select id="preset" class="text-input"><option value="">-- Preset चुनें --</option><optgroup label="फॉर्म की फ़ोटो"><option value="p3545">पासपोर्ट 35 × 45 mm</option><option value="p413">पासपोर्ट 413 × 531 px</option><option value="p200">UPSC / SSC / Bank फ़ोटो 200 × 230 px</option><option value="p400">Railway / Police फ़ोटो 400 × 500 px</option><option value="p200s">Stamp साइज़ फ़ोटो 200 × 200 px</option><option value="p2in">वीज़ा फ़ोटो 2 × 2 inch</option></optgroup>
+<optgroup label="हस्ताक्षर"><option value="s140">हस्ताक्षर 140 × 60 px</option><option value="s200">चौड़ा हस्ताक्षर 200 × 80 px</option></optgroup>
+<optgroup label="सोशल मीडिया"><option value="wa">WhatsApp DP 800 × 800 px</option><option value="ig">Instagram Post 1080 × 1080 px</option><option value="fb">Facebook Profile 170 × 170 px</option><option value="tw">Twitter / X Header 1500 × 500 px</option></optgroup>
+<optgroup label="प्रिंट और स्क्रीन"><option value="r4">4R प्रिंट 1200 × 1800 px</option><option value="a4">A4 प्रिंट 210 × 297 mm</option><option value="hd">HD Wallpaper 1920 × 1080 px</option><option value="sq">Square 1000 × 1000 px</option></optgroup>
+<optgroup label="मेरे Preset" id="myGroup" hidden></optgroup><option value="custom">अपना नाप</option></select>
                             <div class="opt-row">
                                 <label class="opt-box selected"><input type="radio" name="szMode" value="orig" checked>नाप वही रखें</label>
                                 <label class="opt-box"><input type="radio" name="szMode" value="dim">अपना नाप</label>
@@ -393,12 +398,7 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
 <div class="chip-row"><button type="button" class="chip" data-p="25">25%</button><button type="button" class="chip" data-p="50">50%</button><button type="button" class="chip" data-p="75">75%</button><button type="button" class="chip" data-p="150">150%</button><button type="button" class="chip" data-p="200">200%</button></div>
                             </div>
                             <div id="m-preset" class="hidden">
-                                <label class="lbl" for="preset">Preset चुनें</label><select id="preset" class="text-input"><optgroup label="फॉर्म की फ़ोटो"><option value="p3545">पासपोर्ट 35 × 45 mm</option><option value="p413">पासपोर्ट 413 × 531 px</option><option value="p200">UPSC / SSC / Bank फ़ोटो 200 × 230 px</option><option value="p400">Railway / Police फ़ोटो 400 × 500 px</option><option value="p200s">Stamp साइज़ फ़ोटो 200 × 200 px</option><option value="p2in">वीज़ा फ़ोटो 2 × 2 inch</option></optgroup>
-<optgroup label="हस्ताक्षर"><option value="s140">हस्ताक्षर 140 × 60 px</option><option value="s200">चौड़ा हस्ताक्षर 200 × 80 px</option></optgroup>
-<optgroup label="सोशल मीडिया"><option value="wa">WhatsApp DP 800 × 800 px</option><option value="ig">Instagram Post 1080 × 1080 px</option><option value="fb">Facebook Profile 170 × 170 px</option><option value="tw">Twitter / X Header 1500 × 500 px</option></optgroup>
-<optgroup label="प्रिंट और स्क्रीन"><option value="r4">4R प्रिंट 1200 × 1800 px</option><option value="a4">A4 प्रिंट 210 × 297 mm</option><option value="hd">HD Wallpaper 1920 × 1080 px</option><option value="sq">Square 1000 × 1000 px</option></optgroup>
-<optgroup label="मेरे Preset" id="myGroup" hidden></optgroup><option value="custom">अपना नाप</option></select>
-                                <label class="lbl" for="presetName">अपना Preset सेव करें (नाम लिखें)</label>
+                                                                <label class="lbl" for="presetName">अपना Preset सेव करें (नाम लिखें)</label>
                                 <input type="text" id="presetName" class="text-input" placeholder="जैसे SSC फ़ोटो 50 KB">
                                 <button type="button" class="mini-btn sec-btn" id="savePreset">मौजूदा सेटिंग Preset में सेव करें</button>
                                 <button type="button" class="mini-btn sec-btn hidden" id="delPreset">चुना हुआ Preset हटाएँ</button>
@@ -803,7 +803,7 @@ function applyPreset(v){let p=null;if(v.indexOf("my")===0){const m=myPresets[+v.
 
 function saveMine(){const nm=$("presetName").value.trim();if(!nm){showError("Preset का नाम लिखें।");return}const p={name:nm,w:+$("outW").value||0,h:+$("outH").value||0,unit:$("unit").value,dpi:$("dpi").value,fit:$("fitMode").value,max:$("maxVal").value,min:$("minVal").value,kbUnit:$("kbUnit").value,fmt:$("fmt").value};if(!(p.w>0&&p.h>0)){showError("Preset के लिए चौड़ाई और ऊँचाई दोनों लिखें।");return}showError("");myPresets=myPresets.filter(x=>x.name!==nm);myPresets.push(p);storeMine();fillMine();$("preset").value="my"+(myPresets.length-1);$("presetName").value="";showWarn('"'+nm+'" Preset सेव हो गया। यह इसी ब्राउज़र में रहेगा।');setTimeout(()=>showWarn(""),4e3)}
 
-function delMine(){const v=$("preset").value;if(v.indexOf("my")!==0){showError('हटाने के लिए "मेरे Preset" वाला कोई Preset चुनें।');return}showError("");myPresets.splice(+v.slice(2),1);storeMine();fillMine();$("preset").value="p3545"}
+function delMine(){const v=$("preset").value;if(v.indexOf("my")!==0){showError('हटाने के लिए "मेरे Preset" वाला कोई Preset चुनें।');return}showError("");myPresets.splice(+v.slice(2),1);storeMine();fillMine();$("preset").value=""}
 
 function pickTab(name){document.querySelectorAll(".tab-btn").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);b.setAttribute("aria-selected",on?"true":"false")});document.querySelectorAll(".tab-content").forEach(p=>p.classList.toggle("active",p.id==="tab-"+name))}
 
@@ -819,7 +819,7 @@ document.querySelectorAll('input[name="szMode"]').forEach(r=>r.addEventListener(
 
 document.querySelectorAll(".chip[data-p]").forEach(c=>c.addEventListener("click",()=>{$("pct").value=c.dataset.p;syncSize()}));
 
-$("preset").addEventListener("change",()=>applyPreset($("preset").value));
+$("preset").addEventListener("change",()=>{const v=$("preset").value;if(!v||v==="custom")return;const r=document.querySelector('input[name="szMode"][value="preset"]');r.checked=true;document.querySelectorAll(".opt-box").forEach(o=>o.classList.toggle("selected",o.querySelector("input").checked));applyPreset(v)});
 
 $("savePreset").addEventListener("click",saveMine);
 
