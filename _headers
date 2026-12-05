@@ -15,3 +15,6 @@
 /sitemap.txt
   Cache-Control: public, max-age=3600
   Content-Type: text/plain
+
+/
+  Link: <https://tools.rojgarsangam.in/llms.txt>; rel="alternate"; type="text/markdown"
