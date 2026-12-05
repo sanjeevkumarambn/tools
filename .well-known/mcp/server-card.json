@@ -1,1 +1,1 @@
-{"name":"Rojgar Sangam PDF MCP","version":"1.0.0","endpoints":[{"url":"https://pdf.rojgarsangam.in/mcp","capabilities":{"resources":true,"tools":true,"prompts":false}}]}
+{"name":"Rojgar Sangam Tools MCP","version":"1.0.0","endpoints":[{"url":"https://tools.rojgarsangam.in/mcp","capabilities":{"resources":true,"tools":true,"prompts":false}}]}
