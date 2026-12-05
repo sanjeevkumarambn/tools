@@ -329,8 +329,43 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
 .res-box { width: 100%; margin: 24px 0px 0px 0px; }
 .res-box h2 { font-size: 20px; font-weight: 900; margin: 0px 0px 6px 0px; color: #333333; }
 .go-btn { width: 100%; margin: 14px 0px 0px 0px; }
+.controls-panel.resizer-panel { width: 520px; flex-shrink: 0; box-sizing: border-box; position: static; }
+@media screen and (max-width: 1024px) { .controls-panel.resizer-panel { width: 100%; } }
+.g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.g3b { display: grid; grid-template-columns: 1.6fr 1fr; gap: 8px; align-items: end; }
+.g2c { display: grid; grid-template-columns: 1.6fr 1fr; gap: 10px; align-items: end; }
+.g2 > div, .g3 > div, .g3b > div { min-width: 0; }
+.pad-top { margin: 0px 0px 10px 0px; }
+.resizer-panel .controls-subtitle { display: none; }
+.resizer-panel { padding: 16px 18px 16px 18px; }
+.resizer-panel h2 { font-size: 20px; }
+.resizer-panel .tabs-header { margin: 0px 0px 8px 0px; }
+.resizer-panel .tab-btn { padding: 8px 2px 8px 2px; }
+.resizer-panel .lbl { margin: 8px 0px 3px 0px; font-size: 12px; }
+.resizer-panel .text-input, .resizer-panel select.text-input, .resizer-panel input.text-input { padding: 6px 8px 6px 8px; margin: 0px 0px 6px 0px; font-size: 13px; }
+.resizer-panel .slider-section { margin: 0px 0px 4px 0px; }
+.resizer-panel .slider-section label { margin: 0px 0px 4px 0px; font-size: 12px; }
+.resizer-panel .check-list { margin: 0px 0px 2px 0px; }
+.resizer-panel .check-list label { margin: 0px 0px 5px 0px; font-size: 12px; }
+.resizer-panel .opt-row { margin: 6px 0px 8px 0px; gap: 6px; }
+.resizer-panel .opt-box { padding: 5px 9px 5px 9px; font-size: 12px; border-radius: 8px; }
+.resizer-panel .chip-row { margin: 0px 0px 6px 0px; }
+.resizer-panel .size-info { margin: 6px 0px 6px 0px; padding: 7px 10px 7px 10px; font-size: 13px; }
+.resizer-panel .warn-box { margin: 6px 0px 6px 0px; padding: 6px 10px 6px 10px; font-size: 12px; }
+.resizer-panel .hint { font-size: 12px; margin: 0px 0px 4px 0px; line-height: 1.5; }
+.resizer-panel .mini-btn { padding: 7px 8px 7px 8px; font-size: 12px; width: 100%; box-sizing: border-box; }
+.resizer-panel .go-btn { margin: 8px 0px 0px 0px; padding: 12px 10px 12px 10px; }
+.resizer-prev { padding: 14px; }
+.upload-section-wrapper { padding: 22px 26px 22px 26px; }
+.workspace-container.active { margin: 4px 0px 0px 0px; gap: 18px; }
+.resizer-prev .summary-line { margin: 0px 0px 6px 0px; font-size: 14px; }
+.resizer-prev .thumbs { padding: 2px 0px 8px 0px; }
+#view { max-width: 100%; max-height: 380px; width: auto; height: auto; }
+.canvas-wrapper { max-height: 400px; display: flex; justify-content: center; }
+.swatch-row .color-swatch { width: 30px; height: 30px; min-width: 30px; flex: 0 0 30px; aspect-ratio: auto; padding: 0px 0px 0px 0px; border-radius: 6px; }
 .swatch-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0px 0px 10px 0px; }
-@media screen and (max-width: 600px) { .res-row { flex-wrap: wrap; } }
+@media screen and (max-width: 600px) { .upload-section-wrapper { padding: 16px 12px 16px 12px; } .res-row { flex-wrap: wrap; } }
 
     </style>
 </head>
@@ -360,7 +395,7 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
                     <input type="file" id="fileInput" accept="image/*,.heic,.heif,.tif,.tiff,.svg,.avif,.bmp,.ico" multiple style="display:none" aria-label="इमेज चुनें">
                 </div>
                 <div id="workspace" class="workspace-container">
-                    <div class="preview-panel">
+                    <div class="preview-panel resizer-prev">
                         <div class="summary-line" id="summary"></div>
                         <div class="thumbs" id="thumbs"></div>
                         <div class="canvas-wrapper" id="canvasWrapper"><canvas id="view" aria-label="इमेज का Preview"></canvas></div>
@@ -373,7 +408,7 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
                             <button type="button" class="tool-icon-btn" id="newBtn">नई शुरुआत करें</button>
                         </div>
                     </div>
-                    <div class="controls-panel">
+                    <div class="controls-panel resizer-panel">
                         <h2>इमेज का साइज़ बदलें</h2>
                         <div class="controls-subtitle">px, cm, % और KB, सब एक जगह</div>
                         <div class="tabs-header" role="tablist">
@@ -382,76 +417,59 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
                             <button type="button" class="tab-btn" data-tab="fmt" role="tab" aria-selected="false">फॉर्मेट</button>
                         </div>
                         <div id="tab-size" class="tab-content active">
-                            <label class="lbl" for="preset">जल्दी चुनें: फॉर्म, सोशल मीडिया और प्रिंट के Preset</label><select id="preset" class="text-input"><option value="">-- Preset चुनें --</option><optgroup label="फॉर्म की फ़ोटो"><option value="p3545">पासपोर्ट 35 × 45 mm</option><option value="p413">पासपोर्ट 413 × 531 px</option><option value="p200">UPSC / SSC / Bank फ़ोटो 200 × 230 px</option><option value="p400">Railway / Police फ़ोटो 400 × 500 px</option><option value="p200s">Stamp साइज़ फ़ोटो 200 × 200 px</option><option value="p2in">वीज़ा फ़ोटो 2 × 2 inch</option></optgroup>
+<label class="lbl" for="preset">जल्दी चुनें: फॉर्म, सोशल मीडिया और प्रिंट के Preset</label><select id="preset" class="text-input"><option value="">-- Preset चुनें --</option><optgroup label="फॉर्म की फ़ोटो"><option value="p3545">पासपोर्ट 35 × 45 mm</option><option value="p413">पासपोर्ट 413 × 531 px</option><option value="p200">UPSC / SSC / Bank फ़ोटो 200 × 230 px</option><option value="p400">Railway / Police फ़ोटो 400 × 500 px</option><option value="p200s">Stamp साइज़ फ़ोटो 200 × 200 px</option><option value="p2in">वीज़ा फ़ोटो 2 × 2 inch</option></optgroup>
 <optgroup label="हस्ताक्षर"><option value="s140">हस्ताक्षर 140 × 60 px</option><option value="s200">चौड़ा हस्ताक्षर 200 × 80 px</option></optgroup>
 <optgroup label="सोशल मीडिया"><option value="wa">WhatsApp DP 800 × 800 px</option><option value="ig">Instagram Post 1080 × 1080 px</option><option value="fb">Facebook Profile 170 × 170 px</option><option value="tw">Twitter / X Header 1500 × 500 px</option></optgroup>
 <optgroup label="प्रिंट और स्क्रीन"><option value="r4">4R प्रिंट 1200 × 1800 px</option><option value="a4">A4 प्रिंट 210 × 297 mm</option><option value="hd">HD Wallpaper 1920 × 1080 px</option><option value="sq">Square 1000 × 1000 px</option></optgroup>
 <optgroup label="मेरे Preset" id="myGroup" hidden></optgroup><option value="custom">अपना नाप</option></select>
-                            <div class="opt-row">
-                                <label class="opt-box selected"><input type="radio" name="szMode" value="orig" checked>नाप वही रखें</label>
-                                <label class="opt-box"><input type="radio" name="szMode" value="dim">अपना नाप</label>
-                                <label class="opt-box"><input type="radio" name="szMode" value="pct">प्रतिशत</label>
-                                <label class="opt-box"><input type="radio" name="szMode" value="preset">Preset</label>
-                            </div>
-                            <div id="m-pct" class="hidden">
-                                <label class="lbl" for="pct">कितने प्रतिशत साइज़ चाहिए</label><input type="number" id="pct" class="text-input" min="0" step="any" value="50" placeholder="जैसे 50" inputmode="decimal">
-<div class="chip-row"><button type="button" class="chip" data-p="25">25%</button><button type="button" class="chip" data-p="50">50%</button><button type="button" class="chip" data-p="75">75%</button><button type="button" class="chip" data-p="150">150%</button><button type="button" class="chip" data-p="200">200%</button></div>
-                            </div>
-                            <div id="m-preset" class="hidden">
-                                                                <label class="lbl" for="presetName">अपना Preset सेव करें (नाम लिखें)</label>
-                                <input type="text" id="presetName" class="text-input" placeholder="जैसे SSC फ़ोटो 50 KB">
-                                <button type="button" class="mini-btn sec-btn" id="savePreset">मौजूदा सेटिंग Preset में सेव करें</button>
-                                <button type="button" class="mini-btn sec-btn hidden" id="delPreset">चुना हुआ Preset हटाएँ</button>
-                            </div>
-                            <div id="sizeFields" class="hidden">
-                                <div class="two-col"><div><label class="lbl" for="outW">चौड़ाई</label><input type="number" id="outW" class="text-input" min="0" step="any" value="" placeholder="" inputmode="decimal">
+<div class="opt-row">
+<label class="opt-box selected"><input type="radio" name="szMode" value="orig" checked>नाप वही रखें</label>
+<label class="opt-box"><input type="radio" name="szMode" value="dim">अपना नाप</label>
+<label class="opt-box"><input type="radio" name="szMode" value="pct">प्रतिशत</label>
+<label class="opt-box"><input type="radio" name="szMode" value="preset">Preset</label>
+</div>
+<div id="m-pct" class="hidden g2"><div><label class="lbl" for="pct">कितने प्रतिशत साइज़</label><input type="number" id="pct" class="text-input" min="0" step="any" value="50" placeholder="जैसे 50" inputmode="decimal">
+</div><div class="chip-row pad-top"><button type="button" class="chip" data-p="25">25%</button><button type="button" class="chip" data-p="50">50%</button><button type="button" class="chip" data-p="75">75%</button><button type="button" class="chip" data-p="150">150%</button></div></div>
+<div id="m-preset" class="hidden g3b"><div><label class="lbl" for="presetName">अपना Preset सेव करें</label><input type="text" id="presetName" class="text-input" placeholder="जैसे SSC फ़ोटो 50 KB"></div><button type="button" class="mini-btn pad-top" id="savePreset">Preset सेव करें</button><button type="button" class="mini-btn pad-top hidden" id="delPreset">Preset हटाएँ</button></div>
+<div id="sizeFields" class="hidden"><div class="g3"><div><label class="lbl" for="outW">चौड़ाई</label><input type="number" id="outW" class="text-input" min="0" step="any" value="" placeholder="" inputmode="decimal">
 </div><div><label class="lbl" for="outH">ऊँचाई</label><input type="number" id="outH" class="text-input" min="0" step="any" value="" placeholder="" inputmode="decimal">
+</div><div><label class="lbl" for="unit">इकाई</label><select id="unit" class="text-input"><option value="px">px</option><option value="mm">mm</option><option value="cm">cm</option><option value="inch">inch</option></select>
+</div></div><div id="lockRow" class="hidden"><div class="check-list"><label><input type="checkbox" id="lock" checked><span>अनुपात बाँधें (एक नाप लिखने पर दूसरा अपने आप बनेगा)</span></label></div>
 </div></div>
-                                <label class="lbl" for="unit">नाप की इकाई</label><select id="unit" class="text-input"><option value="px">px</option><option value="mm">mm</option><option value="cm">cm</option><option value="inch">inch</option></select>
-<div id="lockRow" class="hidden"><div class="check-list"><label><input type="checkbox" id="lock" checked><span>अनुपात बाँधें (एक नाप लिखने पर दूसरा अपने आप बनेगा)</span></label></div>
+<div class="g2"><div id="dpiRow" class="hidden"><label class="lbl" for="dpi">DPI</label><select id="dpi" class="text-input"><option value="0">DPI मत लिखो</option><option value="300">300 DPI</option><option value="200">200 DPI</option><option value="150">150 DPI</option><option value="96">96 DPI</option><option value="72">72 DPI</option></select>
+</div><div id="fitRow" class="hidden"><label class="lbl" for="fitMode">साइज़ में कैसे बैठे</label><select id="fitMode" class="text-input"><option value="crop">Crop (पूरा भरे)</option><option value="fit">Fit (पूरी इमेज)</option><option value="stretch">Stretch (खींचकर)</option></select>
+</div></div>
+<div id="fillRow"><label class="lbl">खाली जगह / पारदर्शी हिस्से का रंग</label><div class="swatch-row"><button type="button" class="color-swatch active " data-c="#ffffff" style="background:#ffffff" aria-label="सफ़ेद" title="सफ़ेद"></button><button type="button" class="color-swatch  " data-c="#000000" style="background:#000000" aria-label="काला" title="काला"></button><button type="button" class="color-swatch  " data-c="#cfe2f7" style="background:#cfe2f7" aria-label="हल्का नीला" title="हल्का नीला"></button><button type="button" class="color-swatch  swatch-transparent" data-c="none" style="" aria-label="पारदर्शी (PNG, WebP में)" title="पारदर्शी (PNG, WebP में)"></button><input type="color" id="fillColor" class="color-in" value="#ffffff" style="width:48px;height:30px;margin:0px 0px 0px 0px" aria-label="अपना रंग"></div></div>
+<div id="cropRow" class="hidden g2c"><div class="slider-section"><label for="fZoom">Crop का Zoom (बॉक्स खींचकर जगह चुनें) <span id="fZoomV">100%</span></label><input type="range" id="fZoom" min="100" max="1000" step="5" value="100"></div>
+<button type="button" class="mini-btn" id="centerBtn">बॉक्स बीच में लाएँ</button></div>
+<div class="size-info" id="sizeCalc"></div>
+<div class="warn-box hidden" id="upWarn">आउटपुट असली इमेज से बड़ा है। इमेज धुंधली दिख सकती है।</div>
+<div class="warn-box hidden" id="bigWarn">आउटपुट का साइज़ ब्राउज़र की सीमा से बड़ा है। नाप घटाएँ।</div>
 </div>
-                            </div>
-                            <div id="dpiRow" class="hidden"><label class="lbl" for="dpi">DPI</label><select id="dpi" class="text-input"><option value="0">DPI मत लिखो</option><option value="300">300 DPI</option><option value="200">200 DPI</option><option value="150">150 DPI</option><option value="96">96 DPI</option><option value="72">72 DPI</option></select>
-</div>
-                            <div class="size-info" id="sizeCalc"></div>
-                            <div class="warn-box hidden" id="upWarn">आउटपुट असली इमेज से बड़ा है। इमेज बड़ी होकर धुंधली दिख सकती है।</div>
-                            <div class="warn-box hidden" id="bigWarn">आउटपुट का साइज़ ब्राउज़र की सीमा से बड़ा है। नाप घटाएँ।</div>
-                            <div id="fitRow" class="hidden"><label class="lbl" for="fitMode">इमेज साइज़ में कैसे बैठे</label><select id="fitMode" class="text-input"><option value="crop">Crop (पूरा साइज़ भरे)</option><option value="fit">Fit (पूरी इमेज दिखे, बाकी जगह रंग)</option><option value="stretch">खींचकर भरे (Stretch)</option></select>
-
-                                <label class="lbl">खाली जगह और पारदर्शी हिस्से का रंग</label>
-                                <div class="swatch-row"><button type="button" class="color-swatch active " data-c="#ffffff" style="background:#ffffff" aria-label="सफ़ेद" title="सफ़ेद"></button><button type="button" class="color-swatch  " data-c="#000000" style="background:#000000" aria-label="काला" title="काला"></button><button type="button" class="color-swatch  " data-c="#cfe2f7" style="background:#cfe2f7" aria-label="हल्का नीला" title="हल्का नीला"></button><button type="button" class="color-swatch  swatch-transparent" data-c="none" style="" aria-label="पारदर्शी (PNG, WebP में)" title="पारदर्शी (PNG, WebP में)"></button><input type="color" id="fillColor" class="color-in" value="#ffffff" style="width:56px;margin:0px 0px 0px 0px" aria-label="अपना रंग"></div>
-                            </div>
-                            <div id="cropRow" class="hidden">
-                                <div class="slider-section"><label for="fZoom">Crop का Zoom <span id="fZoomV">100%</span></label><input type="range" id="fZoom" min="100" max="1000" step="5" value="100"></div>
-<button type="button" class="mini-btn sec-btn" id="centerBtn">Crop बॉक्स बीच में लाएँ</button>
-                                <p class="hint">इमेज पर सफ़ेद बॉक्स दिखता है। बॉक्स को खींचकर सही जगह रखें।</p>
-                            </div>
-                        </div>
-                        <div id="tab-kb" class="tab-content">
-                            <p class="hint">फॉर्म में जो KB की सीमा लिखी है, वही डालें। खाली छोड़ने पर कोई सीमा नहीं लगेगी।</p>
-                            <label class="lbl" for="maxVal">ज़्यादा से ज़्यादा साइज़</label><input type="number" id="maxVal" class="text-input" min="0" step="any" value="" placeholder="जैसे 50" inputmode="decimal">
+<div id="tab-kb" class="tab-content">
+<div class="g3"><div><label class="lbl" for="maxVal">ज़्यादा से ज़्यादा</label><input type="number" id="maxVal" class="text-input" min="0" step="any" value="" placeholder="जैसे 50" inputmode="decimal">
+</div><div><label class="lbl" for="minVal">कम से कम</label><input type="number" id="minVal" class="text-input" min="0" step="any" value="" placeholder="जैसे 20" inputmode="decimal">
+</div><div><label class="lbl" for="kbUnit">इकाई</label><select id="kbUnit" class="text-input"><option value="KB">KB</option><option value="MB">MB</option></select>
+</div></div>
 <div class="chip-row"><button type="button" class="chip" data-v="10">10 KB</button><button type="button" class="chip" data-v="20">20 KB</button><button type="button" class="chip" data-v="50">50 KB</button><button type="button" class="chip" data-v="100">100 KB</button><button type="button" class="chip" data-v="200">200 KB</button><button type="button" class="chip" data-v="500">500 KB</button></div>
-                            <label class="lbl" for="minVal">कम से कम साइज़ (फॉर्म माँगे तभी)</label><input type="number" id="minVal" class="text-input" min="0" step="any" value="" placeholder="जैसे 20" inputmode="decimal">
-<label class="lbl" for="kbUnit">इकाई</label><select id="kbUnit" class="text-input"><option value="KB">KB</option><option value="MB">MB</option></select>
 <label class="lbl" for="kbBase">KB की गिनती</label><select id="kbBase" class="text-input"><option value="1024">1 KB = 1024 बाइट (आम तौर पर यही)</option><option value="1000">1 KB = 1000 बाइट</option></select>
 <div class="check-list"><label><input type="checkbox" id="margin" checked><span>सीमा से 2% नीचे रखें (सुरक्षित)</span></label></div>
 <div class="check-list"><label><input type="checkbox" id="padB" checked><span>फ़ाइल कम से कम KB से छोटी रहे, तो खाली Comment बाइट जोड़ें</span></label></div>
 <div class="check-list"><label><input type="checkbox" id="shrinkPx"><span>KB न मिले तो px थोड़ा घटाने दें</span></label></div>
-
-                        </div>
-                        <div id="tab-fmt" class="tab-content">
-                            <label class="lbl" for="fmt">इमेज का फॉर्मेट</label><select id="fmt" class="text-input"><option value="jpeg">JPG (फॉर्म के लिए)</option><option value="png">PNG (पारदर्शी Background)</option><option value="webp">WebP (छोटी फ़ाइल)</option></select>
+<p class="hint">फॉर्म की सीमा लिखें। खाली छोड़ने पर कोई सीमा नहीं लगेगी।</p>
+</div>
+<div id="tab-fmt" class="tab-content">
+<div class="g2"><div><label class="lbl" for="fmt">इमेज का फॉर्मेट</label><select id="fmt" class="text-input"><option value="jpeg">JPG (फॉर्म के लिए)</option><option value="png">PNG (पारदर्शी)</option><option value="webp">WebP (छोटी फ़ाइल)</option></select>
+</div><div><label class="lbl" for="suffix">फ़ाइल के नाम के पीछे</label><input type="text" id="suffix" class="text-input" value="resized" placeholder="जैसे resized"></div></div>
 <div id="qualRow"><div class="slider-section"><label for="qual">JPG / WebP क्वालिटी <span id="qualV">90%</span></label><input type="range" id="qual" min="30" max="100" step="1" value="90"></div>
 </div>
-                            <p class="hint hidden" id="pngNote">PNG में KB की सीमा नहीं लगती। फॉर्म फ़ोटो के लिए JPG चुनें।</p>
-                            <p class="hint hidden" id="dpiNote">WebP फ़ाइल में DPI नहीं लिखा जाता।</p>
-                            <div class="check-list"><label><input type="checkbox" id="gray"><span>काला-सफ़ेद (Gray) करें</span></label></div>
+<p class="hint hidden" id="pngNote">PNG में KB की सीमा नहीं लगती। फॉर्म फ़ोटो के लिए JPG चुनें।</p>
+<p class="hint hidden" id="dpiNote">WebP फ़ाइल में DPI नहीं लिखा जाता।</p>
+<div class="g2"><div class="check-list"><label><input type="checkbox" id="gray"><span>काला-सफ़ेद (Gray) करें</span></label></div>
 <div class="check-list"><label><input type="checkbox" id="sharp"><span>छोटा करने के बाद धार तेज़ करें</span></label></div>
+</div>
 <div class="slider-section"><label for="sharpAmt">धार कितनी तेज़ <span id="sharpAmtV">50%</span></label><input type="range" id="sharpAmt" min="10" max="100" step="1" value="50"></div>
-
-                            <label class="lbl" for="suffix">फ़ाइल के नाम के पीछे जोड़ें</label>
-                            <input type="text" id="suffix" class="text-input" value="resized" placeholder="जैसे resized">
-                        </div>
+</div>
                         <button type="button" id="goBtn" class="download-btn go-btn"><i class="fas fa-magic"></i> इमेज तैयार करें</button>
                     </div>
                 </div>
