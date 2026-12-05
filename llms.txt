@@ -1,3 +1,3 @@
-# pdf.rojgarsangam.in
-यह साइट रोज़गार से जुड़े ज़रूरी पीडीएफ देती है।
-- [होमपेज](https://pdf.rojgarsangam.in/)
+# tools.rojgarsangam.in
+यह साइट ज़रूरी और उपयोगी टूल देती है।
+- [होमपेज](https://tools.rojgarsangam.in/)
