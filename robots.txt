@@ -4,5 +4,9 @@
 User-agent: *
 Allow: /
 Disallow: /404.html
+
+User-agent: *
+Content-Signal: search=yes, ai-train=no
+
 Sitemap: https://tools.rojgarsangam.in/sitemap.xml
 Sitemap: https://tools.rojgarsangam.in/sitemap.txt
