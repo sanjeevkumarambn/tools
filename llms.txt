@@ -1,3 +1,35 @@
 # tools.rojgarsangam.in
 यह साइट ज़रूरी और उपयोगी टूल देती है।
 - [होमपेज](https://tools.rojgarsangam.in/)
+
+# Rojgar Sangam Tools
+> Free online PDF and Photo tools for form filling. No sign-up required.
+
+## About Website
+Rojgar Sangam Tools (https://tools.rojgarsangam.in) provides 12 free utilities to process PDFs and images for online recruitment and admission forms. All processing happens locally in the user's browser, meaning no files are uploaded to any server and user data remains 100% secure.
+
+## PDF Tools
+- [Merge PDF](https://tools.rojgarsangam.in/tools/merge-pdf): Combine multiple PDFs into a single file.
+- [Split PDF](https://tools.rojgarsangam.in/tools/split-pdf): Extract specific pages from a PDF.
+- [Compress PDF](https://tools.rojgarsangam.in/tools/compress-pdf): Reduce PDF file size while maintaining readability.
+- [Word to PDF](https://tools.rojgarsangam.in/tools/word-to-pdf): Convert DOC and DOCX files to PDF.
+- [JPG to PDF](https://tools.rojgarsangam.in/tools/jpg-to-pdf): Convert JPG images into PDF format.
+- [PDF to JPG](https://tools.rojgarsangam.in/tools/pdf-to-jpg): Convert PDF pages into JPG images.
+
+## Photo Tools
+- [Remove Background](https://tools.rojgarsangam.in/tools/remove-bg): AI-powered background removal tool.
+- [Image Resizer](https://tools.rojgarsangam.in/tools/image-resizer): Resize photos to specific pixels and KB sizes.
+- [Age Calculator](https://tools.rojgarsangam.in/tools/age-calculator): Calculate exact age on a specific date.
+- [Name and DOB on Photo](https://tools.rojgarsangam.in/tools/name-dob-on-photo): Print full name and date of birth on photos.
+- [Photo and Signature Joiner](https://tools.rojgarsangam.in/tools/photo-signature-joiner): Combine a photo and signature into a single image file.
+- [Percentage and CGPA Converter](https://tools.rojgarsangam.in/tools/percentage-cgpa-converter): Convert CGPA to percentage and vice versa.
+
+## Legal & Contact
+- [Privacy Policy](https://tools.rojgarsangam.in/legal/privacy-policy)
+- [Terms and Conditions](https://tools.rojgarsangam.in/legal/terms-and-conditions)
+- [Disclaimer](https://tools.rojgarsangam.in/legal/disclaimer)
+- [Contact Us](https://tools.rojgarsangam.in/legal/contact-us)
+- [About Us](https://tools.rojgarsangam.in/legal/about-us)
+
+## Contact Information
+- Email: support@rojgarsangam.in
