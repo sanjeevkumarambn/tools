@@ -455,11 +455,11 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
 <div id="opRow" class="hidden"><div class="slider-section"><label for="opacity">पट्टी कितनी गाढ़ी <span id="opacityV">85%</span></label><input type="range" id="opacity" min="30" max="100" step="1" value="85"></div>
 </div>
 <label class="lbl">पट्टी का रंग</label><div class="swatch-row"><button type="button" class="color-swatch" data-g="strip" data-c="#ffffff" style="background:#ffffff" aria-label="सफ़ेद" title="सफ़ेद"></button><button type="button" class="color-swatch" data-g="strip" data-c="#000000" style="background:#000000" aria-label="काला" title="काला"></button><button type="button" class="color-swatch" data-g="strip" data-c="#ffe97a" style="background:#ffe97a" aria-label="पीला" title="पीला"></button><button type="button" class="color-swatch" data-g="strip" data-c="#cfe2f7" style="background:#cfe2f7" aria-label="हल्का नीला" title="हल्का नीला"></button><input type="color" id="stripColor" class="color-in" value="#ffffff" style="width:44px;height:30px;margin:0px 0px 0px 0px" aria-label="पट्टी का अपना रंग"></div>
-<div class="g2"><div><div class="check-list"><label><input type="checkbox" id="borderOn" checked><span>पूरी फ़ोटो पर काली बॉर्डर</span></label></div>
+<div class="g2"><div><div class="check-list"><label><input type="checkbox" id="borderOn" checked><span>पूरी फ़ोटो पर बॉर्डर</span></label></div>
 </div><div><div class="check-list"><label><input type="checkbox" id="divider"><span>फ़ोटो और पट्टी के बीच लाइन</span></label></div>
 </div></div>
-<div id="bwRow"><div class="slider-section"><label for="bw">बॉर्डर की मोटाई <span id="bwV">3</span></label><input type="range" id="bw" min="1" max="10" step="1" value="3"></div>
-</div>
+<div id="bwRow" class="g2c"><div class="slider-section"><label for="bw">बॉर्डर की मोटाई <span id="bwV">3</span></label><input type="range" id="bw" min="1" max="10" step="1" value="3"></div>
+<div><label class="lbl" for="borderColor">बॉर्डर का रंग</label><input type="color" id="borderColor" class="color-in" value="#000000" style="width:100%;height:30px;margin:0px 0px 0px 0px"></div></div>
 <p class="hint">"फ़ाइनल नाप के अंदर" चुनने पर कुल नाप वही रहता है, जो आपने साइज़ में तय किया। फ़ोटो उतनी छोटी बैठती है।</p>
 </div><div id="tab-size" class="tab-content">
 <label class="lbl" for="preset">जल्दी चुनें: नाप का Preset</label><select id="preset" class="text-input"><option value="orig">असली नाप (जो फ़ोटो का है)</option><option value="custom">अपना नाप</option>
@@ -549,7 +549,7 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
             <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">नाम और तारीख़ लिखना</h3></h3>
             <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">फ़ोटो चुनकर नाम भरें। DOB और फ़ोटो की तारीख़ चुनें। तारीख़ का फॉर्मेट, तारीख़ के आगे की लिखावट, फ़ॉन्ट, रंग और जगह अपनी पसंद से बदलें। हर बदलाव फ़ोटो पर उसी समय दिखता है।</p>
             <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">पट्टी का कंट्रोल</h3></h3>
-            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">पट्टी नीचे या ऊपर लगा सकते हैं। "फ़ाइनल नाप के अंदर" चुनने पर कुल नाप वही रहता है, जो फॉर्म माँगता है। "बाहर जोड़ें" में फ़ोटो पूरी रहती है और पट्टी उसके नीचे जुड़ती है। पट्टी की ऊँचाई % में या px में रख सकते हैं। रंग, बॉर्डर और बीच की लाइन भी चुनें।</p>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">पट्टी नीचे या ऊपर लगा सकते हैं। "फ़ाइनल नाप के अंदर" चुनने पर कुल नाप वही रहता है, जो फॉर्म माँगता है। "बाहर जोड़ें" में फ़ोटो पूरी रहती है और पट्टी उसके नीचे जुड़ती है। पट्टी की ऊँचाई % में या px में रख सकते हैं। रंग, बॉर्डर, उसका रंग और बीच की लाइन भी चुनें।</p>
             <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">नाप, DPI और KB</h3></h3>
             <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">पासपोर्ट, UPSC, SSC, Bank, NTA और TNPSC जैसे Preset से नाप एक क्लिक में चुनें। अपना नाप px, mm, cm या inch में लिखें और DPI चुनें। टूल चुनी हुई DPI फ़ाइल में लिखता है। KB की सीमा लिखने पर टूल फ़ाइल को उसी सीमा में लाता है। फॉर्म न्यूनतम KB भी माँगे, तो वह भी लिखें।</p>
             <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">Crop और फ़ोटो सुधार</h3></h3>
@@ -611,8 +611,8 @@ input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
                     <div class="faq-answer"><p>सफ़ेद, काला, पीला और हल्का नीला रंग एक क्लिक में लगते हैं। रंग चुनने वाले खाने से कोई भी रंग ले सकते हैं।</p></div>
                 </div>
                 <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFAQ(this)"><span>बॉर्डर और बीच की लाइन</span><i class="faq-icon">+</i></div>
-                    <div class="faq-answer"><p>बॉर्डर पूरी फ़ोटो के चारों तरफ़ काली लाइन बनाती है। मोटाई स्लाइडर से घटाएँ या बढ़ाएँ। "फ़ोटो और पट्टी के बीच लाइन" फ़ोटो और पट्टी को एक पतली काली लाइन से अलग दिखाती है। फॉर्म बॉर्डर न चाहे, तो उसे बंद करें।</p></div>
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>बॉर्डर, उसका रंग और बीच की लाइन</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>बॉर्डर पूरी फ़ोटो के चारों तरफ़ लाइन बनाती है। मोटाई स्लाइडर से घटाएँ या बढ़ाएँ और रंग चुनने वाले खाने से कोई भी रंग लगाएँ। पहले से काला रंग चुना रहता है। "फ़ोटो और पट्टी के बीच लाइन" फ़ोटो और पट्टी को एक पतली लाइन से अलग दिखाती है, जो बॉर्डर के रंग की ही बनती है। फॉर्म बॉर्डर न चाहे, तो उसे बंद करें।</p></div>
                 </div>
                 <div class="faq-item">
                     <div class="faq-question" onclick="toggleFAQ(this)"><span>नाप का Preset</span><i class="faq-icon">+</i></div>
@@ -766,7 +766,7 @@ tahoma:"Tahoma, Geneva, sans-serif"
 
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 
-const REM=["autoCaps","dateMode","dateFmt","labelStyle","sameLine","font","align","textColor","boldChk","textSize","placement","stripPct","stripPx","opacity","stripColor","borderOn","bw","divider","preset","outW","outH","unit","dpi","fitMode","fillColor","bright","contrast","gray","maxVal","minVal","kbUnit","kbBase","margin","padB","shrinkPx","fmt","qual","suffix"];
+const REM=["autoCaps","dateMode","dateFmt","labelStyle","sameLine","font","align","textColor","boldChk","textSize","placement","stripPct","stripPx","opacity","stripColor","borderOn","bw","borderColor","divider","preset","outW","outH","unit","dpi","fitMode","fillColor","bright","contrast","gray","maxVal","minVal","kbUnit","kbBase","margin","padB","shrinkPx","fmt","qual","suffix"];
 
 const loaded={
 
@@ -817,7 +817,7 @@ function drawText(x,r,k,ph){const lines=textLines(ph);if(!lines.length)return;co
 
 function tune(c){const br=+$("bright").value;const ct=+$("contrast").value;const gr=$("gray").checked;if(!br&&!ct&&!gr)return;const x=c.getContext("2d");const d=x.getImageData(0,0,c.width,c.height);const a=d.data;const f=1+ct/100;const lut=new Uint8ClampedArray(256);for(let i=0;i<256;i++)lut[i]=(i-128)*f+128+br*2.55;for(let i=0;i<a.length;i+=4){let r=lut[a[i]];let g=lut[a[i+1]];let b=lut[a[i+2]];if(gr){const v=.299*r+.587*g+.114*b;r=v;g=v;b=v}a[i]=r;a[i+1]=g;a[i+2]=b}x.putImageData(d,0,0)}
 
-function render(src,W,H,k,ph){const g=geom(Math.max(1,Math.round(W*k)),Math.max(1,Math.round(H*k)),k);const c=mk(g.tw,g.th);const x=c.getContext("2d");x.fillStyle=$("fillColor").value;x.fillRect(0,0,c.width,c.height);const fm=$("fitMode").value;const Sw=src.width;const Sh=src.height;let pc;if(fm==="fit"){const s=Math.min(g.aw/Sw,g.ah/Sh);const dw=Math.max(1,Math.round(Sw*s));const dh=Math.max(1,Math.round(Sh*s));pc=mk(g.aw,g.ah);const px=pc.getContext("2d");px.fillStyle=$("fillColor").value;px.fillRect(0,0,g.aw,g.ah);const part=resample(src,0,0,Sw,Sh,dw,dh);tune(part);px.drawImage(part,Math.round((g.aw-dw)/2),Math.round((g.ah-dh)/2))}else if(fm==="crop"){const z=Math.max(1,+$("fZoom").value/100);const s=Math.max(g.aw/Sw,g.ah/Sh)*z;const vw=Math.min(Sw,g.aw/s);const vh=Math.min(Sh,g.ah/s);pc=resample(src,(Sw-vw)*pos.x,(Sh-vh)*pos.y,vw,vh,g.aw,g.ah);tune(pc)}else{pc=resample(src,0,0,Sw,Sh,g.aw,g.ah);tune(pc)}x.drawImage(pc,g.ax,g.ay);x.save();x.globalAlpha=g.over?+$("opacity").value/100:1;x.fillStyle=$("stripColor").value;x.fillRect(g.sx,g.sy,g.sw,g.sh);x.restore();if($("divider").checked&&!g.over){const lw=Math.max(1,Math.round(g.tw*.004));x.fillStyle="#000000";x.fillRect(0,g.top?g.sh-lw/2:g.sy-lw/2,g.tw,lw)}drawText(x,g,k,ph);if($("borderOn").checked){const lw=Math.max(1,Math.round(g.tw*+$("bw").value/500));x.strokeStyle="#000000";x.lineWidth=lw;x.strokeRect(lw/2,lw/2,g.tw-lw,g.th-lw)}return c}
+function render(src,W,H,k,ph){const g=geom(Math.max(1,Math.round(W*k)),Math.max(1,Math.round(H*k)),k);const c=mk(g.tw,g.th);const x=c.getContext("2d");x.fillStyle=$("fillColor").value;x.fillRect(0,0,c.width,c.height);const fm=$("fitMode").value;const Sw=src.width;const Sh=src.height;let pc;if(fm==="fit"){const s=Math.min(g.aw/Sw,g.ah/Sh);const dw=Math.max(1,Math.round(Sw*s));const dh=Math.max(1,Math.round(Sh*s));pc=mk(g.aw,g.ah);const px=pc.getContext("2d");px.fillStyle=$("fillColor").value;px.fillRect(0,0,g.aw,g.ah);const part=resample(src,0,0,Sw,Sh,dw,dh);tune(part);px.drawImage(part,Math.round((g.aw-dw)/2),Math.round((g.ah-dh)/2))}else if(fm==="crop"){const z=Math.max(1,+$("fZoom").value/100);const s=Math.max(g.aw/Sw,g.ah/Sh)*z;const vw=Math.min(Sw,g.aw/s);const vh=Math.min(Sh,g.ah/s);pc=resample(src,(Sw-vw)*pos.x,(Sh-vh)*pos.y,vw,vh,g.aw,g.ah);tune(pc)}else{pc=resample(src,0,0,Sw,Sh,g.aw,g.ah);tune(pc)}x.drawImage(pc,g.ax,g.ay);x.save();x.globalAlpha=g.over?+$("opacity").value/100:1;x.fillStyle=$("stripColor").value;x.fillRect(g.sx,g.sy,g.sw,g.sh);x.restore();if($("divider").checked&&!g.over){const lw=Math.max(1,Math.round(g.tw*.004));x.fillStyle=$("borderColor").value;x.fillRect(0,g.top?g.sh-lw/2:g.sy-lw/2,g.tw,lw)}drawText(x,g,k,ph);if($("borderOn").checked){const lw=Math.max(1,Math.round(g.tw*+$("bw").value/500));x.strokeStyle=$("borderColor").value;x.lineWidth=lw;x.strokeRect(lw/2,lw/2,g.tw-lw,g.th-lw)}return c}
 
 function showError(msg){const e=$("errorNote");e.textContent=msg;e.classList.toggle("hidden",!msg)}
 
