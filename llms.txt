@@ -1,23 +1,23 @@
 # Rojgar Sangam Tools
-> Rojgar Sangam Tools पर आप भर्ती और Admission फॉर्म के लिए PDF और फोटो से जुड़े 12 टूल मुफ़्त इस्तेमाल करें। ये टूल ब्राउज़र में काम करते हैं। आपको रजिस्ट्रेशन करने या फ़ाइल सर्वर पर अपलोड करने की ज़रूरत नहीं है।
+> Rojgar Sangam Tools भर्ती और Admission फॉर्म के लिए 12 फ्री ऑनलाइन PDF और फ़ोटो Tools देता है। हर Tool ब्राउज़र में चलता है। आपको रजिस्ट्रेशन करने की ज़रूरत नहीं है और फ़ाइल किसी सर्वर पर अपलोड नहीं होती। सभी पेज हिंदी में हैं और किसी Tool में Watermark नहीं लगता।
 
-## PDF टूल
+## PDF Tools
 
-- [Merge PDF](https://tools.rojgarsangam.in/tools/merge-pdf): कई PDF जोड़कर एक PDF बनाएँ।
-- [Split PDF](https://tools.rojgarsangam.in/tools/split-pdf): PDF के पेज अलग करें।
-- [Compress PDF](https://tools.rojgarsangam.in/tools/compress-pdf): PDF का साइज़ घटाएँ।
-- [Word to PDF](https://tools.rojgarsangam.in/tools/word-to-pdf): Word फ़ाइल को PDF में बदलें।
-- [JPG to PDF](https://tools.rojgarsangam.in/tools/jpg-to-pdf): फोटो से PDF बनाएँ।
-- [PDF to JPG](https://tools.rojgarsangam.in/tools/pdf-to-jpg): PDF के पेज को फोटो में बदलें।
+- [Merge PDF](https://tools.rojgarsangam.in/tools/merge-pdf): कई PDF को एक PDF में जोड़ें, पेज हटाएँ और क्रम बदलें।
+- [Split PDF](https://tools.rojgarsangam.in/tools/split-pdf): PDF को रेंज, साइज़, चुने हुए पेज, Bookmark या खाली पेज से बाँटें।
+- [Compress PDF](https://tools.rojgarsangam.in/tools/compress-pdf): PDF का साइज़ लक्ष्य साइज़ (जैसे 200 KB) तक घटाएँ।
+- [Word to PDF](https://tools.rojgarsangam.in/tools/word-to-pdf): DOC और DOCX फ़ाइल को PDF बनाएँ। हिंदी का टेक्स्ट सही दिखता है।
+- [JPG to PDF](https://tools.rojgarsangam.in/tools/jpg-to-pdf): JPG, PNG, WebP, HEIC और TIFF इमेज से PDF बनाएँ।
+- [PDF to JPG](https://tools.rojgarsangam.in/tools/pdf-to-jpg): PDF के पेज को JPG, PNG या WebP इमेज में बदलें।
 
-## फोटो और फॉर्म टूल
+## फ़ोटो और फॉर्म Tools
 
-- [Remove Background](https://tools.rojgarsangam.in/tools/remove-bg): फोटो का Background हटाएँ।
-- [Image Resizer](https://tools.rojgarsangam.in/tools/image-resizer): फोटो का साइज़ बदलें।
-- [Age Calculator](https://tools.rojgarsangam.in/tools/age-calculator): अपनी आयु निकालें।
-- [Name और DOB on Photo](https://tools.rojgarsangam.in/tools/name-dob-on-photo): फोटो पर नाम और जन्म तारीख लिखें।
-- [Photo और Signature Joiner](https://tools.rojgarsangam.in/tools/photo-signature-joiner): फोटो और Signature जोड़ें।
-- [Percentage और CGPA Converter](https://tools.rojgarsangam.in/tools/percentage-cgpa-converter): Percentage और CGPA बदलें।
+- [Remove Background](https://tools.rojgarsangam.in/tools/remove-bg): फ़ोटो का Background हटाएँ और साइज़, DPI व KB तय करें।
+- [Image Resizer](https://tools.rojgarsangam.in/tools/image-resizer): इमेज का नाप px, mm, cm या प्रतिशत में बदलें और KB की सीमा तय करें।
+- [Age Calculator](https://tools.rojgarsangam.in/tools/age-calculator): सही उम्र निकालें और भर्ती की उम्र सीमा जाँचें।
+- [Name and DOB on Photo](https://tools.rojgarsangam.in/tools/name-dob-on-photo): फ़ोटो पर नाम और जन्म तारीख़ की पट्टी लगाएँ।
+- [Photo and Signature Joiner](https://tools.rojgarsangam.in/tools/photo-signature-joiner): फ़ोटो और हस्ताक्षर को Crop करके एक इमेज में जोड़ें।
+- [Percentage and CGPA Converter](https://tools.rojgarsangam.in/tools/percentage-cgpa-converter): CGPA, SGPA और प्रतिशत एक-दूसरे में बदलें।
 
 ## जानकारी और नीतियाँ
 
