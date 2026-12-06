@@ -1,318 +1,701 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Age Calculator Online - Calculate Exact Age in Years Months Days</title>
-<meta name="description" content="Age Calculator Online Free. Calculate Your Exact Age in Years, Months, Days, Weeks, Hours. Find Next Birthday, Day of Birth and Total Days Lived.">
-<meta name="keywords" content="age calculator, exact age calculator, date of birth calculator, how old am i, age in days calculator, birthday calculator">
-<link rel="canonical" href="https://tools.rojgarsangam.in/tools/age-calculator/">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
-<link rel="preconnect" href="https://tools.rojgarsangam.in" crossorigin>
-<link rel="dns-prefetch" href="https://tools.rojgarsangam.in">
-<link rel="preconnect" href="https://cdnjs.cloudflare.com">
-<link rel="preload" href="/fonts/lora-v37-latin-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"></noscript>
-	
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Age Calculator Online","url":"https://tools.rojgarsangam.in/tools/age-calculator/","description":"Calculate Your Exact Age in Years, Months and Days Online Free.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How to Calculate Exact Age?","acceptedAnswer":{"@type":"Answer","text":"Enter your Date of Birth and the target date, then click Calculate Age. The tool shows your exact age in years, months and days."}},{"@type":"Question","name":"Can I Calculate Age for Any Past or Future Date?","acceptedAnswer":{"@type":"Answer","text":"Yes, you can set any date in the Age as on Date field to calculate age on a past or future date."}},{"@type":"Question","name":"How Many Days Have I Lived?","acceptedAnswer":{"@type":"Answer","text":"After calculating your age, the tool shows your total days, weeks, months and hours lived."}},{"@type":"Question","name":"When is My Next Birthday?","acceptedAnswer":{"@type":"Answer","text":"The result screen shows exactly how many days are left until your next birthday."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to Use Age Calculator","step":[{"@type":"HowToStep","position":1,"name":"Enter Date of Birth","text":"Select your date of birth from the date picker."},{"@type":"HowToStep","position":2,"name":"Select Target Date","text":"Select the date you want to calculate age as on. Default is today."},{"@type":"HowToStep","position":3,"name":"Click Calculate","text":"Click the Calculate Age button to get your exact age."},{"@type":"HowToStep","position":4,"name":"View Results","text":"See your exact age in years, months, days, weeks, hours and more."}]}</script>
-<style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator: सही उम्र साल, महीने, दिन में और भर्ती की उम्र जाँच (फ्री)</title>
+    <meta name="description" content="Age Calculator से जन्म तारीख़ से सही उम्र साल, महीने और दिन में निकालें। कट-ऑफ़ तारीख़, OBC, SC, ST और PwBD छूट के साथ भर्ती की उम्र जाँचें। फ्री, डेटा अपलोड नहीं होता।">
+    <meta name="keywords" content="Age Calculator, उम्र कैलकुलेटर, Age Calculator Hindi, Age as on Date, Age Eligibility Calculator, Sarkari Naukri Age Calculator, जन्म तारीख़ से उम्र, Age Relaxation Calculator">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
+    <link rel="canonical" href="https://tools.rojgarsangam.in/tools/age-calculator">
+    <meta property="og:locale" content="hi_IN">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tools.rojgarsangam.in/tools/age-calculator">
+    <meta property="og:title" content="Age Calculator: सही उम्र साल, महीने, दिन में और भर्ती की उम्र जाँच (फ्री)">
+    <meta property="og:description" content="Age Calculator से जन्म तारीख़ से सही उम्र साल, महीने और दिन में निकालें। कट-ऑफ़ तारीख़, OBC, SC, ST और PwBD छूट के साथ भर्ती की उम्र जाँचें। फ्री, डेटा अपलोड नहीं होता।">
+    <meta property="og:image" content="https://tools.rojgarsangam.in/images/og/age-calculator-online-free-rojgar-sangam.webp">
+    <meta property="og:image:secure_url" content="https://tools.rojgarsangam.in/images/og/age-calculator-online-free-rojgar-sangam.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:alt" content="Age Calculator - Rojgar Sangam Tools">
+    <meta property="og:site_name" content="Rojgar Sangam Tools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tools.rojgarsangam.in/tools/age-calculator">
+    <meta name="twitter:title" content="Age Calculator: सही उम्र साल, महीने, दिन में और भर्ती की उम्र जाँच (फ्री)">
+    <meta name="twitter:description" content="Age Calculator से जन्म तारीख़ से सही उम्र साल, महीने और दिन में निकालें। कट-ऑफ़ तारीख़, OBC, SC, ST और PwBD छूट के साथ भर्ती की उम्र जाँचें। फ्री, डेटा अपलोड नहीं होता।">
+    <meta name="twitter:image" content="https://tools.rojgarsangam.in/images/og/age-calculator-online-free-rojgar-sangam.webp">
+    <meta name="twitter:image:alt" content="Age Calculator - Rojgar Sangam Tools">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/RGSG-Avtar.png">
+    <link rel="apple-touch-icon" href="/images/RGSG-Avtar.png">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preload" href="/fonts/lora-v37-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/noto-serif-devanagari-500.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"></noscript>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Age Calculator","url":"https://tools.rojgarsangam.in/tools/age-calculator","description":"Age Calculator से जन्म तारीख़ से सही उम्र साल, महीने और दिन में निकालें। कट-ऑफ़ तारीख़, OBC, SC, ST और PwBD छूट के साथ भर्ती की उम्र जाँचें। फ्री, डेटा अपलोड नहीं होता।","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"hi-IN","isAccessibleForFree":true,"image":"https://tools.rojgarsangam.in/images/og/age-calculator-online-free-rojgar-sangam.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+    
+    <style>
 body { background: #f8f9fa; }
 
 #header-placeholder { background-color: #ffffff !important; width: 100%; display: block; position: relative; z-index: 1000; }
 
 #footer-placeholder { border-top: 1px solid rgba(0, 0, 0, 0.06) !important; width: 100%; display: block; position: relative; }
 
-.section-main { margin: 40px 0px 40px 0px !important; }
+.section-main { margin: 40px 0px !important; }
 
-.tool-wrapper { background: #ffffff; border-radius: 20px; padding: 40px 40px 40px 40px; box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08); border: 1px solid #667799; max-width: 780px; margin: 0px auto 0px auto; }
+.upload-section-wrapper { background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0px 4px 20px rgba(0,0,0,0.08); border: 1px solid #667799; }
 
-.tool-screen { display: none; }
+.upload-area { border: 3px dashed #667799; border-radius: 16px; padding: 60px 20px; text-align: center; cursor: pointer; background: #f8f8ff; transition: all .3s; max-width: 700px; margin: 0px auto; }
 
-.tool-screen.active { display: block; }
+.upload-area:hover, .upload-area.dragover { border-color: #667799; background: #fdece5; }
 
-.screen-title { font-size: 32px; font-weight: 900; color: #333333; text-align: center; margin: 0px 0px 6px 0px; }
+.upload-icon { font-size: 48px; color: #333333; margin: 0px 0px 20px 0px; }
 
-.screen-subtitle { font-size: 15px; color: #667799; text-align: center; margin: 0px 0px 32px 0px; }
+.upload-text { font-size: 20px; font-weight: 700; color: #333333; margin: 0px 0px 10px 0px; }
 
-.input-group { margin: 0px 0px 22px 0px; }
+.upload-subtext { font-size: 14px; color: #4a5878; }
 
-.input-group label { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #333333; margin: 0px 0px 8px 0px; cursor: pointer; }
+.workspace-container { display: none; }
 
-.input-group label i { color: #00079e; font-size: 15px; }
+.workspace-container.active { display: flex; gap: 30px; margin: 30px 0px 0px 0px; align-items: flex-start; }
 
-.date-input { width: 100%; padding: 14px 16px 14px 16px; border: 2px solid #bdbdbd; border-radius: 10px; font-size: 15px; font-family: 'Lora', serif; color: #333333; background: #f8f8ff; box-sizing: border-box; transition: border .2s; cursor: pointer; user-select: none; }
+.preview-panel { flex: 1; background: #ffffff; border-radius: 12px; border: 1px solid #667799; padding: 20px; display: flex; flex-direction: column; align-items: center; }
 
-.date-input:focus { outline: none; border-color: #667799; background: #ffffff; }
+.canvas-wrapper { width: 100%; overflow: hidden; border-radius: 8px; border: 1px solid #bdbdbd; background-image: linear-gradient(45deg, #bdbdbd 25%, transparent 25%), linear-gradient(-45deg, #bdbdbd 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #bdbdbd 75%), linear-gradient(-45deg, transparent 75%, #bdbdbd 75%); background-size: 20px 20px; background-position: 0 0, 0 10px, 10px -10px, -10px 0; background-color: #f8f8ff; position: relative; height: 480px; display: flex; align-items: center; justify-content: center; touch-action: none; }
 
-.calc-btn { width: 100%; padding: 18px 0px 18px 0px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 50px; font-size: 17px; font-weight: 700; cursor: pointer; margin: 10px 0px 0px 0px; transition: all .3s; font-family: 'Lora', serif; display: flex; align-items: center; justify-content: center; gap: 10px; }
+#editorCanvas { max-width: 100%; max-height: 480px; display: block; transform-origin: 0 0; cursor: none; }
 
-.calc-btn:hover { background: #fdece5; color: #333333; transform: translateY(-2px); }
+#cursorCircle { position: fixed; border-radius: 50%; pointer-events: none; z-index: 9999; transform: translate(-50%, -50%); display: none; border: 2px solid #e53935; background: rgba(229,57,53,0.08); }
 
-.result-hero { background: linear-gradient(135deg, #eff6ef 0%, #fdece5 100%); border-radius: 16px; padding: 36px 30px 36px 30px; text-align: center; margin: 0px 0px 28px 0px; }
+.toolbar { display: flex; gap: 8px; margin: 12px 0px 0px 0px; align-items: center; justify-content: center; flex-wrap: wrap; }
 
-.result-hero-label { font-size: 13px; font-weight: 700; color: rgba(255, 25, , 0.15); letter-spacing: 2px; text-transform: uppercase; margin: 0px 0px 12px 0px; }
+.tool-icon-btn { height: 36px; min-width: 36px; padding: 0px 10px; background: #eff6ef; border: 1px solid #667799; border-radius: 8px; font-size: 13px; cursor: pointer; color: #00079e; display: flex; align-items: center; justify-content: center; gap: 5px; font-weight: 700; font-family: 'Lora', serif; transition: all .2s; white-space: nowrap; }
 
-.result-hero-value { font-size: 34px; font-weight: 900; color: #333333; margin: 0px 0px 0px 0px; line-height: 1.3; }
+.tool-icon-btn:hover { background: #fdece5; color: #333333; }
 
-.result-hero-value span { color: #00079e; }
+.tool-icon-btn:disabled { opacity: .4; cursor: not-allowed; }
 
-.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0px 0px 28px 0px; }
+.zoom-label { font-size: 13px; font-weight: 700; color: #333333; min-width: 52px; text-align: center; background: #f8f8ff; border: 1px solid #667799; border-radius: 6px; padding: 4px 8px; }
 
-.stat-card { background: #f8f8ff; border: 1px solid #667799; border-radius: 12px; padding: 18px 14px 18px 14px; text-align: center; transition: all .2s; }
+.toolbar-sep { width: 1px; height: 28px; background: #bdbdbd; margin: 0px 2px; }
 
-.stat-card:hover { background: #eff6ef; border-color: #667799; }
+.add-more-btn { width: 50px; height: 50px; background: #eff6ef; color: #00079e; border: 2px solid #667799; border-radius: 50%; font-size: 22px; cursor: pointer; transition: all .3s; display: flex; align-items: center; justify-content: center; margin: 10px 0px 0px 0px; }
 
-.stat-card-icon { font-size: 24px; color: #333333; margin: 0px 0px 8px 0px; }
+.add-more-btn:hover { background: #fdece5; color: #333333; border-color: #667799; }
 
-.stat-card-value { font-size: 20px; font-weight: 900; color: #333333; margin: 0px 0px 4px 0px; }
+.controls-panel { width: 380px; background: #ffffff; border: 1px solid #667799; border-radius: 12px; padding: 25px; height: fit-content; position: sticky; top: 100px; display: flex; flex-direction: column; }
 
-.stat-card-label { font-size: 11px; font-weight: 700; color: #667799; text-transform: uppercase; letter-spacing: 1px; }
+.controls-panel h2 { font-size: 24px; font-weight: 900; color: #333333; margin: 0px 0px 5px 0px; }
 
-.info-row { display: flex; gap: 14px; margin: 0px 0px 28px 0px; }
+.controls-subtitle { font-size: 14px; color: #00079e; background: #eff6ef; padding: 6px 10px; border-radius: 6px; border: 1px solid #667799; margin: 0px 0px 20px 0px; display: inline-block; }
 
-.info-card { flex: 1; background: #eff6ef; border: 1px solid #667799; border-radius: 12px; padding: 16px 14px 16px 14px; display: flex; align-items: center; gap: 12px; }
+.tabs-header { display: flex; margin: 0px 0px 20px 0px; border-bottom: 2px solid #bdbdbd; }
 
-.info-card-icon { width: 40px; height: 40px; background: #333333; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.tab-btn { flex: 1; background: transparent; border: none; border-bottom: 3px solid transparent; font-size: 13px; font-weight: 700; color: #4a5878; cursor: pointer; padding: 10px 5px; transition: all .3s; font-family: 'Lora', serif; margin: 0px 0px -2px 0px; }
 
-.info-card-icon i { color: #ffffff; font-size: 16px; }
+.tab-btn:hover { color: #00079e; }
 
-.info-card-label { font-size: 11px; font-weight: 700; color: #667799; text-transform: uppercase; letter-spacing: 1px; margin: 0px 0px 3px 0px; }
+.tab-btn.active { color: #00079e; border-bottom: 3px solid #667799; }
 
-.info-card-value { font-size: 15px; font-weight: 900; color: #00079e; }
+.tab-content { display: none; }
 
-.again-btn { width: 100%; padding: 16px 0px 16px 0px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 50px; font-size: 16px; font-weight: 700; cursor: pointer; transition: all .3s; font-family: 'Lora', serif; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.tab-content.active { display: block; }
 
-.again-btn:hover { background: #fdece5; color: #333333; transform: translateY(-2px); }
+.bg-mode-wrap { display: flex; gap: 10px; margin: 0px 0px 15px 0px; }
 
-.error-msg { display: none; background: #fdece5; border: 1px solid #e53935; border-radius: 8px; padding: 10px 16px 10px 16px; font-size: 13px; font-weight: 700; color: #e53935; margin: 0px 0px 16px 0px; }
+.bg-mode-btn { flex: 1; padding: 10px 0px; background: #f8f8ff; border: 1px solid #667799; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 14px; color: #00079e; font-family: 'Lora', serif; transition: all .3s; }
 
-.error-msg.show { display: block; }
+.bg-mode-btn.active, .bg-mode-btn:hover { background: #eff6ef; border-color: #667799; color: #333333; }
 
-@media(max-width:600px) { .tool-wrapper { padding: 24px 18px 24px 18px; } .stats-grid { grid-template-columns: repeat(2, 1fr); } .info-row { flex-direction: column; } .result-hero-value { font-size: 24px; } }
-</style>
+.color-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+
+.color-swatch { width: 100%; aspect-ratio: 1/1; border-radius: 8px; cursor: pointer; border: 1px solid #667799; transition: all .2s; position: relative; }
+
+.color-swatch:hover { transform: scale(1.1); border-color: #667799; }
+
+.color-swatch.active { border: 2px solid #00079e; box-shadow: 0px 0px 0px 2px #eff6ef; }
+
+.swatch-transparent { background-image: linear-gradient(45deg, #bdbdbd 25%, transparent 25%), linear-gradient(-45deg, #bdbdbd 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #bdbdbd 75%), linear-gradient(-45deg, transparent 75%, #bdbdbd 75%); background-size: 10px 10px; background-position: 0 0, 0 5px, 5px -5px, -5px 0; background-color: #f8f8ff; }
+
+.swatch-custom { display: flex; align-items: center; justify-content: center; background: #f8f8ff; border: 2px dashed #667799; overflow: hidden; }
+
+.swatch-custom input[type="color"] { position: absolute; width: 100%; height: 100%; border: none; cursor: pointer; opacity: 0; }
+
+.swatch-custom-icon { font-size: 14px; color: #4a5878; pointer-events: none; }
+
+.upload-bg-area { border: 2px dashed #667799; border-radius: 10px; padding: 20px 15px; text-align: center; cursor: pointer; background: #f8f8ff; transition: all .3s; }
+
+.upload-bg-area:hover { background: #fdece5; border-color: #667799; }
+
+.upload-bg-area i { font-size: 28px; color: #333333; margin: 0px 0px 8px 0px; display: block; }
+
+.upload-bg-area span { font-size: 14px; font-weight: 700; color: #333333; }
+
+.tool-mode-wrap { display: flex; gap: 12px; margin: 0px 0px 20px 0px; }
+
+.tool-btn { flex: 1; padding: 15px 10px; background: #f8f8ff; border: 2px solid #667799; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; color: #00079e; font-family: 'Lora', serif; transition: all .3s; font-size: 14px; }
+
+.tool-btn i { font-size: 22px; color: #4a5878; }
+
+.tool-btn:hover, .tool-btn.active { background: #eff6ef; border-color: #667799; color: #333333; }
+
+.tool-btn.active i, .tool-btn:hover i { color: #333333; }
+
+.slider-section label { font-size: 14px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; margin: 0px 0px 10px 0px; color: #333333; }
+
+.slider-section label span { color: #00079e; background: #eff6ef; padding: 2px 8px; border-radius: 4px; font-size: 13px; border: 1px solid #667799; }
+
+input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
+
+.download-btn { width: 100%; padding: 16px 0px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 50px; font-size: 16px; font-weight: 700; cursor: pointer; margin: 20px 0px 0px 0px; transition: all .3s; font-family: 'Lora', serif; display: flex; align-items: center; justify-content: center; gap: 8px; }
+
+.download-btn:hover { background: #fdece5; color: #333333; transform: translateY(-2px); }
+
+.processing-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(248,248,255,0.94); display: none; align-items: center; justify-content: center; z-index: 9999; }
+
+.processing-overlay.active { display: flex; }
+
+.processing-box { background: #ffffff; border-radius: 20px; padding: 50px; text-align: center; max-width: 480px; width: 90%; border: 1px solid #667799; box-shadow: 0px 20px 60px rgba(0,0,0,0.15); }
+
+.processing-icon { font-size: 70px; color: #333333; margin: 0px 0px 20px 0px; animation: pulse 1.5s ease-in-out infinite; }
+
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+
+.processing-title { font-size: 28px; font-weight: 900; color: #333333; margin: 0px 0px 12px 0px; }
+
+.processing-title .highlight { background: #eff6ef; color: #00079e; padding: 2px 8px; border-radius: 4px; border: 1px solid #667799; }
+
+.processing-text { font-size: 14px; color: #00079e; background: #eff6ef; padding: 10px 15px; border-radius: 8px; border: 1px solid #667799; font-weight: 700; line-height: 1.6; }
+
+@media (max-width: 1024px) { .workspace-container.active { flex-direction: column; } .controls-panel { width: 100%; position: static; } }
+
+@media (max-width: 600px) { .toolbar { gap: 5px; } .tool-icon-btn { font-size: 12px; min-width: 32px; height: 32px; padding: 0px 7px; } .zoom-label { min-width: 44px; font-size: 12px; } }
+.how-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 0px 0px 48px 0px; }
+.how-card { background: #ffffff; border: 1px solid #667799; border-radius: 12px; padding: 22px 18px; text-align: center; transition: all 0.3s ease; }
+.how-card:hover { border-color: #00079e; background: #fdece5; transform: translateY(-2px); }
+.how-icon { font-size: 32px; color: #333333; margin: 0px 0px 10px 0px; }
+.how-step { font-size: 15px; font-weight: 700; color: #333333; margin: 0px 0px 6px 0px; }
+.how-desc { font-size: 13px; color: #4a5878; }
+
+
+.file-row { display: flex; gap: 15px; align-items: flex-start; }
+
+.file-info { flex: 1; min-width: 0; }
+
+.file-meta { font-size: 13px; color: #4a5878; margin: 6px 0px 12px 0px; }
+
+.mini-btn { padding: 6px 14px 6px 14px; background: #ffffff; color: #00079e; border: 1px solid #667799; border-radius: 20px; font-size: 12px; font-weight: 700; font-family: 'Lora', serif; cursor: pointer; }
+
+.mini-btn:hover { background: #fdece5; color: #333333; }
+
+.page-panel { margin: 15px 0px 0px 0px; }
+
+.panel-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0px 0px 12px 0px; }
+
+.panel-tools .text-input { flex: 1; min-width: 160px; }
+
+.pg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 12px; max-height: 420px; overflow-y: auto; padding: 8px 8px 8px 8px; border: 1px solid #bdbdbd; border-radius: 10px; background: #f8f8ff; }
+
+.pg-item { position: relative; background: #ffffff; border: 2px solid #667799; border-radius: 8px; padding: 6px 6px 6px 6px; }
+
+.pg-item.deleted { opacity: 0.4; border-style: dashed; }
+
+.pg-img { width: 100%; height: 120px; min-height: 120px; object-fit: contain; background: #f8f8ff; display: block; }
+
+.pg-num { position: absolute; top: -8px; left: -8px; min-width: 24px; height: 24px; padding: 0px 6px 0px 6px; background: #333333; color: #ffffff; border-radius: 12px; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; z-index: 2; }
+
+.pg-del { position: absolute; top: -8px; right: -8px; width: 24px; height: 24px; background: #667799; color: #ffffff; border: none; border-radius: 50%; cursor: pointer; font-size: 12px; z-index: 2; }
+
+.pg-del:hover { background: #b3261e; }
+
+.text-input { padding: 9px 10px 9px 10px; border: 1px solid #667799; border-radius: 6px; color: #333333; background: #ffffff; font-family: 'Lora', serif; font-size: 14px; }
+
+.chip { padding: 6px 12px 6px 12px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 20px; font-size: 12px; font-weight: 700; font-family: 'Lora', serif; cursor: pointer; }
+
+.chip:hover { background: #fdece5; color: #333333; }
+
+.chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0px 10px 0px; }
+
+.sub-panel { background: #f8f8ff; border: 1px solid #667799; border-radius: 10px; padding: 14px 14px 14px 14px; margin: 0px 0px 18px 0px; }
+
+.sub-panel label.field { display: block; font-size: 13px; font-weight: 700; color: #333333; margin: 0px 0px 6px 0px; }
+
+.sub-panel input[type="range"] { width: 100%; accent-color: #00079e; margin: 0px 0px 12px 0px; }
+
+.size-row { display: flex; gap: 8px; }
+
+.size-row .text-input { flex: 1; min-width: 0; }
+
+.size-row select { flex: 0 0 90px; }
+
+.check-list { margin: 0px 0px 18px 0px; }
+
+.check-list label { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: #333333; line-height: 1.5; margin: 0px 0px 9px 0px; cursor: pointer; }
+
+.check-list input { width: 17px; height: 17px; margin: 2px 0px 0px 0px; accent-color: #00079e; flex-shrink: 0; }
+
+.check-list input:disabled + span { opacity: 0.45; }
+
+.hint { font-size: 13px; color: #333333; line-height: 1.7; margin: 0px 0px 10px 0px; }
+
+.error-note { margin: 0px 0px 15px 0px; padding: 10px 12px 10px 12px; background: #fdecea; border: 1px solid #b3261e; border-radius: 8px; color: #8c1d18; font-size: 13px; font-weight: 700; line-height: 1.6; }
+
+.summary-line { font-size: 14px; font-weight: 700; color: #333333; margin: 0px 0px 4px 0px; }
+
+.load-note { font-size: 14px; font-weight: 700; color: #00079e; margin: 0px 0px 12px 0px; text-align: center; }
+
+.result-list { max-height: 300px; overflow-y: auto; margin: 0px 0px 18px 0px; text-align: left; border: 1px solid #bdbdbd; border-radius: 10px; }
+
+.result-row { padding: 10px 12px 10px 12px; border-bottom: 1px solid #eeeeee; }
+
+.result-row:last-child { border-bottom: none; }
+
+.result-name { font-size: 13px; font-weight: 700; color: #333333; word-break: break-all; }
+
+.result-meta { font-size: 13px; color: #00079e; font-weight: 700; margin: 3px 0px 0px 0px; }
+
+.result-notes { font-size: 12px; color: #4a5878; line-height: 1.6; margin: 3px 0px 0px 0px; }
+
+.result-notes.warn { color: #8c1d18; font-weight: 700; }
+
+.result-btns { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0px 0px 0px; }
+
+.file-dl { padding: 5px 12px 5px 12px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 16px; font-size: 12px; font-weight: 700; font-family: 'Lora', serif; cursor: pointer; }
+
+.file-dl:hover { background: #fdece5; }
+
+.link-btn { display: block; text-decoration: none; text-align: center; box-sizing: border-box; }
+
+.success-box { max-height: 95%; overflow-y: auto; }
+
+.success-box .success-title { margin: 0px 0px 15px 0px; }
+
+.cmp-box { background: #ffffff; border-radius: 14px; padding: 16px 16px 16px 16px; max-width: 96%; max-height: 95%; overflow: auto; border: 1px solid #667799; text-align: center; }
+
+.cmp-grid { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+.cmp-title { font-size: 14px; font-weight: 700; color: #333333; margin: 0px 0px 8px 0px; }
+
+.cmp-grid canvas { max-width: 100%; height: auto; border: 1px solid #bdbdbd; }
+.hidden { display: none !important; }
+.summary-line { font-size: 15px; font-weight: 700; color: #00079e; margin: 0px 0px 10px 0px; width: 100%; }
+.preview-panel { min-width: 0; }
+.canvas-wrapper { overflow: auto; max-height: 560px; padding: 0px 0px 0px 0px; }
+#view { display: block; max-width: none; max-height: none; margin: 0px auto 0px auto; touch-action: auto; }
+.thumbs { display: flex; gap: 8px; overflow-x: auto; width: 100%; padding: 4px 0px 10px 0px; }
+.th { position: relative; flex: 0 0 64px; width: 64px; height: 64px; border: 2px solid #667799; border-radius: 8px; overflow: hidden; cursor: pointer; background: #f8f8ff; }
+.th.on { border-color: #00079e; box-shadow: 0px 0px 0px 2px #fdece5; }
+.th canvas { display: block; width: 64px; height: 64px; }
+.th-s { position: absolute; left: 2px; bottom: 2px; background: #333333; color: #ffffff; font-size: 11px; line-height: 1; padding: 2px 5px 2px 5px; border-radius: 8px; }
+.th-x { position: absolute; right: 2px; top: 2px; width: 20px; height: 20px; border: none; border-radius: 50%; background: #333333; color: #ffffff; font-size: 11px; cursor: pointer; padding: 0px 0px 0px 0px; line-height: 20px; }
+.tool-icon-btn.on { background: #fdece5; border-color: #00079e; }
+.lbl { display: block; font-size: 13px; font-weight: 700; color: #333333; margin: 12px 0px 4px 0px; }
+.controls-panel select.text-input, .controls-panel input.text-input { width: 100%; box-sizing: border-box; margin: 0px 0px 10px 0px; }
+.controls-panel h3.sec { font-size: 16px; font-weight: 700; margin: 20px 0px 10px 0px; color: #333333; }
+.controls-panel { width: 400px; flex-shrink: 0; box-sizing: border-box; }
+.opt-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0px 0px 12px 0px; }
+.opt-box { display: inline-flex; align-items: center; gap: 6px; border: 2px solid #667799; border-radius: 10px; padding: 8px 12px 8px 12px; background: #f8f8ff; cursor: pointer; font-size: 14px; font-weight: 700; color: #333333; }
+.opt-box.selected { background: #fdece5; border-color: #00079e; }
+.opt-box input { accent-color: #00079e; margin: 0px 0px 0px 0px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.color-in { width: 100%; height: 40px; border: 2px solid #667799; border-radius: 8px; background: #ffffff; padding: 2px 2px 2px 2px; margin: 0px 0px 10px 0px; cursor: pointer; box-sizing: border-box; }
+.warn-box { margin: 10px 0px 0px 0px; padding: 9px 12px 9px 12px; background: #fff7e0; border: 1px solid #b58900; border-radius: 8px; color: #5c4400; font-size: 13px; line-height: 1.6; font-weight: 700; }
+.size-info { background: #eff6ef; border: 1px solid #667799; border-radius: 8px; padding: 10px 14px 10px 14px; margin: 10px 0px 10px 0px; font-weight: 700; color: #00079e; font-size: 14px; line-height: 1.6; }
+.size-info:empty { display: none; }
+.tabs-header { flex-wrap: nowrap; }
+.tab-btn { min-width: 0; font-size: 12px; padding: 10px 2px 10px 2px; }
+.sec-btn { width: 100%; margin: 6px 0px 6px 0px; }
+.subj-note { font-size: 13px; color: #4a5878; line-height: 1.6; margin: 6px 0px 10px 0px; }
+.workspace-container.active { align-items: flex-start; }
+.preview-panel { width: 100%; align-items: stretch; }
+.toolbar { flex-wrap: wrap; }
+@media screen and (max-width: 1024px) { .controls-panel { width: 100%; } .workspace-container.active { flex-direction: column; align-items: stretch; } }
+@media screen and (max-width: 600px) { .upload-section-wrapper { padding: 20px 14px 20px 14px; } .two-col { grid-template-columns: 1fr 1fr; } }
+
+.res-row { display: flex; align-items: center; gap: 14px; border: 1px solid #667799; border-radius: 10px; padding: 10px 12px 10px 12px; margin: 0px 0px 10px 0px; background: #ffffff; }
+.res-row.bad { border-color: #b58900; background: #fff7e0; }
+.res-row img { width: 64px; height: 64px; object-fit: contain; border-radius: 8px; background: #f8f8ff; border: 1px solid #667799; flex-shrink: 0; }
+.res-tx { flex: 1; min-width: 0; }
+.res-name { font-weight: 700; color: #333333; font-size: 15px; word-break: break-word; }
+.res-info { font-size: 13px; color: #00079e; font-weight: 700; margin: 4px 0px 0px 0px; line-height: 1.6; }
+.res-note { font-size: 12px; color: #5c4400; margin: 4px 0px 0px 0px; line-height: 1.6; }
+.res-row .link-btn { flex-shrink: 0; padding: 10px 18px 10px 18px; border: 2px solid #667799; border-radius: 10px; background: #eff6ef; color: #00079e; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+.res-row .link-btn:hover { background: #fdece5; }
+.res-box { width: 100%; margin: 24px 0px 0px 0px; }
+.res-box h2 { font-size: 20px; font-weight: 900; margin: 0px 0px 6px 0px; color: #333333; }
+.go-btn { width: 100%; margin: 14px 0px 0px 0px; }
+.controls-panel.resizer-panel { width: 520px; flex-shrink: 0; box-sizing: border-box; position: static; }
+@media screen and (max-width: 1024px) { .controls-panel.resizer-panel { width: 100%; } }
+.g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.g3b { display: grid; grid-template-columns: 1.6fr 1fr; gap: 8px; align-items: end; }
+.g2c { display: grid; grid-template-columns: 1.6fr 1fr; gap: 10px; align-items: end; }
+.g2 > div, .g3 > div, .g3b > div { min-width: 0; }
+.pad-top { margin: 0px 0px 10px 0px; }
+.resizer-panel .controls-subtitle { display: none; }
+.resizer-panel { padding: 16px 18px 16px 18px; }
+.resizer-panel h2 { font-size: 20px; }
+.resizer-panel .tabs-header { margin: 0px 0px 8px 0px; }
+.resizer-panel .tab-btn { padding: 8px 2px 8px 2px; }
+.resizer-panel .lbl { margin: 8px 0px 3px 0px; font-size: 12px; }
+.resizer-panel .text-input, .resizer-panel select.text-input, .resizer-panel input.text-input { padding: 6px 8px 6px 8px; margin: 0px 0px 6px 0px; font-size: 13px; }
+.resizer-panel .slider-section { margin: 0px 0px 4px 0px; }
+.resizer-panel .slider-section label { margin: 0px 0px 4px 0px; font-size: 12px; }
+.resizer-panel .check-list { margin: 0px 0px 2px 0px; }
+.resizer-panel .check-list label { margin: 0px 0px 5px 0px; font-size: 12px; }
+.resizer-panel .opt-row { margin: 6px 0px 8px 0px; gap: 6px; }
+.resizer-panel .opt-box { padding: 5px 9px 5px 9px; font-size: 12px; border-radius: 8px; }
+.resizer-panel .chip-row { margin: 0px 0px 6px 0px; }
+.resizer-panel .size-info { margin: 6px 0px 6px 0px; padding: 7px 10px 7px 10px; font-size: 13px; }
+.resizer-panel .warn-box { margin: 6px 0px 6px 0px; padding: 6px 10px 6px 10px; font-size: 12px; }
+.resizer-panel .hint { font-size: 12px; margin: 0px 0px 4px 0px; line-height: 1.5; }
+.resizer-panel .mini-btn { padding: 7px 8px 7px 8px; font-size: 12px; width: 100%; box-sizing: border-box; }
+.resizer-panel .go-btn { margin: 8px 0px 0px 0px; padding: 12px 10px 12px 10px; }
+.resizer-prev { padding: 14px; }
+.upload-section-wrapper { padding: 22px 26px 22px 26px; }
+.workspace-container.active { margin: 4px 0px 0px 0px; gap: 18px; }
+.resizer-prev .summary-line { margin: 0px 0px 6px 0px; font-size: 14px; }
+.resizer-prev .thumbs { padding: 2px 0px 8px 0px; }
+#view { max-width: 100%; max-height: 380px; width: auto; height: auto; }
+.canvas-wrapper { max-height: 400px; display: flex; justify-content: center; }
+.swatch-row .color-swatch { width: 30px; height: 30px; min-width: 30px; flex: 0 0 30px; aspect-ratio: auto; padding: 0px 0px 0px 0px; border-radius: 6px; }
+.swatch-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0px 0px 10px 0px; }
+@media screen and (max-width: 600px) { .upload-section-wrapper { padding: 16px 12px 16px 12px; } .res-row { flex-wrap: wrap; } }
+
+    
+.controls-panel.resizer-panel.age-form { width: 450px; }
+@media screen and (max-width: 1024px) { .controls-panel.resizer-panel.age-form { width: 100%; } }
+.age-res { align-items: stretch; }
+.r-empty { border: 2px dashed #667799; border-radius: 12px; padding: 40px 20px 40px 20px; text-align: center; color: #4a5878; font-weight: 700; font-size: 15px; line-height: 1.7; background: #f8f8ff; }
+.r-empty.warn { border-color: #e53935; color: #b71c1c; background: #fdece5; }
+.a-hero { background: linear-gradient(135deg, #eff6ef 0%, #fdece5 100%); border-radius: 14px; padding: 16px 14px 16px 14px; text-align: center; margin: 0px 0px 10px 0px; }
+.a-hero-sub { font-size: 13px; font-weight: 700; color: #4a5878; margin: 0px 0px 4px 0px; }
+.a-hero-v { font-size: 28px; font-weight: 900; color: #00079e; line-height: 1.3; }
+.a-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0px 0px 10px 0px; }
+.a-stat { background: #f8f8ff; border: 1px solid #667799; border-radius: 10px; padding: 8px 6px 8px 6px; text-align: center; }
+.a-stat b { display: block; font-size: 16px; font-weight: 900; color: #333333; word-break: break-word; }
+.a-stat span { font-size: 11px; font-weight: 700; color: #4a5878; }
+.a-info { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0px 0px 10px 0px; }
+.a-card { background: #eff6ef; border: 1px solid #667799; border-radius: 10px; padding: 8px 10px 8px 10px; }
+.a-card span { display: block; font-size: 11px; font-weight: 700; color: #4a5878; margin: 0px 0px 2px 0px; }
+.a-card b { font-size: 13px; font-weight: 900; color: #00079e; line-height: 1.5; }
+.el-card { border-radius: 10px; padding: 10px 12px 10px 12px; margin: 0px 0px 10px 0px; border: 2px solid #667799; }
+.el-card.ok { background: #eef8ee; border-color: #2e7d32; }
+.el-card.no { background: #fdece5; border-color: #e53935; }
+.el-card #elTitle { font-weight: 900; font-size: 15px; color: #333333; margin: 0px 0px 4px 0px; }
+.el-card ul { margin: 0px 0px 0px 0px; padding: 0px 0px 0px 18px; }
+.el-card li { font-size: 13px; line-height: 1.6; color: #333333; margin: 0px 0px 2px 0px; }
+.a-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 0px 0px 10px 0px; }
+.a-table th, .a-table td { border: 1px solid #667799; padding: 5px 8px 5px 8px; text-align: left; }
+.a-table th { background: #eff6ef; color: #333333; }
+.a-table td.good { color: #1b5e20; font-weight: 700; }
+.a-table td.bad { color: #b71c1c; font-weight: 700; }
+.a-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.a-actions .mini-btn { padding: 9px 8px 9px 8px; font-size: 13px; width: 100%; box-sizing: border-box; }
+.dim { opacity: 0.55; }
+textarea.text-input { width: 100%; box-sizing: border-box; min-height: 120px; resize: vertical; font-family: 'Lora', serif; }
+@media screen and (max-width: 600px) { .a-stats { grid-template-columns: 1fr 1fr; } .a-info { grid-template-columns: 1fr; } .a-hero-v { font-size: 22px; } }
+
+    </style>
 </head>
 <body>
-<header id="header-placeholder"></header>
-<main role="main">
-<section class="section" style="margin:40px 0px 0px 0px!important">
-<div class="row-container">
-<div class="ad-manager-placeholder ad-leaderboard" data-ad-type="leaderboard"></div>
-<div class="ad-manager-placeholder ad-rectangle" data-ad-type="rectangle"></div>
-</div>
-</section>
-<section class="section-main">
-<div class="row-container">
-<div style="text-align:center;margin:0px 0px 30px 0px">
-<h1 style="font-size:36px;font-weight:900;color:#333333;margin:0px 0px 10px 0px">Age Calculator Online Free</h1>
-<p style="font-size:16px;color:#333333;margin:0px 0px 0px 0px"><a href="https://tools.rojgarsangam.in/blog/how-to-calculate-age-online-free-govt-forms">Calculate Your Exact Age</a> in Years, Months, Days, Weeks and Hours. Find Next Birthday and Day of Birth Instantly.</p>
-</div>
-<div class="tool-wrapper">
-<div id="screen1" class="tool-screen active">
-<p class="screen-title">Exact Age Calculator</p>
-<p class="screen-subtitle">Enter your date of birth and calculate your exact age instantly.</p>
-<div id="errorMsg" class="error-msg"><i class="fas fa-exclamation-circle"></i> <span id="errorText"></span></div>
-<div class="input-group">
-<label for="dobInput"><i class="fas fa-birthday-cake"></i> Date of Birth</label>
-<input type="date" id="dobInput" class="date-input">
-</div>
-<div class="input-group">
-<label for="targetInput"><i class="fas fa-calendar-check"></i> Age as on Date</label>
-<input type="date" id="targetInput" class="date-input">
-</div>
-<button class="calc-btn" id="calcBtn">
-<i class="fas fa-calculator"></i> Calculate Age
-</button>
-</div>
-<div id="screen2" class="tool-screen">
-<div class="result-hero">
-<div class="result-hero-label">Your Exact Age Is</div>
-<div class="result-hero-value" id="heroResult">—</div>
-</div>
-<div class="stats-grid">
-<div class="stat-card">
-<div class="stat-card-icon"><i class="fas fa-calendar-alt"></i></div>
-<div class="stat-card-value" id="totalMonths">—</div>
-<div class="stat-card-label">Total Months</div>
-</div>
-<div class="stat-card">
-<div class="stat-card-icon"><i class="fas fa-calendar-week"></i></div>
-<div class="stat-card-value" id="totalWeeks">—</div>
-<div class="stat-card-label">Total Weeks</div>
-</div>
-<div class="stat-card">
-<div class="stat-card-icon"><i class="fas fa-sun"></i></div>
-<div class="stat-card-value" id="totalDays">—</div>
-<div class="stat-card-label">Total Days</div>
-</div>
-<div class="stat-card">
-<div class="stat-card-icon"><i class="fas fa-clock"></i></div>
-<div class="stat-card-value" id="totalHours">—</div>
-<div class="stat-card-label">Total Hours</div>
-</div>
-<div class="stat-card">
-<div class="stat-card-icon"><i class="fas fa-stopwatch"></i></div>
-<div class="stat-card-value" id="totalMinutes">—</div>
-<div class="stat-card-label">Total Minutes</div>
-</div>
-<div class="stat-card">
-<div class="stat-card-icon"><i class="fas fa-hourglass-half"></i></div>
-<div class="stat-card-value" id="totalSeconds">—</div>
-<div class="stat-card-label">Total Seconds</div>
-</div>
-</div>
-<div class="info-row">
-<div class="info-card">
-<div class="info-card-icon"><i class="fa-solid fa-calendar-day"></i></div>
-<div>
-<div class="info-card-label">Day of Birth</div>
-<div class="info-card-value" id="dayOfBirth">—</div>
-</div>
-</div>
-<div class="info-card">
-<div class="info-card-icon"><i class="fa-solid fa-gift"></i></div>
-<div>
-<div class="info-card-label">Next Birthday</div>
-<div class="info-card-value" id="nextBirthday">—</div>
-</div>
-</div>
-</div>
-<button class="again-btn" id="againBtn">
-<i class="fas fa-redo"></i> Calculate Again
-</button>
-</div>
-</div>
-</div>
-</section>
-<section class="section-container" style="margin:40px 0px 40px 0px!important;padding:0px 0px 0px 0px!important">
-<div class="row-container">
-<h2 style="font-weight:900;margin:0px 0px 25px 0px!important;text-align:center!important;color:#333333">How to Calculate Exact Age Online</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:0px 0px 0px 0px">
-<div style="background:#ffffff;border:1px solid #667799;border-radius:12px;padding:24px 20px 24px 20px;text-align:center"><div style="font-size:36px;color:#333333;margin:0px 0px 12px 0px"><i class="fas fa-birthday-cake"></i></div><div style="font-size:16px;font-weight:700;color:#333333;margin:0px 0px 8px 0px">Step 1: Enter DOB</div><div style="font-size:13px;color:#667799">Select your Date of Birth from the date picker.</div></div>
-<div style="background:#ffffff;border:1px solid #667799;border-radius:12px;padding:24px 20px 24px 20px;text-align:center"><div style="font-size:36px;color:#333333;margin:0px 0px 12px 0px"><i class="fas fa-calendar-check"></i></div><div style="font-size:16px;font-weight:700;color:#333333;margin:0px 0px 8px 0px">Step 2: Set Target Date</div><div style="font-size:13px;color:#667799">Select the date to calculate age as on. Default is today's date.</div></div>
-<div style="background:#ffffff;border:1px solid #667799;border-radius:12px;padding:24px 20px 24px 20px;text-align:center"><div style="font-size:36px;color:#333333;margin:0px 0px 12px 0px"><i class="fas fa-calculator"></i></div><div style="font-size:16px;font-weight:700;color:#333333;margin:0px 0px 8px 0px">Step 3: Calculate</div><div style="font-size:13px;color:#667799">Click Calculate Age to get your exact age instantly.</div></div>
-<div style="background:#ffffff;border:1px solid #667799;border-radius:12px;padding:24px 20px 24px 20px;text-align:center"><div style="font-size:36px;color:#333333;margin:0px 0px 12px 0px"><i class="fas fa-poll"></i></div><div style="font-size:16px;font-weight:700;color:#333333;margin:0px 0px 8px 0px">Step 4: View Results</div><div style="font-size:13px;color:#667799">See age in years, months, days, weeks, hours and next birthday details.</div></div>
-</div>
-</div>
-</section>
-<section class="section-container" style="margin:40px 0px 40px 0px!important;padding:0px 0px 0px 0px!important">
-<div class="row-container">
-<h2 style="font-weight:900;margin:0px 0px 25px 0px!important;text-align:center!important;color:#333333">Frequently Asked Questions</h2>
-<div class="faq-list">
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>How to Calculate Exact Age?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Enter your Date of Birth and the target date, then click Calculate Age. The tool shows your exact age in years, months and days along with total days, weeks and hours lived.</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Can I Calculate Age for Any Past or Future Date?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Yes, you can set any date in the Age as on Date field to calculate your age on any past or future date.</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>How Many Days Have I Lived?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>After calculating your age, the result screen shows your total days, total weeks, total months and total hours lived from your date of birth.</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>When is My Next Birthday?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>The result screen shows exactly how many days are left until your next birthday from the target date you selected.</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Is This Age Calculator Free to Use?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Yes, this Age Calculator is completely free to use with no login, no registration and no limits on the number of calculations.</p></div></div>
-</div>
-</div>
-</section>
-<section class="section">
-<div class="row-custom">
-<div class="ad-manager-placeholder" data-ad-type="responsive"></div>
-</div>
-</section>
-</main>
-<footer id="footer-placeholder"></footer>
-<script src="/js/ad-manager.js" defer></script>
-<script src="/js/main.js"></script>
-<script>
-    const dobInput    = document.getElementById('dobInput');
-    const targetInput = document.getElementById('targetInput');
-    const screen1     = document.getElementById('screen1');
-    const screen2     = document.getElementById('screen2');
-    const errorMsg    = document.getElementById('errorMsg');
-    const errorText   = document.getElementById('errorText');
+    <header id="header-placeholder"></header>
+    <main role="main">
+    <section class="section" style="margin:40px 0px 0px 0px!important">
+        <div class="row-container">
+            <div class="ad-manager-placeholder ad-leaderboard" data-ad-type="leaderboard"></div>
+            <div class="ad-manager-placeholder ad-rectangle" data-ad-type="rectangle"></div>
+        </div>
+    </section>
 
-    const DAYS        = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-    const MONTHS_FULL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    <section class="section-main">
+        <div class="row-container">
+            <div style="text-align:center;margin:0px 0px 30px 0px">
+                <h1 style="font-size:36px;font-weight:900;color:#333333;margin:0px 0px 10px 0px">Age Calculator: सही उम्र और भर्ती की उम्र जाँच</h1>
+                <p style="font-size:16px;color:#333333;margin:0px 0px 0px 0px">जन्म तारीख़ से साल, महीने और दिन में सही उम्र निकालें और सरकारी भर्ती की उम्र सीमा एक ही स्क्रीन में जाँचें। फ्री और बिना साइन-अप।</p>
+            </div>
+<div class="upload-section-wrapper">
+<div id="errorNote" class="error-note hidden" role="alert"></div>
+<div class="workspace-container active">
+<div class="controls-panel resizer-panel age-form">
+<h2>उम्र निकालें</h2>
+<div class="tabs-header" role="tablist">
+<button type="button" class="tab-btn active" data-tab="age" role="tab" aria-selected="true">उम्र</button>
+<button type="button" class="tab-btn" data-tab="el" role="tab" aria-selected="false">भर्ती की उम्र जाँच</button>
+<button type="button" class="tab-btn" data-tab="mul" role="tab" aria-selected="false">कई तारीख़ें</button>
+</div>
+<div id="tab-age" class="tab-content active">
+<label class="lbl">जन्म तारीख़</label><div class="g3"><div><input type="number" id="bD" class="text-input" min="1" max="31" placeholder="दिन" inputmode="numeric" aria-label="जन्म तारीख़: दिन"></div><div><select id="bM" class="text-input" aria-label="जन्म तारीख़: महीना"><option value="0">जनवरी (Jan)</option><option value="1">फ़रवरी (Feb)</option><option value="2">मार्च (Mar)</option><option value="3">अप्रैल (Apr)</option><option value="4">मई (May)</option><option value="5">जून (Jun)</option><option value="6">जुलाई (Jul)</option><option value="7">अगस्त (Aug)</option><option value="8">सितंबर (Sep)</option><option value="9">अक्टूबर (Oct)</option><option value="10">नवंबर (Nov)</option><option value="11">दिसंबर (Dec)</option></select></div><div><input type="number" id="bY" class="text-input" min="1900" max="2200" placeholder="साल" inputmode="numeric" aria-label="जन्म तारीख़: साल"></div></div>
+<div class="check-list"><label><input type="checkbox" id="rem"><span>मेरी जन्म तारीख़ इस ब्राउज़र में याद रखें</span></label></div>
+<label class="lbl">इस तारीख़ पर उम्र (कट-ऑफ़ तारीख़)</label><div class="g3"><div><input type="number" id="tD" class="text-input" min="1" max="31" placeholder="दिन" inputmode="numeric" aria-label="इस तारीख़ पर उम्र (कट-ऑफ़ तारीख़): दिन"></div><div><select id="tM" class="text-input" aria-label="इस तारीख़ पर उम्र (कट-ऑफ़ तारीख़): महीना"><option value="0">जनवरी (Jan)</option><option value="1">फ़रवरी (Feb)</option><option value="2">मार्च (Mar)</option><option value="3">अप्रैल (Apr)</option><option value="4">मई (May)</option><option value="5">जून (Jun)</option><option value="6">जुलाई (Jul)</option><option value="7">अगस्त (Aug)</option><option value="8">सितंबर (Sep)</option><option value="9">अक्टूबर (Oct)</option><option value="10">नवंबर (Nov)</option><option value="11">दिसंबर (Dec)</option></select></div><div><input type="number" id="tY" class="text-input" min="1900" max="2200" placeholder="साल" inputmode="numeric" aria-label="इस तारीख़ पर उम्र (कट-ऑफ़ तारीख़): साल"></div></div>
+<button type="button" class="mini-btn" id="todayBtn">आज की तारीख़ भरें</button>
+<p class="hint">नोटिफिकेशन में लिखी कट-ऑफ़ तारीख़ भी डाल सकते हैं।</p>
+</div>
+<div id="tab-el" class="tab-content">
+<div class="check-list"><label><input type="checkbox" id="elOn"><span>भर्ती की उम्र की जाँच चालू करें</span></label></div>
+<div id="elBox" class="dim">
+<div class="g2"><div><label class="lbl" for="minAge">कम से कम उम्र (साल)</label><input type="number" id="minAge" class="text-input" min="0" step="any" placeholder="जैसे 18" inputmode="decimal"></div><div><label class="lbl" for="maxAge">ज़्यादा से ज़्यादा उम्र (साल)</label><input type="number" id="maxAge" class="text-input" min="0" step="any" placeholder="जैसे 27" inputmode="decimal"></div></div>
+<label class="lbl" for="maxMode">ज़्यादा से ज़्यादा उम्र की गिनती</label>
+<select id="maxMode" class="text-input"><option value="A">X साल पूरे न हुए हों (आम तरीका)</option><option value="B">X साल 11 महीने 29 दिन तक चलेगा</option></select>
+<label class="lbl" for="cat">श्रेणी की छूट</label>
+<select id="cat" class="text-input"><option value="gen">General / EWS (कोई छूट नहीं)</option><option value="obc">OBC (3 साल)</option><option value="sc">SC / ST (5 साल)</option><option value="pg">PwBD General / EWS (10 साल)</option><option value="po">PwBD OBC (13 साल)</option><option value="ps">PwBD SC / ST (15 साल)</option><option value="ex">पूर्व सैनिक (सेवा + 3 साल)</option></select>
+<div class="g2"><div><label class="lbl" for="extra">अपनी अतिरिक्त छूट (साल)</label><input type="number" id="extra" class="text-input" min="0" step="any" placeholder="जैसे 2" inputmode="decimal"></div><div id="svcRow" class="hidden"><label class="lbl" for="svc">सैन्य सेवा के साल</label><input type="number" id="svc" class="text-input" min="0" step="any" placeholder="जैसे 8" inputmode="decimal"></div></div>
+<div class="size-info" id="relNote"></div>
+</div>
+</div>
+<div id="tab-mul" class="tab-content">
+<label class="lbl" for="multi">और कट-ऑफ़ तारीख़ें (हर लाइन में एक, जैसे 01-01-2027)</label>
+<textarea id="multi" class="text-input" placeholder="01-01-2027&#10;01-07-2027&#10;15-03-2028"></textarea>
+<p class="hint">इन सब तारीख़ों पर आपकी उम्र नीचे दाईं तरफ़ की सूची में दिखेगी। एक बार में 12 तारीख़ें चलती हैं।</p>
+</div>
+<button type="button" class="mini-btn" id="resetBtn">सब साफ़ करें</button>
+</div>
+<div class="preview-panel resizer-prev age-res">
+<div id="rEmpty" class="r-empty"><span id="rEmptyTx">जन्म तारीख़ भरते ही उम्र यहीं दिखेगी।</span></div>
+<div id="rBody" class="hidden">
+<div class="a-hero"><div class="a-hero-sub" id="rHeroSub"></div><div class="a-hero-v" id="rHero"></div></div>
+<div class="a-stats">
+<div class="a-stat"><b id="vMon"></b><span>कुल महीने</span></div>
+<div class="a-stat"><b id="vWk"></b><span>कुल हफ़्ते</span></div>
+<div class="a-stat"><b id="vDay"></b><span>कुल दिन</span></div>
+<div class="a-stat"><b id="vHr"></b><span>कुल घंटे</span></div>
+<div class="a-stat"><b id="vMin"></b><span>कुल मिनट</span></div>
+<div class="a-stat"><b id="vSec"></b><span>कुल सेकंड</span></div>
+</div>
+<div class="a-info">
+<div class="a-card"><span>जन्म का वार</span><b id="rDow"></b></div>
+<div class="a-card"><span>अगला जन्मदिन</span><b id="rNext"></b></div>
+</div>
+<div id="rEl" class="el-card hidden"><div id="elTitle"></div><ul id="elList"></ul></div>
+<div id="rTable" class="hidden"><table class="a-table"><thead><tr><th>कट-ऑफ़ तारीख़</th><th>उम्र</th><th id="thEl">जाँच</th></tr></thead><tbody id="tblBody"></tbody></table></div>
+<div class="a-actions"><button type="button" class="mini-btn" id="copyBtn">नतीजा कॉपी करें</button><button type="button" class="mini-btn" id="waBtn">WhatsApp पर भेजें</button></div>
+</div>
+</div>
+</div>
+</div>
+        </div>
+    </section>
 
-    const today = new Date();
-    targetInput.valueAsDate = today;
+    <section class="section-container" style="padding:0px 0px 0px 0px!important">
+        <div class="row-container">
+            <h2 style="font-weight:900;margin:0px 0px 25px 0px!important;text-align:center!important;color:#333333">Age Calculator कैसे इस्तेमाल करें</h2>
+            <div class="how-grid">
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-birthday-cake"></i></div>
+                    <div class="how-step">स्टेप 1</div>
+                    <div class="how-desc">जन्म तारीख़ भरें</div>
+                </div>
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-calendar-check"></i></div>
+                    <div class="how-step">स्टेप 2</div>
+                    <div class="how-desc">कट-ऑफ़ तारीख़ भरें या आज चुनें</div>
+                </div>
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-user-check"></i></div>
+                    <div class="how-step">स्टेप 3</div>
+                    <div class="how-desc">भर्ती की उम्र जाँच चालू करें (चाहें तो)</div>
+                </div>
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-share-alt"></i></div>
+                    <div class="how-step">स्टेप 4</div>
+                    <div class="how-desc">नतीजा देखें, कॉपी करें या भेजें</div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    document.querySelectorAll('.date-input').forEach(input => {
-        input.addEventListener('click', function () {
-            try { this.showPicker(); } catch(e) { this.focus(); }
-        });
-    });
+    <section class="section-container" style="padding:0px 0px 0px 0px!important">
+        <div class="row-container">
+            <h2 style="font-weight:900;margin:0px 0px 15px 0px!important;text-align:center!important;color:#333333">उम्र निकालने और जाँचने के तरीके</h2>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">Age Calculator से आप अपनी सही उम्र साल, महीने और दिन में निकाल सकते हैं। इसके साथ सरकारी भर्ती की उम्र की जाँच भी कर सकते हैं। तारीख़ बदलते ही नतीजा उसी स्क्रीन पर बदलता है। सारा हिसाब आपके ब्राउज़र में होता है और टूल जन्म तारीख़ कहीं अपलोड नहीं करता।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">उम्र निकालना</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">जन्म तारीख़ में दिन, महीना और साल भरें। "इस तारीख़ पर उम्र" में आज की तारीख़ रहती है या आप नोटिफिकेशन की कट-ऑफ़ तारीख़ डाल सकते हैं। टूल साल, महीने और दिन में उम्र दिखाता है। साथ में कुल महीने, हफ़्ते, दिन, घंटे, मिनट और सेकंड, जन्म का वार और अगला जन्मदिन भी दिखता है।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">भर्ती की उम्र जाँच</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">"भर्ती की उम्र जाँच" टैब में कम से कम और ज़्यादा से ज़्यादा उम्र भरें। श्रेणी चुनें, जैसे General, OBC, SC, ST या PwBD। टूल छूट जोड़कर अंतिम उम्र सीमा बनाता है और "योग्य" या "योग्य नहीं" बताता है। उम्र सीमा से बाहर हो, तो कितने दिन का फ़र्क है, यह भी लिखता है। योग्य होने पर आख़िरी कट-ऑफ़ तारीख़ दिखती है। नोटिफिकेशन वाला जन्म तारीख़ का दायरा भी मिलता है।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">गिनती का तरीका</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">कुछ नोटिफिकेशन "X साल पूरे न हुए हों" लिखते हैं और कुछ "X साल तक" लिखते हैं। टूल में दोनों तरीके हैं। नोटिफिकेशन में जैसा लिखा हो, वैसा चुनें। पूर्व सैनिक और अपनी अतिरिक्त छूट का खाना भी है।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">कई तारीख़ें और शेयर</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">"कई तारीख़ें" टैब में कई कट-ऑफ़ तारीख़ें डालकर हर तारीख़ की उम्र एक तालिका में देखें। नतीजा कॉपी करें या WhatsApp पर भेजें। जन्म तारीख़ याद रखने का विकल्प चुनने पर वह सिर्फ़ आपके ब्राउज़र में सेव होती है।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">सीमाएँ</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">छूट के साल आम केंद्र सरकार के नियम हैं। राज्य और अलग-अलग भर्ती के नियम अलग हो सकते हैं। अंतिम फ़ैसला भर्ती के नोटिफिकेशन और आयोग का होता है।</p>
+            <h2 style="font-weight:900;margin:20px 0px 0px 0px!important;text-align:center!important;color:#333333">हर विकल्प का मतलब</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>जन्म तारीख़</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>दिन, महीना और 4 अंकों का साल भरें। महीना सूची से चुनें। जैसे 05 Mar 1999 के लिए दिन 5, महीना मार्च और साल 1999। गलत तारीख़ (जैसे 31 Apr) लिखने पर टूल साफ़ बताता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>इस तारीख़ पर उम्र (कट-ऑफ़ तारीख़)</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>इसमें वह तारीख़ भरें, जिस दिन की उम्र जाननी है। "आज की तारीख़ भरें" दबाने पर टूल आज की तारीख़ भर देता है। भर्ती का फॉर्म भरते समय नोटिफिकेशन में लिखी उम्र की गिनती की तारीख़ यहाँ डालें।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>मेरी जन्म तारीख़ याद रखें</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>इसे चुनने पर जन्म तारीख़ सिर्फ़ आपके ब्राउज़र में सेव होती है। अगली बार पेज खोलते ही भरी मिलती है। टूल यह तारीख़ कहीं नहीं भेजता। चुनाव हटाने पर टूल सेव की हुई तारीख़ मिटा देता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>साल, महीने और दिन में उम्र</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>यह असली कैलेंडर के हिसाब से गिनी हुई पूरी उम्र है। टूल लीप वर्ष का भी ध्यान रखता है। टूल 29 Feb को जन्मे व्यक्ति का जन्मदिन गैर-लीप वर्ष में 1 Mar मानता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>कुल महीने, हफ़्ते, दिन, घंटे, मिनट और सेकंड</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>ये आपकी उम्र को अलग-अलग इकाई में दिखाते हैं। दिन असली गिनती है। हफ़्ते दिनों को 7 से भाग देकर पूरे हफ़्ते बताते हैं। घंटे, मिनट और सेकंड कुल दिनों से निकलते हैं, इसलिए जन्म के सही समय का फ़र्क इनमें नहीं जुड़ता।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>जन्म का वार और अगला जन्मदिन</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>जन्म का वार बताता है कि आप सोमवार से रविवार में किस दिन पैदा हुए। अगला जन्मदिन में बचे दिन और वह तारीख़ दिखती है, साथ में उस दिन का वार भी। जन्मदिन आज हो, तो "आज आपका जन्मदिन है" दिखता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>भर्ती की उम्र की जाँच चालू करें</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>यह चुनने पर टूल बताता है कि आपकी उम्र भर्ती की सीमा में है या नहीं। बंद रहने पर सिर्फ़ उम्र निकलती है। इसके सारे विकल्प "भर्ती की उम्र जाँच" टैब में हैं।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>कम से कम और ज़्यादा से ज़्यादा उम्र</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>नोटिफिकेशन में लिखी न्यूनतम और अधिकतम उम्र साल में भरें। एक खाना खाली छोड़ सकते हैं। फिर टूल सिर्फ़ भरी हुई सीमा जाँचता है। कम से कम उम्र पर छूट नहीं लगती।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>ज़्यादा से ज़्यादा उम्र की गिनती</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"X साल पूरे न हुए हों" में उम्र X साल पूरी होने से पहले होनी चाहिए। इस तरीके में X साल पूरे करने वाले दिन उम्मीदवार सीमा से बाहर रहता है। "X साल 11 महीने 29 दिन तक चलेगा" में X साल के बाद 11 महीने 29 दिन और मिलते हैं। नोटिफिकेशन में जैसा लिखा हो, वही तरीका चुनें। साफ़ न लिखा हो, तो पहला तरीका आम है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>श्रेणी की छूट</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>General और EWS में कोई छूट नहीं लगती। OBC को 3, SC और ST को 5 साल की छूट लगती है। PwBD में General और EWS को 10, OBC को 13, SC और ST को 15 साल मिलते हैं। ये आम केंद्र सरकार की छूट हैं। राज्य और अलग-अलग भर्ती के नियम अलग हो सकते हैं, इसलिए नोटिफिकेशन देखें।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>अपनी अतिरिक्त छूट</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>नोटिफिकेशन में कोई और छूट लिखी हो, जैसे महिला या राज्य के निवासी की छूट, तो उसके साल यहाँ भरें। टूल उसे श्रेणी की छूट में जोड़ देता है। "कुल छूट" की लाइन में जुड़ा हुआ कुल दिखता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>पूर्व सैनिक</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>यह चुनने पर "सैन्य सेवा के साल" का खाना खुलता है। टूल सेवा के साल और 3 साल मिलाकर छूट बनाता है। असली छूट का नियम भर्ती के नोटिफिकेशन में देखें।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>योग्य या योग्य नहीं का नतीजा</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>टूल कट-ऑफ़ तारीख़ पर आपकी उम्र सीमा से जाँचता है। उम्र कम हो या ज़्यादा, तो कितने दिन का फ़र्क है, यह भी बताता है। योग्य होने पर वह आख़िरी तारीख़ दिखती है, जिस कट-ऑफ़ तक आप योग्य रहेंगे। अंतिम फ़ैसला भर्ती आयोग का होता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>जन्म तारीख़ का दायरा</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>यह नोटिफिकेशन की भाषा में बताता है कि उम्मीदवार का जन्म किस तारीख़ से पहले और किस तारीख़ के बाद का नहीं होना चाहिए। अपनी जन्म तारीख़ इस दायरे में हो, तो आप सीमा में हैं।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>कई कट-ऑफ़ तारीख़ें</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"कई तारीख़ें" टैब में हर लाइन में एक तारीख़ लिखें। जैसे 01-01-2027। टूल हर तारीख़ पर आपकी उम्र और उम्र की जाँच का नतीजा तालिका में दिखाता है। अलग-अलग भर्ती की कट-ऑफ़ तारीख़ें साथ-साथ देखने में यह काम आता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>नतीजा कॉपी करें और WhatsApp पर भेजें</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>कॉपी बटन नतीजे का सारांश कॉपी करता है। WhatsApp बटन वही सारांश WhatsApp में खोल देता है। आप किसी को भी भेज सकते हैं।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>निजता</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>टूल आपकी जन्म तारीख़ कहीं अपलोड नहीं करता। सारा हिसाब आपके ब्राउज़र में होता है।</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    function showError(msg) { errorText.textContent = msg; errorMsg.classList.add('show'); }
-    function hideError()    { errorMsg.classList.remove('show'); }
+    <section class="section">
+        <div class="row-custom">
+            <div class="ad-manager-placeholder" data-ad-type="responsive"></div>
+        </div>
+    </section>
 
-    function formatNum(n) {
-        if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
-        if (n >= 100000)  return (n / 100000).toFixed(1) + 'L';
-        return n.toLocaleString('en-IN');
-    }
 
-    document.getElementById('calcBtn').addEventListener('click', () => {
-        hideError();
-        const dobVal    = dobInput.value;
-        const targetVal = targetInput.value;
+    </main>
+    <footer id="footer-placeholder"></footer>
+    <script>
+const $=id=>document.getElementById(id);
 
-        if (!dobVal)    { showError('Please enter your Date of Birth.'); return; }
-        if (!targetVal) { showError('Please enter the target date.'); return; }
+const MS=864e5;
 
-        const dob    = new Date(dobVal);
-        const target = new Date(targetVal);
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 
-        if (dob > target) { showError('Date of Birth cannot be after the target date.'); return; }
+const DAYH=["रविवार","सोमवार","मंगलवार","बुधवार","गुरुवार","शुक्रवार","शनिवार"];
 
-        let years  = target.getFullYear() - dob.getFullYear();
-        let months = target.getMonth()    - dob.getMonth();
-        let days   = target.getDate()     - dob.getDate();
+const CATS={gen:["General / EWS",0],obc:["OBC",3],sc:["SC / ST",5],pg:["PwBD (General / EWS)",10],po:["PwBD (OBC)",13],ps:["PwBD (SC / ST)",15],ex:["पूर्व सैनिक",0],none:["कोई छूट नहीं",0]};
 
-        if (days < 0) {
-            months--;
-            days += new Date(target.getFullYear(), target.getMonth(), 0).getDate();
-        }
-        if (months < 0) { years--; months += 12; }
+let last=null;
 
-        const diffMs    = target - dob;
-        const totalDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
-        const totalWeeks  = Math.floor(totalDays / 7);
-        const totalMonths = years * 12 + months;
-        const totalHours  = totalDays * 24;
-        const totalMins   = totalHours * 60;
-        const totalSecs   = totalMins  * 60;
+function utc(y,m,d){const t=new Date(0);t.setUTCFullYear(y,m,d);t.setUTCHours(0,0,0,0);return t.getTime()}
 
-        const dobDay  = DAYS[dob.getDay()];
-        const dobDate = dob.getDate() + ' ' + MONTHS_FULL[dob.getMonth()] + ' ' + dob.getFullYear();
+function parts(t){const d=new Date(t);return{y:d.getUTCFullYear(),m:d.getUTCMonth(),d:d.getUTCDate()}}
 
-        let nextBday = new Date(target.getFullYear(), dob.getMonth(), dob.getDate());
-        if (nextBday <= target) nextBday.setFullYear(nextBday.getFullYear() + 1);
-        const daysToNext = Math.ceil((nextBday - target) / (1000 * 60 * 60 * 24));
+function leap(y){return y%4===0&&y%100!==0||y%400===0}
 
-        const yStr = years  + (years  === 1 ? ' Year'  : ' Years');
-        const mStr = months + (months === 1 ? ' Month' : ' Months');
-        const dStr = days   + (days   === 1 ? ' Day'   : ' Days');
+function dim(y,m){return parts(utc(y,m+1,0)).d}
 
-        document.getElementById('heroResult').innerHTML    = '<span>' + yStr + '</span>, ' + mStr + ', ' + dStr;
-        document.getElementById('totalMonths').textContent  = formatNum(totalMonths);
-        document.getElementById('totalWeeks').textContent   = formatNum(totalWeeks);
-        document.getElementById('totalDays').textContent    = formatNum(totalDays);
-        document.getElementById('totalHours').textContent   = formatNum(totalHours);
-        document.getElementById('totalMinutes').textContent = formatNum(totalMins);
-        document.getElementById('totalSeconds').textContent = formatNum(totalSecs);
-        document.getElementById('dayOfBirth').textContent   = dobDay + ', ' + dobDate;
-        document.getElementById('nextBirthday').textContent = daysToNext === 0 ? 'Today!' : daysToNext + ' Days Left';
+function validDate(y,m,d){if(!(y>=1900&&y<=2200)||!(d>=1&&d<=31))return false;const p=parts(utc(y,m,d));return p.y===y&&p.m===m&&p.d===d}
 
-        screen1.classList.remove('active');
-        screen2.classList.add('active');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+function fmtDate(t){const p=parts(t);return String(p.d).padStart(2,"0")+" "+MON[p.m]+" "+p.y}
 
-    document.getElementById('againBtn').addEventListener('click', () => {
-        dobInput.value          = '';
-        targetInput.valueAsDate = today;
-        hideError();
-        screen2.classList.remove('active');
-        screen1.classList.add('active');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-</script>
+function num(n){return Number(n).toLocaleString("en-IN")}
+
+function addYears(t,n){const p=parts(t);const y=p.y+n;if(p.m===1&&p.d===29&&!leap(y))return utc(y,2,1);return utc(y,p.m,p.d)}
+
+function ageOf(dob,tg){const a=parts(dob);const b=parts(tg);let y=b.y-a.y;let m=b.m-a.m;let d=b.d-a.d;if(d<0){m--;const pm=b.m===0?11:b.m-1;const py=b.m===0?b.y-1:b.y;d+=dim(py,pm)}if(m<0){y--;m+=12}return{y:y,m:m,d:d}}
+
+function ymd(a){return a.y+" साल, "+a.m+" महीने, "+a.d+" दिन"}
+
+function readDate(p){const ds=$(p+"D").value.trim();const ys=$(p+"Y").value.trim();if(!ds&&!ys)return{empty:true};const d=parseInt(ds,10);const m=parseInt($(p+"M").value,10);const y=parseInt(ys,10);if(!validDate(y,m,d))return{bad:true};return{t:utc(y,m,d),y:y,m:m,d:d}}
+
+function setErr(msg){const e=$("errorNote");e.textContent=msg;e.classList.toggle("hidden",!msg)}
+
+function todayFill(){const n=new Date;$("tD").value=n.getDate();$("tM").value=n.getMonth();$("tY").value=n.getFullYear()}
+
+function relaxYears(){const c=$("cat").value;let r=CATS[c][1];if(c==="ex")r+=3+Math.max(0,parseFloat($("svc").value)||0);r+=Math.max(0,parseFloat($("extra").value)||0);return r}
+
+function optNum(id){const v=$(id).value.trim();if(v==="")return null;const n=parseFloat(v);return isNaN(n)||n<0?null:n}
+
+function limitInfo(){const mn=optNum("minAge");const mx=optNum("maxAge");const R=relaxYears();const effMax=mx===null?null:mx+R;const mode=$("maxMode").value;const lim=effMax===null?null:mode==="B"?Math.floor(effMax)+1:Math.floor(effMax);return{mn:mn,mx:mx,R:R,effMax:effMax,lim:lim,mode:mode}}
+
+function checkAge(dob,tg,L){const out={ok:true,msgs:[]};if(L.mn!==null){const reach=addYears(dob,L.mn);if(reach>tg){out.ok=false;const dd=Math.round((reach-tg)/MS);out.msgs.push("उम्र कम है। न्यूनतम "+L.mn+" साल पूरे होने में "+num(dd)+" दिन बाकी हैं ("+fmtDate(reach)+")।")}}if(L.lim!==null){const lt=addYears(dob,L.lim);const lastOk=lt-MS;if(lt<=tg){out.ok=false;const dd=Math.round((tg-lastOk)/MS);out.msgs.push("उम्र ज़्यादा है। आप उम्र की सीमा से "+num(dd)+" दिन ऊपर हैं।")}else out.lastOk=lastOk}return out}
+
+function windowDates(tg,L){const cp=parts(tg);let earliest=null;let latest=null;if(L.lim!==null){let t0=utc(cp.y-L.lim,cp.m,cp.d);while(addYears(t0,L.lim)<=tg)t0+=MS;while(addYears(t0-MS,L.lim)>tg)t0-=MS;earliest=t0}if(L.mn!==null){let t1=utc(cp.y-L.mn,cp.m,cp.d);while(addYears(t1,L.mn)>tg)t1-=MS;while(addYears(t1+MS,L.mn)<=tg)t1+=MS;latest=t1}return{earliest:earliest,latest:latest}}
+
+function parseLines(){const rows=[];$("multi").value.split(/\n/).forEach(ln=>{const s=ln.trim();if(!s||rows.length>=12)return;const m=s.match(/^(\d{1,2})[\/\-. ](\d{1,2})[\/\-. ](\d{4})$/);if(!m){rows.push({raw:s,bad:true});return}const d=+m[1];const mo=+m[2]-1;const y=+m[3];if(!validDate(y,mo,d))rows.push({raw:s,bad:true});else rows.push({t:utc(y,mo,d)})});return rows}
+
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+
+function compute(){setErr("");const b=readDate("b");const t=readDate("t");saveDob(b);if(b.bad){showEmpty("जन्म तारीख़ सही नहीं है। दिन, महीना और 4 अंकों का साल जाँचें।");return}if(t.bad){showEmpty('"इस तारीख़ पर उम्र" सही नहीं है। दिन, महीना और 4 अंकों का साल जाँचें।');return}if(b.empty){showEmpty("");return}if(t.empty){showEmpty('"इस तारीख़ पर उम्र" भरें या "आज" दबाएँ।');return}if(b.t>t.t){showEmpty("जन्म तारीख़ कट-ऑफ़ तारीख़ के बाद की है। तारीख़ें जाँचें।");return}const a=ageOf(b.t,t.t);const days=Math.round((t.t-b.t)/MS);const months=a.y*12+a.m;$("rEmpty").classList.add("hidden");$("rBody").classList.remove("hidden");$("rHero").textContent=ymd(a);$("rHeroSub").textContent=fmtDate(t.t)+" को उम्र";$("vMon").textContent=num(months);$("vWk").textContent=num(Math.floor(days/7));$("vDay").textContent=num(days);$("vHr").textContent=num(days*24);$("vMin").textContent=num(days*1440);$("vSec").textContent=num(days*86400);$("rDow").textContent=DAYH[new Date(b.t).getUTCDay()]+", "+fmtDate(b.t);let nextTxt;if(a.m===0&&a.d===0&&days>0)nextTxt="आज आपका जन्मदिन है!";else{const nb=addYears(b.t,a.y+1);const left=Math.round((nb-t.t)/MS);nextTxt=num(left)+" दिन बाकी ("+DAYH[new Date(nb).getUTCDay()]+", "+fmtDate(nb)+")"}$("rNext").textContent=nextTxt;const lines=["जन्म तारीख़: "+fmtDate(b.t)+" ("+DAYH[new Date(b.t).getUTCDay()]+")",fmtDate(t.t)+" को उम्र: "+ymd(a),"कुल दिन: "+num(days)+" | कुल महीने: "+num(months),"अगला जन्मदिन: "+nextTxt];const eb=$("rEl");eb.classList.add("hidden");let L=null;if($("elOn").checked){L=limitInfo();if(L.mn!==null||L.lim!==null){const r=checkAge(b.t,t.t,L);const w=windowDates(t.t,L);eb.classList.remove("hidden");eb.className="el-card "+(r.ok?"ok":"no");$("elTitle").textContent=r.ok?"योग्य: आपकी उम्र सीमा के अंदर है":"योग्य नहीं: उम्र सीमा के बाहर है";const ul=$("elList");ul.innerHTML="";r.msgs.forEach(m=>ul.appendChild(el("li","",m)));if(L.lim!==null){const catName=CATS[$("cat").value][0];ul.appendChild(el("li","","ज़्यादा से ज़्यादा उम्र: "+L.mx+" साल + छूट "+L.R+" साल ("+catName+") = "+L.effMax+" साल।"));if(r.ok&&r.lastOk)ul.appendChild(el("li","","आप "+fmtDate(r.lastOk)+" तक की कट-ऑफ़ तारीख़ पर योग्य रहेंगे। इसमें "+num(Math.round((r.lastOk-t.t)/MS))+" दिन बाकी हैं।"))}let wt="जन्म तारीख़ का दायरा: ";const bits=[];if(w.earliest!==null)bits.push(fmtDate(w.earliest)+" से पहले जन्म न हो");if(w.latest!==null)bits.push(fmtDate(w.latest)+" के बाद जन्म न हो");ul.appendChild(el("li","",wt+bits.join(", ")));lines.push((r.ok?"योग्य":"योग्य नहीं")+" ("+CATS[$("cat").value][0]+", छूट "+L.R+" साल)")}}const tb=$("rTable");tb.classList.add("hidden");const rows=parseLines();if(rows.length){tb.classList.remove("hidden");const body=$("tblBody");body.innerHTML="";const showEl=$("elOn").checked&&L&&(L.mn!==null||L.lim!==null);$("thEl").classList.toggle("hidden",!showEl);rows.forEach(rw=>{const tr=document.createElement("tr");if(rw.bad){tr.appendChild(el("td","",rw.raw));const td=el("td","bad","तारीख़ गलत है");td.colSpan=showEl?3:2;tr.appendChild(td)}else if(rw.t<b.t){tr.appendChild(el("td","",fmtDate(rw.t)));const td=el("td","bad","जन्म से पहले की तारीख़");td.colSpan=showEl?3:2;tr.appendChild(td)}else{const ag=ageOf(b.t,rw.t);tr.appendChild(el("td","",fmtDate(rw.t)));tr.appendChild(el("td","",ymd(ag)));if(showEl){const ck=checkAge(b.t,rw.t,L);tr.appendChild(el("td",ck.ok?"good":"bad",ck.ok?"योग्य":"योग्य नहीं"));lines.push(fmtDate(rw.t)+": "+ymd(ag)+" ("+(ck.ok?"योग्य":"योग्य नहीं")+")")}else lines.push(fmtDate(rw.t)+": "+ymd(ag))}body.appendChild(tr)})}last=lines.join("\n")}
+
+function showEmpty(msg){$("rBody").classList.add("hidden");$("rEmpty").classList.remove("hidden");$("rEmptyTx").textContent=msg||"जन्म तारीख़ भरते ही उम्र यहीं दिखेगी।";$("rEmpty").classList.toggle("warn",!!msg);last=null}
+
+function saveDob(b){try{if($("rem").checked&&b&&b.t!==undefined)localStorage.setItem("rs-age-dob",JSON.stringify({d:b.d,m:b.m,y:b.y}));if(!$("rem").checked)localStorage.removeItem("rs-age-dob")}catch(e){}}
+
+function loadDob(){try{const v=JSON.parse(localStorage.getItem("rs-age-dob")||"null");if(v&&validDate(v.y,v.m,v.d)){$("bD").value=v.d;$("bM").value=v.m;$("bY").value=v.y;$("rem").checked=true}}catch(e){}}
+
+async function copyText(txt){try{await navigator.clipboard.writeText(txt);return true}catch(e){const ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(er){}ta.remove();return ok}}
+
+function pickTab(name){document.querySelectorAll(".tab-btn").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);b.setAttribute("aria-selected",on?"true":"false")});document.querySelectorAll(".tab-content").forEach(p=>p.classList.toggle("active",p.id==="tab-"+name))}
+
+function syncCat(){$("svcRow").classList.toggle("hidden",$("cat").value!=="ex");const L=limitInfo();$("relNote").textContent="कुल छूट: "+L.R+" साल"}
+
+document.querySelectorAll(".tab-btn").forEach(b=>b.addEventListener("click",()=>pickTab(b.dataset.tab)));
+
+["bD","bM","bY","tD","tM","tY","minAge","maxAge","maxMode","cat","extra","svc","multi","elOn","rem"].forEach(id=>$(id).addEventListener("input",()=>{syncCat();compute()}));
+
+$("elOn").addEventListener("change",()=>{$("elBox").classList.toggle("dim",!$("elOn").checked)});
+
+$("todayBtn").addEventListener("click",()=>{todayFill();compute()});
+
+$("resetBtn").addEventListener("click",()=>{["bD","bY","minAge","maxAge","extra","svc","multi"].forEach(i=>{$(i).value=""});$("bM").value="0";$("cat").value="gen";$("maxMode").value="A";$("rem").checked=false;$("elOn").checked=false;$("elBox").classList.add("dim");todayFill();syncCat();compute();try{localStorage.removeItem("rs-age-dob")}catch(e){}});
+
+$("copyBtn").addEventListener("click",async()=>{if(!last)return;const ok=await copyText(last+"\nRojgar Sangam Tools: https://tools.rojgarsangam.in/tools/age-calculator");$("copyBtn").textContent=ok?"कॉपी हो गया":"कॉपी नहीं हुआ";setTimeout(()=>{$("copyBtn").textContent="नतीजा कॉपी करें"},2e3)});
+
+$("waBtn").addEventListener("click",()=>{if(!last)return;window.open("https://wa.me/?text="+encodeURIComponent(last+"\nhttps://tools.rojgarsangam.in/tools/age-calculator"),"_blank","noopener")});
+
+loadDob();
+
+todayFill();
+
+$("elBox").classList.add("dim");
+
+syncCat();
+
+compute();
+    </script>
+    <script src="/js/ad-manager.js" defer></script>
+    <script src="/js/main.js" defer></script>
 </body>
 </html>
