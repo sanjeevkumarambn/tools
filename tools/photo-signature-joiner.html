@@ -1,494 +1,1042 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Photo Signature Joiner Online Free - Merge Photo and Signature</title>
-<meta name="description" content="Photo Signature Joiner Online Free. Merge Photo and Signature into One Image. Crop, Set Standard Sizes, Compress to KB. Perfect for Government Forms. JPG PNG Supported.">
-<meta name="keywords" content="photo signature joiner, merge photo and signature, join photo signature online, photo sign combiner, government form photo signature">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
-<link rel="canonical" href="https://tools.rojgarsangam.in/tools/photo-signature-joiner">
-<link rel="preconnect" href="https://tools.rojgarsangam.in" crossorigin>
-<link rel="dns-prefetch" href="https://tools.rojgarsangam.in">
-<link rel="preconnect" href="https://cdnjs.cloudflare.com">
-<link rel="preload" href="/fonts/lora-v37-latin-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"></noscript>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Photo Signature Joiner Online Free","url":"https://tools.rojgarsangam.in/tools/photo-signature-joiner","description":"Merge Photo and Signature into One Image Online Free.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will the Final Image Be Exactly the Selected Size?","acceptedAnswer":{"@type":"Answer","text":"Yes. If you select 413x531 px then final output will be exactly 413x531 px."}},{"@type":"Question","name":"Can I Crop Photo Before Joining?","acceptedAnswer":{"@type":"Answer","text":"Yes, crop tool opens automatically after upload."}},{"@type":"Question","name":"Is My Image Safe?","acceptedAnswer":{"@type":"Answer","text":"Yes, everything happens in your browser. Nothing is uploaded to any server."}}]}</script>
-<style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Signature Joiner: फ़ोटो और हस्ताक्षर जोड़ें, Crop, DPI और KB सेट करें (फ्री)</title>
+    <meta name="description" content="फ़ोटो और हस्ताक्षर को पहले Crop करें, फिर एक इमेज में जोड़ें या अलग-अलग डाउनलोड करें। नाप, DPI, KB और बॉर्डर का रंग खुद तय करें। फ्री, फ़ाइल अपलोड नहीं होती।">
+    <meta name="keywords" content="Photo Signature Joiner, Merge Photo and Signature, फ़ोटो और हस्ताक्षर जोड़ें, Photo Signature in One Image, Signature Crop, Photo Signature KB, Photo Signature DPI, Photo Signature Combine">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
+    <link rel="canonical" href="https://tools.rojgarsangam.in/tools/photo-signature-joiner">
+    <meta property="og:locale" content="hi_IN">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tools.rojgarsangam.in/tools/photo-signature-joiner">
+    <meta property="og:title" content="Photo Signature Joiner: फ़ोटो और हस्ताक्षर जोड़ें, Crop, DPI और KB सेट करें (फ्री)">
+    <meta property="og:description" content="फ़ोटो और हस्ताक्षर को पहले Crop करें, फिर एक इमेज में जोड़ें या अलग-अलग डाउनलोड करें। नाप, DPI, KB और बॉर्डर का रंग खुद तय करें। फ्री, फ़ाइल अपलोड नहीं होती।">
+    <meta property="og:image" content="https://tools.rojgarsangam.in/images/og/photo-signature-joiner-online-free-rojgar-sangam.webp">
+    <meta property="og:image:secure_url" content="https://tools.rojgarsangam.in/images/og/photo-signature-joiner-online-free-rojgar-sangam.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:alt" content="Photo Signature Joiner - Rojgar Sangam Tools">
+    <meta property="og:site_name" content="Rojgar Sangam Tools">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tools.rojgarsangam.in/tools/photo-signature-joiner">
+    <meta name="twitter:title" content="Photo Signature Joiner: फ़ोटो और हस्ताक्षर जोड़ें, Crop, DPI और KB सेट करें (फ्री)">
+    <meta name="twitter:description" content="फ़ोटो और हस्ताक्षर को पहले Crop करें, फिर एक इमेज में जोड़ें या अलग-अलग डाउनलोड करें। नाप, DPI, KB और बॉर्डर का रंग खुद तय करें। फ्री, फ़ाइल अपलोड नहीं होती।">
+    <meta name="twitter:image" content="https://tools.rojgarsangam.in/images/og/photo-signature-joiner-online-free-rojgar-sangam.webp">
+    <meta name="twitter:image:alt" content="Photo Signature Joiner - Rojgar Sangam Tools">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/RGSG-Avtar.png">
+    <link rel="apple-touch-icon" href="/images/RGSG-Avtar.png">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preload" href="/fonts/lora-v37-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/noto-serif-devanagari-500.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"></noscript>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Photo Signature Joiner","url":"https://tools.rojgarsangam.in/tools/photo-signature-joiner","description":"फ़ोटो और हस्ताक्षर को पहले Crop करें, फिर एक इमेज में जोड़ें या अलग-अलग डाउनलोड करें। नाप, DPI, KB और बॉर्डर का रंग खुद तय करें। फ्री, फ़ाइल अपलोड नहीं होती।","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"hi-IN","isAccessibleForFree":true,"image":"https://tools.rojgarsangam.in/images/og/photo-signature-joiner-online-free-rojgar-sangam.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+    
+    <style>
 body { background: #f8f9fa; }
 
 #header-placeholder { background-color: #ffffff !important; width: 100%; display: block; position: relative; z-index: 1000; }
 
 #footer-placeholder { border-top: 1px solid rgba(0, 0, 0, 0.06) !important; width: 100%; display: block; position: relative; }
 
-.section-main { margin: 40px 0px 40px 0px !important; }
+.section-main { margin: 40px 0px !important; }
 
-.tool-wrapper { background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0px 4px 20px rgba(0,0,0,0.08); border: 1px solid #667799; }
+.upload-section-wrapper { background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0px 4px 20px rgba(0,0,0,0.08); border: 1px solid #667799; }
 
-.upload-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 0px 0px 30px 0px; }
+.upload-area { border: 3px dashed #667799; border-radius: 16px; padding: 60px 20px; text-align: center; cursor: pointer; background: #f8f8ff; transition: all .3s; max-width: 700px; margin: 0px auto; }
 
-.upload-box { border: 3px dashed #667799; border-radius: 14px; padding: 28px 16px; text-align: center; cursor: pointer; background: #f8f8ff; transition: all .3s; position: relative; }
+.upload-area:hover, .upload-area.dragover { border-color: #667799; background: #fdece5; }
 
-.upload-box:hover, .upload-box.dragover { border-color: #667799; background: #fdece5; }
+.upload-icon { font-size: 48px; color: #333333; margin: 0px 0px 20px 0px; }
 
-.upload-box.has-file { border-color: #00c853; border-style: solid; background: #eff6ef; }
+.upload-text { font-size: 20px; font-weight: 700; color: #333333; margin: 0px 0px 10px 0px; }
 
-.upload-box-icon { font-size: 32px; color: #333333; margin: 0px 0px 10px 0px; }
+.upload-subtext { font-size: 14px; color: #4a5878; }
 
-.upload-box-title { font-size: 15px; font-weight: 700; color: #333333; margin: 0px 0px 5px 0px; }
+.workspace-container { display: none; }
 
-.upload-box-sub { font-size: 12px; color: #667799; }
+.workspace-container.active { display: flex; gap: 30px; margin: 30px 0px 0px 0px; align-items: flex-start; }
 
-.upload-thumb { width: 100%; max-height: 140px; object-fit: contain; border-radius: 6px; margin: 10px 0px 0px 0px; display: none; }
+.preview-panel { flex: 1; background: #ffffff; border-radius: 12px; border: 1px solid #667799; padding: 20px; display: flex; flex-direction: column; align-items: center; }
 
-.upload-badge { display: none; background: #eff6ef; border: 1px solid #667799; border-radius: 6px; padding: 4px 8px; font-size: 11px; font-weight: 700; color: #00079e; margin: 8px 0px 0px 0px; }
+.canvas-wrapper { width: 100%; overflow: hidden; border-radius: 8px; border: 1px solid #bdbdbd; background-image: linear-gradient(45deg, #bdbdbd 25%, transparent 25%), linear-gradient(-45deg, #bdbdbd 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #bdbdbd 75%), linear-gradient(-45deg, transparent 75%, #bdbdbd 75%); background-size: 20px 20px; background-position: 0 0, 0 10px, 10px -10px, -10px 0; background-color: #f8f8ff; position: relative; height: 480px; display: flex; align-items: center; justify-content: center; touch-action: none; }
 
-.recrop-btn { display: none; margin: 8px 0px 0px 0px; padding: 6px 14px; background: #ffffff; border: 2px solid #667799; border-radius: 20px; font-size: 12px; font-weight: 700; color: #00079e; cursor: pointer; font-family: 'Lora', serif; transition: all .2s; }
+#editorCanvas { max-width: 100%; max-height: 480px; display: block; transform-origin: 0 0; cursor: none; }
 
-.recrop-btn:hover { background: #eff6ef; }
+#cursorCircle { position: fixed; border-radius: 50%; pointer-events: none; z-index: 9999; transform: translate(-50%, -50%); display: none; border: 2px solid #e53935; background: rgba(229,57,53,0.08); }
 
-.settings-wrapper { background: #f8f8ff; border: 1px solid #667799; border-radius: 14px; padding: 24px; margin: 0px; }
+.toolbar { display: flex; gap: 8px; margin: 12px 0px 0px 0px; align-items: center; justify-content: center; flex-wrap: wrap; }
 
-.settings-title { font-size: 16px; font-weight: 900; color: #333333; margin: 0px 0px 18px 0px; display: flex; align-items: center; gap: 8px; }
+.tool-icon-btn { height: 36px; min-width: 36px; padding: 0px 10px; background: #eff6ef; border: 1px solid #667799; border-radius: 8px; font-size: 13px; cursor: pointer; color: #00079e; display: flex; align-items: center; justify-content: center; gap: 5px; font-weight: 700; font-family: 'Lora', serif; transition: all .2s; white-space: nowrap; }
 
-.settings-title i { color: #333333; }
+.tool-icon-btn:hover { background: #fdece5; color: #333333; }
 
-.form-group label { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 700; color: #333333; margin: 0px 0px 8px 0px; }
+.tool-icon-btn:disabled { opacity: .4; cursor: not-allowed; }
 
-.form-group label i { color: #333333; font-size: 12px; }
+.zoom-label { font-size: 13px; font-weight: 700; color: #333333; min-width: 52px; text-align: center; background: #f8f8ff; border: 1px solid #667799; border-radius: 6px; padding: 4px 8px; }
 
-.form-select { width: 100%; padding: 10px 12px; border: 2px solid #bdbdbd; border-radius: 8px; font-size: 13px; font-family: 'Lora', serif; color: #333333; background: #ffffff; box-sizing: border-box; cursor: pointer; transition: border .2s; }
+.toolbar-sep { width: 1px; height: 28px; background: #bdbdbd; margin: 0px 2px; }
 
-.form-select:focus { outline: none; border-color: #667799; }
+.add-more-btn { width: 50px; height: 50px; background: #eff6ef; color: #00079e; border: 2px solid #667799; border-radius: 50%; font-size: 22px; cursor: pointer; transition: all .3s; display: flex; align-items: center; justify-content: center; margin: 10px 0px 0px 0px; }
 
-.form-input { width: 100%; padding: 10px 12px; border: 2px solid #bdbdbd; border-radius: 8px; font-size: 13px; font-family: 'Lora', serif; color: #333333; background: #ffffff; box-sizing: border-box; transition: border .2s; }
+.add-more-btn:hover { background: #fdece5; color: #333333; border-color: #667799; }
 
-.form-input:focus { outline: none; border-color: #667799; }
+.controls-panel { width: 380px; background: #ffffff; border: 1px solid #667799; border-radius: 12px; padding: 25px; height: fit-content; position: sticky; top: 100px; display: flex; flex-direction: column; }
 
-.custom-row { display: none; margin: 10px 0px 0px 0px; }
+.controls-panel h2 { font-size: 24px; font-weight: 900; color: #333333; margin: 0px 0px 5px 0px; }
 
-.custom-row-inner { display: flex; gap: 10px; }
+.controls-subtitle { font-size: 14px; color: #00079e; background: #eff6ef; padding: 6px 10px; border-radius: 6px; border: 1px solid #667799; margin: 0px 0px 20px 0px; display: inline-block; }
 
-.divider { height: 1px; background: #bdbdbd; margin: 20px 0px; }
+.tabs-header { display: flex; margin: 0px 0px 20px 0px; border-bottom: 2px solid #bdbdbd; }
 
-.kb-section-label { font-size: 13px; font-weight: 700; color: #333333; margin: 0px 0px 10px 0px; display: flex; align-items: center; gap: 6px; }
+.tab-btn { flex: 1; background: transparent; border: none; border-bottom: 3px solid transparent; font-size: 13px; font-weight: 700; color: #4a5878; cursor: pointer; padding: 10px 5px; transition: all .3s; font-family: 'Lora', serif; margin: 0px 0px -2px 0px; }
 
-.kb-section-label i { color: #333333; }
+.tab-btn:hover { color: #00079e; }
 
-.kb-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0px 0px 10px 0px; }
+.tab-btn.active { color: #00079e; border-bottom: 3px solid #667799; }
 
-.kb-btn { padding: 9px 6px; background: #eff6ef; border: 1px solid #667799; border-radius: 8px; font-size: 12px; font-weight: 700; color: #333333; cursor: pointer; font-family: 'Lora', serif; transition: all .2s; text-align: center; }
+.tab-content { display: none; }
 
-.kb-btn:hover, .kb-btn.active { background: #fdece5; border-color: #667799; border-radius: 8px; color: #00079e; }
+.tab-content.active { display: block; }
 
-.join-btn { width: 100%; padding: 17px 0px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 50px; font-size: 17px; font-weight: 700; cursor: pointer; margin: 22px 0px 0px 0px; transition: all .3s; font-family: 'Lora', serif; display: flex; align-items: center; justify-content: center; gap: 10px; }
+.bg-mode-wrap { display: flex; gap: 10px; margin: 0px 0px 15px 0px; }
 
-.join-btn:hover { background: #fdece5; color: #333333; border: 1px solid #667799; border-radius: 50px; transform: translateY(-2px); }
+.bg-mode-btn { flex: 1; padding: 10px 0px; background: #f8f8ff; border: 1px solid #667799; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 14px; color: #00079e; font-family: 'Lora', serif; transition: all .3s; }
 
-.result-container { display: none; }
+.bg-mode-btn.active, .bg-mode-btn:hover { background: #eff6ef; border-color: #667799; color: #333333; }
 
-.result-container.active { display: flex; gap: 30px; margin: 30px 0px 0px 0px; align-items: flex-start; }
+.color-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
 
-.result-canvas-wrap { flex: 1; background: #ffffff; border-radius: 12px; border: 1px solid #667799; padding: 20px; display: flex; flex-direction: column; align-items: center; }
+.color-swatch { width: 100%; aspect-ratio: 1/1; border-radius: 8px; cursor: pointer; border: 1px solid #667799; transition: all .2s; position: relative; }
 
-#outputCanvas { max-width: 100%; height: auto; display: block; border: 2px solid #bdbdbd; border-radius: 4px; }
+.color-swatch:hover { transform: scale(1.1); border-color: #667799; }
 
-.img-info { width: 100%; margin: 14px 0px 0px 0px; display: flex; gap: 8px; flex-wrap: wrap; }
+.color-swatch.active { border: 2px solid #00079e; box-shadow: 0px 0px 0px 2px #eff6ef; }
 
-.info-badge { background: #eff6ef; border: 1px solid #667799; border-radius: 6px; padding: 5px 10px; font-size: 12px; font-weight: 700; color: #333333; }
+.swatch-transparent { background-image: linear-gradient(45deg, #bdbdbd 25%, transparent 25%), linear-gradient(-45deg, #bdbdbd 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #bdbdbd 75%), linear-gradient(-45deg, transparent 75%, #bdbdbd 75%); background-size: 10px 10px; background-position: 0 0, 0 5px, 5px -5px, -5px 0; background-color: #f8f8ff; }
 
-.info-badge span { color: #00079e; }
+.swatch-custom { display: flex; align-items: center; justify-content: center; background: #f8f8ff; border: 2px dashed #667799; overflow: hidden; }
 
-.result-info-panel { width: 380px; background: #ffffff; border: 1px solid #667799; border-radius: 12px; padding: 25px; height: fit-content; position: sticky; top: 100px; }
+.swatch-custom input[type="color"] { position: absolute; width: 100%; height: 100%; border: none; cursor: pointer; opacity: 0; }
 
-.result-success { text-align: center; margin: 0px 0px 22px 0px; }
+.swatch-custom-icon { font-size: 14px; color: #4a5878; pointer-events: none; }
 
-.result-icon { font-size: 52px; color: #00c853; margin: 0px 0px 10px 0px; }
+.upload-bg-area { border: 2px dashed #667799; border-radius: 10px; padding: 20px 15px; text-align: center; cursor: pointer; background: #f8f8ff; transition: all .3s; }
 
-.result-title { font-size: 22px; font-weight: 900; color: #333333; margin: 0px 0px 5px 0px; }
+.upload-bg-area:hover { background: #fdece5; border-color: #667799; }
 
-.result-sub { font-size: 13px; color: #667799; }
+.upload-bg-area i { font-size: 28px; color: #333333; margin: 0px 0px 8px 0px; display: block; }
 
-.result-stats { display: flex; flex-direction: column; gap: 10px; margin: 0px 0px 22px 0px; }
+.upload-bg-area span { font-size: 14px; font-weight: 700; color: #333333; }
 
-.stat-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: #f8f8ff; border: 1px solid #bdbdbd; border-radius: 8px; }
+.tool-mode-wrap { display: flex; gap: 12px; margin: 0px 0px 20px 0px; }
 
-.stat-label { font-size: 12px; color: #667799; font-weight: 700; }
+.tool-btn { flex: 1; padding: 15px 10px; background: #f8f8ff; border: 2px solid #667799; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; color: #00079e; font-family: 'Lora', serif; transition: all .3s; font-size: 14px; }
 
-.stat-value { font-size: 12px; color: #00079e; font-weight: 700; }
+.tool-btn i { font-size: 22px; color: #4a5878; }
 
-.download-btn { width: 100%; padding: 16px 0px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 50px; font-size: 16px; font-weight: 700; cursor: pointer; transition: all .3s; font-family: 'Lora', serif; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.tool-btn:hover, .tool-btn.active { background: #eff6ef; border-color: #667799; color: #333333; }
 
-.download-btn:hover { background: #fdece5; color: #333333; border: 1px solid #667799; border-radius: 50px; transform: translateY(-2px); }
+.tool-btn.active i, .tool-btn:hover i { color: #333333; }
 
-.reset-btn { width: 100%; padding: 12px 0px; background: #f8f8ff; color: #667799; border: 1px solid #bdbdbd; border-radius: 50px; font-size: 14px; font-weight: 700; cursor: pointer; margin: 10px 0px 0px 0px; transition: all .3s; font-family: 'Lora', serif; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.slider-section label { font-size: 14px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; margin: 0px 0px 10px 0px; color: #333333; }
 
-.reset-btn:hover { background: #fdece5; color: #333333; border: 1px solid #667799; border-radius: 50px; }
+.slider-section label span { color: #00079e; background: #eff6ef; padding: 2px 8px; border-radius: 4px; font-size: 13px; border: 1px solid #667799; }
 
-.error-msg { display: none; background: #fdece5; border: 1px solid #e53935; border-radius: 8px; padding: 10px 16px; font-size: 13px; font-weight: 700; color: #e53935; margin: 0px 0px 16px 0px; }
+input[type="range"] { width: 100%; accent-color: #667799; cursor: pointer; }
 
-.error-msg.show { display: block; }
+.download-btn { width: 100%; padding: 16px 0px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 50px; font-size: 16px; font-weight: 700; cursor: pointer; margin: 20px 0px 0px 0px; transition: all .3s; font-family: 'Lora', serif; display: flex; align-items: center; justify-content: center; gap: 8px; }
 
-.crop-modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.85); display: none; align-items: center; justify-content: center; z-index: 9999; padding: 20px; box-sizing: border-box; }
+.download-btn:hover { background: #fdece5; color: #333333; transform: translateY(-2px); }
 
-.crop-modal-overlay.active { display: flex; }
-
-.crop-modal { background: #ffffff; border-radius: 20px; padding: 28px; max-width: 640px; width: 100%; max-height: 90vh; overflow-y: auto; box-shadow: 0px 20px 60px rgba(0,0,0,0.4); }
-
-.crop-modal-header { display: flex; align-items: center; justify-content: space-between; margin: 0px 0px 18px 0px; }
-
-.crop-modal-title { font-size: 20px; font-weight: 900; color: #333333; }
-
-.crop-modal-close { width: 36px; height: 36px; background: #f8f8ff; border: 1px solid #bdbdbd; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 16px; color: #667799; transition: all .2s; }
-
-.crop-modal-close:hover { background: #fdece5; color: #e53935; border-color: #e53935; }
-
-.crop-modal-hint { font-size: 13px; color: #667799; background: #eff6ef; border: 1px solid #667799; border-radius: 8px; padding: 8px 14px; margin: 0px 0px 16px 0px; }
-
-.crop-img-wrap { width: 100%; max-height: 400px; overflow: hidden; border-radius: 10px; border: 1px solid #bdbdbd; background: #333333; }
-
-.crop-img-wrap img { display: block; max-width: 100%; }
-
-.crop-modal-actions { display: flex; gap: 12px; margin: 18px 0px 0px 0px; }
-
-.crop-apply-btn { flex: 1; padding: 14px 0px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 50px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: 'Lora', serif; transition: all .3s; display: flex; align-items: center; justify-content: center; gap: 8px; }
-
-.crop-apply-btn:hover { background: #fdece5; color: #333333; border: 1px solid #667799; border-radius: 50px; }
-
-.crop-skip-btn { flex: 1; padding: 14px 0px; background: #f8f8ff; color: #667799; border: 1px solid #667799; border-radius: 50px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: 'Lora', serif; transition: all .3s; display: flex; align-items: center; justify-content: center; gap: 8px; }
-
-.crop-skip-btn:hover { background: #fdece5; color: #333333; border: 1px solid #667799; border-radius: 50px; }
-
-.processing-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(248,248,255,0.95); display: none; align-items: center; justify-content: center; z-index: 8888; }
+.processing-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(248,248,255,0.94); display: none; align-items: center; justify-content: center; z-index: 9999; }
 
 .processing-overlay.active { display: flex; }
 
-.processing-box { background: #ffffff; border-radius: 20px; padding: 50px; text-align: center; max-width: 420px; width: 90%; border: 1px solid #667799; box-shadow: 0px 20px 60px rgba(0,0,0,0.15); }
+.processing-box { background: #ffffff; border-radius: 20px; padding: 50px; text-align: center; max-width: 480px; width: 90%; border: 1px solid #667799; box-shadow: 0px 20px 60px rgba(0,0,0,0.15); }
 
-.processing-icon { font-size: 60px; color: #00079e; margin: 0px 0px 20px 0px; animation: spin 1s linear infinite; }
+.processing-icon { font-size: 70px; color: #333333; margin: 0px 0px 20px 0px; animation: pulse 1.5s ease-in-out infinite; }
 
-@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
 
-.processing-title { font-size: 24px; font-weight: 900; color: #333333; margin: 0px 0px 10px 0px; }
+.processing-title { font-size: 28px; font-weight: 900; color: #333333; margin: 0px 0px 12px 0px; }
 
-.processing-text { font-size: 14px; color: #00079e; background: #eff6ef; padding: 10px 15px; border-radius: 8px; border: 1px solid #667799; font-weight: 700; }
+.processing-title .highlight { background: #eff6ef; color: #00079e; padding: 2px 8px; border-radius: 4px; border: 1px solid #667799; }
 
-@media (max-width: 1024px) { .result-container.active { flex-direction: column; } .result-info-panel { width: 100%; position: static; } }
+.processing-text { font-size: 14px; color: #00079e; background: #eff6ef; padding: 10px 15px; border-radius: 8px; border: 1px solid #667799; font-weight: 700; line-height: 1.6; }
 
-@media (max-width: 600px) { .tool-wrapper { padding: 22px 18px; } .upload-grid { grid-template-columns: 1fr; } .kb-grid { grid-template-columns: repeat(3, 1fr); } .crop-modal-actions { flex-direction: column; } }
-</style>
+@media (max-width: 1024px) { .workspace-container.active { flex-direction: column; } .controls-panel { width: 100%; position: static; } }
+
+@media (max-width: 600px) { .toolbar { gap: 5px; } .tool-icon-btn { font-size: 12px; min-width: 32px; height: 32px; padding: 0px 7px; } .zoom-label { min-width: 44px; font-size: 12px; } }
+.how-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 0px 0px 48px 0px; }
+.how-card { background: #ffffff; border: 1px solid #667799; border-radius: 12px; padding: 22px 18px; text-align: center; transition: all 0.3s ease; }
+.how-card:hover { border-color: #00079e; background: #fdece5; transform: translateY(-2px); }
+.how-icon { font-size: 32px; color: #333333; margin: 0px 0px 10px 0px; }
+.how-step { font-size: 15px; font-weight: 700; color: #333333; margin: 0px 0px 6px 0px; }
+.how-desc { font-size: 13px; color: #4a5878; }
+
+
+.file-row { display: flex; gap: 15px; align-items: flex-start; }
+
+.file-info { flex: 1; min-width: 0; }
+
+.file-meta { font-size: 13px; color: #4a5878; margin: 6px 0px 12px 0px; }
+
+.mini-btn { padding: 6px 14px 6px 14px; background: #ffffff; color: #00079e; border: 1px solid #667799; border-radius: 20px; font-size: 12px; font-weight: 700; font-family: 'Lora', serif; cursor: pointer; }
+
+.mini-btn:hover { background: #fdece5; color: #333333; }
+
+.page-panel { margin: 15px 0px 0px 0px; }
+
+.panel-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0px 0px 12px 0px; }
+
+.panel-tools .text-input { flex: 1; min-width: 160px; }
+
+.pg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 12px; max-height: 420px; overflow-y: auto; padding: 8px 8px 8px 8px; border: 1px solid #bdbdbd; border-radius: 10px; background: #f8f8ff; }
+
+.pg-item { position: relative; background: #ffffff; border: 2px solid #667799; border-radius: 8px; padding: 6px 6px 6px 6px; }
+
+.pg-item.deleted { opacity: 0.4; border-style: dashed; }
+
+.pg-img { width: 100%; height: 120px; min-height: 120px; object-fit: contain; background: #f8f8ff; display: block; }
+
+.pg-num { position: absolute; top: -8px; left: -8px; min-width: 24px; height: 24px; padding: 0px 6px 0px 6px; background: #333333; color: #ffffff; border-radius: 12px; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; z-index: 2; }
+
+.pg-del { position: absolute; top: -8px; right: -8px; width: 24px; height: 24px; background: #667799; color: #ffffff; border: none; border-radius: 50%; cursor: pointer; font-size: 12px; z-index: 2; }
+
+.pg-del:hover { background: #b3261e; }
+
+.text-input { padding: 9px 10px 9px 10px; border: 1px solid #667799; border-radius: 6px; color: #333333; background: #ffffff; font-family: 'Lora', serif; font-size: 14px; }
+
+.chip { padding: 6px 12px 6px 12px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 20px; font-size: 12px; font-weight: 700; font-family: 'Lora', serif; cursor: pointer; }
+
+.chip:hover { background: #fdece5; color: #333333; }
+
+.chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0px 10px 0px; }
+
+.sub-panel { background: #f8f8ff; border: 1px solid #667799; border-radius: 10px; padding: 14px 14px 14px 14px; margin: 0px 0px 18px 0px; }
+
+.sub-panel label.field { display: block; font-size: 13px; font-weight: 700; color: #333333; margin: 0px 0px 6px 0px; }
+
+.sub-panel input[type="range"] { width: 100%; accent-color: #00079e; margin: 0px 0px 12px 0px; }
+
+.size-row { display: flex; gap: 8px; }
+
+.size-row .text-input { flex: 1; min-width: 0; }
+
+.size-row select { flex: 0 0 90px; }
+
+.check-list { margin: 0px 0px 18px 0px; }
+
+.check-list label { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: #333333; line-height: 1.5; margin: 0px 0px 9px 0px; cursor: pointer; }
+
+.check-list input { width: 17px; height: 17px; margin: 2px 0px 0px 0px; accent-color: #00079e; flex-shrink: 0; }
+
+.check-list input:disabled + span { opacity: 0.45; }
+
+.hint { font-size: 13px; color: #333333; line-height: 1.7; margin: 0px 0px 10px 0px; }
+
+.error-note { margin: 0px 0px 15px 0px; padding: 10px 12px 10px 12px; background: #fdecea; border: 1px solid #b3261e; border-radius: 8px; color: #8c1d18; font-size: 13px; font-weight: 700; line-height: 1.6; }
+
+.summary-line { font-size: 14px; font-weight: 700; color: #333333; margin: 0px 0px 4px 0px; }
+
+.load-note { font-size: 14px; font-weight: 700; color: #00079e; margin: 0px 0px 12px 0px; text-align: center; }
+
+.result-list { max-height: 300px; overflow-y: auto; margin: 0px 0px 18px 0px; text-align: left; border: 1px solid #bdbdbd; border-radius: 10px; }
+
+.result-row { padding: 10px 12px 10px 12px; border-bottom: 1px solid #eeeeee; }
+
+.result-row:last-child { border-bottom: none; }
+
+.result-name { font-size: 13px; font-weight: 700; color: #333333; word-break: break-all; }
+
+.result-meta { font-size: 13px; color: #00079e; font-weight: 700; margin: 3px 0px 0px 0px; }
+
+.result-notes { font-size: 12px; color: #4a5878; line-height: 1.6; margin: 3px 0px 0px 0px; }
+
+.result-notes.warn { color: #8c1d18; font-weight: 700; }
+
+.result-btns { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0px 0px 0px; }
+
+.file-dl { padding: 5px 12px 5px 12px; background: #eff6ef; color: #00079e; border: 1px solid #667799; border-radius: 16px; font-size: 12px; font-weight: 700; font-family: 'Lora', serif; cursor: pointer; }
+
+.file-dl:hover { background: #fdece5; }
+
+.link-btn { display: block; text-decoration: none; text-align: center; box-sizing: border-box; }
+
+.success-box { max-height: 95%; overflow-y: auto; }
+
+.success-box .success-title { margin: 0px 0px 15px 0px; }
+
+.cmp-box { background: #ffffff; border-radius: 14px; padding: 16px 16px 16px 16px; max-width: 96%; max-height: 95%; overflow: auto; border: 1px solid #667799; text-align: center; }
+
+.cmp-grid { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+.cmp-title { font-size: 14px; font-weight: 700; color: #333333; margin: 0px 0px 8px 0px; }
+
+.cmp-grid canvas { max-width: 100%; height: auto; border: 1px solid #bdbdbd; }
+.hidden { display: none !important; }
+.summary-line { font-size: 15px; font-weight: 700; color: #00079e; margin: 0px 0px 10px 0px; width: 100%; }
+.preview-panel { min-width: 0; }
+.canvas-wrapper { overflow: auto; max-height: 560px; padding: 0px 0px 0px 0px; }
+#view { display: block; max-width: none; max-height: none; margin: 0px auto 0px auto; touch-action: auto; }
+.thumbs { display: flex; gap: 8px; overflow-x: auto; width: 100%; padding: 4px 0px 10px 0px; }
+.th { position: relative; flex: 0 0 64px; width: 64px; height: 64px; border: 2px solid #667799; border-radius: 8px; overflow: hidden; cursor: pointer; background: #f8f8ff; }
+.th.on { border-color: #00079e; box-shadow: 0px 0px 0px 2px #fdece5; }
+.th canvas { display: block; width: 64px; height: 64px; }
+.th-s { position: absolute; left: 2px; bottom: 2px; background: #333333; color: #ffffff; font-size: 11px; line-height: 1; padding: 2px 5px 2px 5px; border-radius: 8px; }
+.th-x { position: absolute; right: 2px; top: 2px; width: 20px; height: 20px; border: none; border-radius: 50%; background: #333333; color: #ffffff; font-size: 11px; cursor: pointer; padding: 0px 0px 0px 0px; line-height: 20px; }
+.tool-icon-btn.on { background: #fdece5; border-color: #00079e; }
+.lbl { display: block; font-size: 13px; font-weight: 700; color: #333333; margin: 12px 0px 4px 0px; }
+.controls-panel select.text-input, .controls-panel input.text-input { width: 100%; box-sizing: border-box; margin: 0px 0px 10px 0px; }
+.controls-panel h3.sec { font-size: 16px; font-weight: 700; margin: 20px 0px 10px 0px; color: #333333; }
+.controls-panel { width: 400px; flex-shrink: 0; box-sizing: border-box; }
+.opt-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0px 0px 12px 0px; }
+.opt-box { display: inline-flex; align-items: center; gap: 6px; border: 2px solid #667799; border-radius: 10px; padding: 8px 12px 8px 12px; background: #f8f8ff; cursor: pointer; font-size: 14px; font-weight: 700; color: #333333; }
+.opt-box.selected { background: #fdece5; border-color: #00079e; }
+.opt-box input { accent-color: #00079e; margin: 0px 0px 0px 0px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.color-in { width: 100%; height: 40px; border: 2px solid #667799; border-radius: 8px; background: #ffffff; padding: 2px 2px 2px 2px; margin: 0px 0px 10px 0px; cursor: pointer; box-sizing: border-box; }
+.warn-box { margin: 10px 0px 0px 0px; padding: 9px 12px 9px 12px; background: #fff7e0; border: 1px solid #b58900; border-radius: 8px; color: #5c4400; font-size: 13px; line-height: 1.6; font-weight: 700; }
+.size-info { background: #eff6ef; border: 1px solid #667799; border-radius: 8px; padding: 10px 14px 10px 14px; margin: 10px 0px 10px 0px; font-weight: 700; color: #00079e; font-size: 14px; line-height: 1.6; }
+.size-info:empty { display: none; }
+.tabs-header { flex-wrap: nowrap; }
+.tab-btn { min-width: 0; font-size: 12px; padding: 10px 2px 10px 2px; }
+.sec-btn { width: 100%; margin: 6px 0px 6px 0px; }
+.subj-note { font-size: 13px; color: #4a5878; line-height: 1.6; margin: 6px 0px 10px 0px; }
+.workspace-container.active { align-items: flex-start; }
+.preview-panel { width: 100%; align-items: stretch; }
+.toolbar { flex-wrap: wrap; }
+@media screen and (max-width: 1024px) { .controls-panel { width: 100%; } .workspace-container.active { flex-direction: column; align-items: stretch; } }
+@media screen and (max-width: 600px) { .upload-section-wrapper { padding: 20px 14px 20px 14px; } .two-col { grid-template-columns: 1fr 1fr; } }
+
+.res-row { display: flex; align-items: center; gap: 14px; border: 1px solid #667799; border-radius: 10px; padding: 10px 12px 10px 12px; margin: 0px 0px 10px 0px; background: #ffffff; }
+.res-row.bad { border-color: #b58900; background: #fff7e0; }
+.res-row img { width: 64px; height: 64px; object-fit: contain; border-radius: 8px; background: #f8f8ff; border: 1px solid #667799; flex-shrink: 0; }
+.res-tx { flex: 1; min-width: 0; }
+.res-name { font-weight: 700; color: #333333; font-size: 15px; word-break: break-word; }
+.res-info { font-size: 13px; color: #00079e; font-weight: 700; margin: 4px 0px 0px 0px; line-height: 1.6; }
+.res-note { font-size: 12px; color: #5c4400; margin: 4px 0px 0px 0px; line-height: 1.6; }
+.res-row .link-btn { flex-shrink: 0; padding: 10px 18px 10px 18px; border: 2px solid #667799; border-radius: 10px; background: #eff6ef; color: #00079e; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+.res-row .link-btn:hover { background: #fdece5; }
+.res-box { width: 100%; margin: 24px 0px 0px 0px; }
+.res-box h2 { font-size: 20px; font-weight: 900; margin: 0px 0px 6px 0px; color: #333333; }
+.go-btn { width: 100%; margin: 14px 0px 0px 0px; }
+.controls-panel.resizer-panel { width: 520px; flex-shrink: 0; box-sizing: border-box; position: static; }
+@media screen and (max-width: 1024px) { .controls-panel.resizer-panel { width: 100%; } }
+.g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.g3b { display: grid; grid-template-columns: 1.6fr 1fr; gap: 8px; align-items: end; }
+.g2c { display: grid; grid-template-columns: 1.6fr 1fr; gap: 10px; align-items: end; }
+.g2 > div, .g3 > div, .g3b > div { min-width: 0; }
+.pad-top { margin: 0px 0px 10px 0px; }
+.resizer-panel .controls-subtitle { display: none; }
+.resizer-panel { padding: 16px 18px 16px 18px; }
+.resizer-panel h2 { font-size: 20px; }
+.resizer-panel .tabs-header { margin: 0px 0px 8px 0px; }
+.resizer-panel .tab-btn { padding: 8px 2px 8px 2px; }
+.resizer-panel .lbl { margin: 8px 0px 3px 0px; font-size: 12px; }
+.resizer-panel .text-input, .resizer-panel select.text-input, .resizer-panel input.text-input { padding: 6px 8px 6px 8px; margin: 0px 0px 6px 0px; font-size: 13px; }
+.resizer-panel .slider-section { margin: 0px 0px 4px 0px; }
+.resizer-panel .slider-section label { margin: 0px 0px 4px 0px; font-size: 12px; }
+.resizer-panel .check-list { margin: 0px 0px 2px 0px; }
+.resizer-panel .check-list label { margin: 0px 0px 5px 0px; font-size: 12px; }
+.resizer-panel .opt-row { margin: 6px 0px 8px 0px; gap: 6px; }
+.resizer-panel .opt-box { padding: 5px 9px 5px 9px; font-size: 12px; border-radius: 8px; }
+.resizer-panel .chip-row { margin: 0px 0px 6px 0px; }
+.resizer-panel .size-info { margin: 6px 0px 6px 0px; padding: 7px 10px 7px 10px; font-size: 13px; }
+.resizer-panel .warn-box { margin: 6px 0px 6px 0px; padding: 6px 10px 6px 10px; font-size: 12px; }
+.resizer-panel .hint { font-size: 12px; margin: 0px 0px 4px 0px; line-height: 1.5; }
+.resizer-panel .mini-btn { padding: 7px 8px 7px 8px; font-size: 12px; width: 100%; box-sizing: border-box; }
+.resizer-panel .go-btn { margin: 8px 0px 0px 0px; padding: 12px 10px 12px 10px; }
+.resizer-prev { padding: 14px; }
+.upload-section-wrapper { padding: 22px 26px 22px 26px; }
+.workspace-container.active { margin: 4px 0px 0px 0px; gap: 18px; }
+.resizer-prev .summary-line { margin: 0px 0px 6px 0px; font-size: 14px; }
+.resizer-prev .thumbs { padding: 2px 0px 8px 0px; }
+#view { max-width: 100%; max-height: 380px; width: auto; height: auto; }
+.canvas-wrapper { max-height: 400px; display: flex; justify-content: center; }
+.swatch-row .color-swatch { width: 30px; height: 30px; min-width: 30px; flex: 0 0 30px; aspect-ratio: auto; padding: 0px 0px 0px 0px; border-radius: 6px; }
+.swatch-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0px 0px 10px 0px; }
+@media screen and (max-width: 600px) { .upload-section-wrapper { padding: 16px 12px 16px 12px; } .res-row { flex-wrap: wrap; } }
+
+    
+.up-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0px 0px 10px 0px; }
+.up-box { display: flex; align-items: center; gap: 10px; border: 2px dashed #667799; border-radius: 12px; background: #f8f8ff; padding: 8px 10px 8px 10px; cursor: pointer; min-width: 0; position: relative; }
+.up-box:hover, .up-box.dragover { background: #eff6ef; border-color: #00079e; }
+.up-box img { width: 54px; height: 54px; object-fit: contain; background: #ffffff; border: 1px solid #667799; border-radius: 8px; flex-shrink: 0; }
+.up-box img.hidden { display: none; }
+.up-ic { width: 54px; height: 54px; display: flex; align-items: center; justify-content: center; font-size: 26px; color: #333333; flex-shrink: 0; }
+.up-tx { flex: 1; min-width: 0; font-size: 12px; font-weight: 700; color: #333333; line-height: 1.5; word-break: break-word; }
+.up-box .mini-btn { flex-shrink: 0; width: auto; padding: 6px 10px 6px 10px; font-size: 12px; }
+.seg { display: flex; gap: 6px; margin: 0px 0px 8px 0px; }
+.seg-btn { flex: 1; padding: 7px 4px 7px 4px; border: 1px solid #667799; border-radius: 8px; background: #ffffff; color: #333333; font-weight: 700; font-size: 12px; cursor: pointer; font-family: 'Lora', serif; }
+.seg-btn.active { background: #eff6ef; color: #00079e; border: 2px solid #00079e; }
+.seg-lbl { font-size: 12px; font-weight: 700; color: #333333; margin: 0px 0px 4px 0px; }
+.mk-row { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 6px 0px 0px 0px; }
+.mk-row .check-list { margin: 0px 0px 0px 0px; }
+.pj-row { display: flex; align-items: center; gap: 10px; border: 2px solid #2e7d32; background: #eef8ee; border-radius: 10px; padding: 6px 10px 6px 10px; margin: 0px 0px 6px 0px; }
+.pj-row.bad { border-color: #b58900; background: #fff7e0; }
+.pj-row img { width: 44px; height: 44px; object-fit: contain; background: #ffffff; border: 1px solid #667799; border-radius: 6px; flex-shrink: 0; }
+.pj-tx { flex: 1; min-width: 0; font-size: 12px; color: #00079e; line-height: 1.5; }
+.pj-tx span { display: block; color: #5c4400; font-size: 11px; }
+.pj-dl { flex-shrink: 0; border: 2px solid #667799; border-radius: 10px; background: #ffffff; color: #00079e; font-weight: 700; font-size: 13px; padding: 8px 12px 8px 12px; cursor: pointer; font-family: 'Lora', serif; }
+.pj-dl:hover { background: #fdece5; }
+.pj-res { margin: 8px 0px 0px 0px; }
+.pj-res.hidden { display: none; }
+.pj-res .mini-btn { width: 100%; box-sizing: border-box; padding: 8px 8px 8px 8px; font-size: 13px; }
+.color-in { padding: 0px 0px 0px 0px; border: 1px solid #667799; border-radius: 6px; background: #ffffff; cursor: pointer; }
+.g4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; }
+.g4 > div { min-width: 0; }
+.cm-overlay { position: fixed; top: 0px; left: 0px; right: 0px; bottom: 0px; background: rgba(0, 0, 0, 0.65); display: none; align-items: center; justify-content: center; z-index: 2000; padding: 12px 12px 12px 12px; box-sizing: border-box; }
+.cm-overlay.active { display: flex; }
+.cm-box { background: #ffffff; border-radius: 14px; padding: 12px 14px 12px 14px; max-width: 820px; width: 100%; max-height: 96vh; overflow: auto; box-sizing: border-box; }
+.cm-head { display: flex; align-items: center; justify-content: space-between; margin: 0px 0px 8px 0px; font-size: 16px; color: #333333; }
+.cm-x { border: none; background: #f8f8ff; width: 32px; height: 32px; border-radius: 8px; font-size: 16px; cursor: pointer; color: #333333; }
+.cm-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; margin: 0px 0px 8px 0px; }
+.cm-tools > div { min-width: 0; }
+.cm-tools select, .cm-tools input { padding: 6px 8px 6px 8px; font-size: 13px; border: 1px solid #667799; border-radius: 8px; font-family: 'Lora', serif; }
+.cm-tools input { width: 64px; }
+.cm-tools .mini-btn { width: auto; padding: 7px 10px 7px 10px; font-size: 13px; }
+.cm-stage { display: flex; justify-content: center; background: #2b2b2b; border-radius: 10px; padding: 8px 8px 8px 8px; }
+#cmCanvas { max-width: 100%; height: auto; touch-action: none; display: block; }
+.cm-size { font-size: 13px; font-weight: 700; color: #00079e; margin: 8px 0px 0px 0px; }
+.cm-hint { font-size: 12px; color: #4a5878; margin: 2px 0px 8px 0px; }
+.cm-act { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.cm-act .mini-btn { width: 100%; box-sizing: border-box; padding: 10px 8px 10px 8px; font-size: 14px; }
+.cm-lbl { display: block; font-size: 11px; font-weight: 700; color: #4a5878; margin: 0px 0px 2px 0px; }
+#view { max-width: 100%; max-height: 300px; width: auto; height: auto; }
+.canvas-wrapper { max-height: 320px; display: flex; justify-content: center; }
+.resizer-panel input[type=range] { margin: 0px 0px 0px 0px; }
+@media screen and (max-width: 600px) { .up-grid { grid-template-columns: 1fr; } .g4 { grid-template-columns: 1fr 1fr; } }
+
+    </style>
 </head>
 <body>
-<header id="header-placeholder"></header>
-<main role="main">
-<section class="section" style="margin:40px 0px 0px 0px!important">
-<div class="row-container">
-<div class="ad-manager-placeholder ad-leaderboard" data-ad-type="leaderboard"></div>
-<div class="ad-manager-placeholder ad-rectangle" data-ad-type="rectangle"></div>
-</div>
-</section>
-<section class="section-main">
-<div class="row-container">
-<div style="text-align:center;margin:0px 0px 30px 0px">
-<h1 style="font-size:36px;font-weight:900;color:#333333;margin:0px 0px 10px 0px">Photo Signature Joiner Online Free</h1>
-<p style="font-size:16px;color:#333333;margin:0px">Upload, Crop, Merge Photo and Signature. Final Image Will Be Exactly the Selected Size. Perfect for Government Forms.</p>
-</div>
-<div class="tool-wrapper">
-<div id="errorMsg" class="error-msg"><i class="fas fa-exclamation-circle"></i> <span id="errorText"></span></div>
-<div class="upload-grid">
-<div class="upload-box" id="photoBox">
-<div class="upload-box-icon"><i class="fas fa-portrait"></i></div>
-<div class="upload-box-title">Upload Photo</div>
-<div class="upload-box-sub">JPG, PNG, WebP — Crop after Upload</div>
-<img id="photoThumb" class="upload-thumb" alt="Photo Preview">
-<div id="photoBadge" class="upload-badge"></div>
-<button class="recrop-btn" id="photoRecrop"><i class="fas fa-crop-alt"></i> Re-Crop</button>
-<input type="file" id="photoInput" accept="image/jpeg,image/png,image/webp" style="display:none">
-</div>
-<div class="upload-box" id="signBox">
-<div class="upload-box-icon"><i class="fas fa-pen-nib"></i></div>
-<div class="upload-box-title">Upload Signature</div>
-<div class="upload-box-sub">JPG, PNG, WebP — Crop after Upload</div>
-<img id="signThumb" class="upload-thumb" alt="Signature Preview">
-<div id="signBadge" class="upload-badge"></div>
-<button class="recrop-btn" id="signRecrop"><i class="fas fa-crop-alt"></i> Re-Crop</button>
-<input type="file" id="signInput" accept="image/jpeg,image/png,image/webp" style="display:none">
-</div>
-</div>
-<div class="settings-wrapper">
-<div class="settings-title"><i class="fas fa-sliders-h"></i> Final Output Size Settings</div>
-<div style="background:#eff6ef;border:1px solid #667799;border-radius:8px;padding:10px 14px;font-size:13px;color:#333333;font-weight:700;margin:0px 0px 20px 0px">
-<i class="fas fa-info-circle" style="color:#333333"></i> Output will be <strong>exactly</strong> the selected size. Signature fills full white strip — no margin, no padding.
-</div>
-<div class="form-group" style="margin:0px">
-<label><i class="fas fa-image"></i> Select Final Output Size</label>
-<select id="outputSize" class="form-select">
-<option value="original">Original Size (As Uploaded)</option>
-<optgroup label="Government Forms">
-<option value="413x531">Passport Photo (413×531 px)</option>
-<option value="200x230">UPSC / SSC / Bank (200×230 px)</option>
-<option value="400x500">Railway / Police (400×500 px)</option>
-<option value="200x200">Stamp Size (200×200 px)</option>
-</optgroup>
-<optgroup label="Print">
-<option value="1200x1800">4R Print (1200×1800 px)</option>
-</optgroup>
-<option value="custom">Custom Size</option>
-</select>
-</div>
-<div class="custom-row" id="customSizeRow">
-<div class="custom-row-inner">
-<input type="number" id="customW" class="form-input" placeholder="Width (px)" min="1">
-<input type="number" id="customH" class="form-input" placeholder="Height (px)" min="1">
-</div>
-</div>
-<div class="divider"></div>
-<div class="kb-section-label"><i class="fas fa-file-image"></i> Target File Size (Optional)</div>
-<div class="kb-grid">
-<button class="kb-btn" data-kb="10">10 KB</button>
-<button class="kb-btn" data-kb="20">20 KB</button>
-<button class="kb-btn" data-kb="30">30 KB</button>
-<button class="kb-btn" data-kb="50">50 KB</button>
-<button class="kb-btn" data-kb="100">100 KB</button>
-<button class="kb-btn" data-kb="120">120 KB</button>
-<button class="kb-btn" data-kb="150">150 KB</button>
-<button class="kb-btn" data-kb="200">200 KB</button>
-</div>
-<input type="number" id="customKbInput" class="form-input" placeholder="Or enter custom KB e.g. 75" min="1">
-</div>
-<button class="join-btn" id="joinBtn"><i class="fas fa-link"></i> Join Now</button>
-<div id="resultSection" class="result-container">
-<div class="result-canvas-wrap">
-<canvas id="outputCanvas"></canvas>
-<div class="img-info">
-<div class="info-badge">Output Size: <span id="outSize">-</span></div>
-<div class="info-badge">Dimensions: <span id="outDims">-</span></div>
-</div>
-</div>
-<div class="result-info-panel">
-<div class="result-success">
-<div class="result-icon"><i class="fas fa-check-circle"></i></div>
-<div class="result-title">Images Joined!</div>
-<div class="result-sub">Your merged image is ready to download.</div>
-</div>
-<div class="result-stats">
-<div class="stat-row"><span class="stat-label">Final Dimensions</span><span class="stat-value" id="statDims">-</span></div>
-<div class="stat-row"><span class="stat-label">Signature Area</span><span class="stat-value" id="statSign">-</span></div>
-<div class="stat-row"><span class="stat-label">File Size</span><span class="stat-value" id="statFile">-</span></div>
-</div>
-<button class="download-btn" id="downloadBtn"><i class="fas fa-download"></i> Download Joined Image</button>
-<button class="reset-btn" id="joinAgainBtn"><i class="fas fa-redo"></i> Join Another</button>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="section-container" style="margin:40px 0px!important;padding:0px!important">
-<div class="row-container">
-<h2 style="font-weight:900;margin:0px 0px 25px 0px!important;text-align:center!important;color:#333333">How to Join Photo and Signature Online</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px">
-<div style="background:#ffffff;border:1px solid #667799;border-radius:12px;padding:24px 20px;text-align:center"><div style="font-size:36px;color:#333333;margin:0px 0px 12px 0px"><i class="fas fa-portrait"></i></div><div style="font-size:16px;font-weight:700;color:#333333;margin:0px 0px 8px 0px">Step 1: Upload Photo</div><div style="font-size:13px;color:#667799">Upload your photo and crop if needed.</div></div>
-<div style="background:#ffffff;border:1px solid #667799;border-radius:12px;padding:24px 20px;text-align:center"><div style="font-size:36px;color:#333333;margin:0px 0px 12px 0px"><i class="fas fa-pen-nib"></i></div><div style="font-size:16px;font-weight:700;color:#333333;margin:0px 0px 8px 0px">Step 2: Upload Signature</div><div style="font-size:13px;color:#667799">Upload signature — fills full white strip.</div></div>
-<div style="background:#ffffff;border:1px solid #667799;border-radius:12px;padding:24px 20px;text-align:center"><div style="font-size:36px;color:#333333;margin:0px 0px 12px 0px"><i class="fas fa-sliders-h"></i></div><div style="font-size:16px;font-weight:700;color:#333333;margin:0px 0px 8px 0px">Step 3: Select Output Size</div><div style="font-size:13px;color:#667799">Select the exact final size required by the form.</div></div>
-<div style="background:#ffffff;border:1px solid #667799;border-radius:12px;padding:24px 20px;text-align:center"><div style="font-size:36px;color:#333333;margin:0px 0px 12px 0px"><i class="fas fa-download"></i></div><div style="font-size:16px;font-weight:700;color:#333333;margin:0px 0px 8px 0px">Step 4: Download</div><div style="font-size:13px;color:#667799">Click Join Now and download your merged image.</div></div>
-</div>
-</div>
-</section>
-<section class="section-container" style="margin:40px 0px!important;padding:0px!important">
-<div class="row-container">
-<h2 style="font-weight:900;margin:0px 0px 25px 0px!important;text-align:center!important;color:#333333">Frequently Asked Questions</h2>
-<div class="faq-list">
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Will the Final Image Be Exactly the Selected Size?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Yes. If you select 413×531 px then the final output will be exactly 413×531 px.</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Where Is the Signature Placed?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Signature fills the full bottom white strip — no margin, no padding.</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Can I Crop Before Joining?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Yes, crop tool opens automatically after upload. You can also re-crop anytime.</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Can I Set a Target File Size in KB?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Yes, select from preset KB buttons or enter a custom value.</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Is My Data Safe?</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Yes, everything is processed locally in your browser. Nothing is uploaded to any server.</p></div></div>
-</div>
-</div>
-</section>
-<section class="section">
-<div class="row-custom">
-<div class="ad-manager-placeholder" data-ad-type="responsive"></div>
-</div>
-</section>
-<div id="cropModal" class="crop-modal-overlay">
-<div class="crop-modal">
-<div class="crop-modal-header">
-<div class="crop-modal-title" id="cropModalTitle">Crop Image</div>
-<div class="crop-modal-close" id="cropModalClose"><i class="fas fa-times"></i></div>
-</div>
-<div class="crop-modal-hint"><i class="fas fa-info-circle"></i> Drag to move, use handles to resize. Click Apply Crop when done.</div>
-<div class="crop-img-wrap"><img id="cropImage" src="" alt="Crop Preview"></div>
-<div class="crop-modal-actions">
-<button class="crop-apply-btn" id="cropApplyBtn"><i class="fas fa-check"></i> Apply Crop</button>
-<button class="crop-skip-btn" id="cropSkipBtn"><i class="fas fa-forward"></i> Skip Crop</button>
-</div>
-</div>
-</div>
-<div id="processingOverlay" class="processing-overlay">
-<div class="processing-box">
-<div class="processing-icon"><i class="fas fa-cog"></i></div>
-<div class="processing-title">Joining Images</div>
-<div class="processing-text">Please Wait. Merging Photo and Signature...</div>
-</div>
-</div>
-</main>
-<footer id="footer-placeholder"></footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
-<script src="/js/ad-manager.js" defer></script>
-<script src="/js/main.js"></script>
-<script>
-    let photoImg=null,signImg=null,selectedKB=null,cropperInstance=null;
+    <header id="header-placeholder"></header>
+    <main role="main">
+    <section class="section" style="margin:40px 0px 0px 0px!important">
+        <div class="row-container">
+            <div class="ad-manager-placeholder ad-leaderboard" data-ad-type="leaderboard"></div>
+            <div class="ad-manager-placeholder ad-rectangle" data-ad-type="rectangle"></div>
+        </div>
+    </section>
 
-    function showError(msg){document.getElementById('errorText').textContent=msg;document.getElementById('errorMsg').classList.add('show');window.scrollTo({top:0,behavior:'smooth'});}
-    function hideError(){document.getElementById('errorMsg').classList.remove('show');}
-    function fmtKB(kb){return kb>=1024?(kb/1024).toFixed(2)+' MB':kb.toFixed(1)+' KB';}
-    function b64KB(b64){return(b64.split(',')[1].length*0.75)/1024;}
-    function imgFromSrc(s){return new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s;});}
+    <section class="section-main">
+        <div class="row-container">
+            <div style="text-align:center;margin:0px 0px 30px 0px">
+                <h1 style="font-size:36px;font-weight:900;color:#333333;margin:0px 0px 10px 0px">Photo Signature Joiner: फ़ोटो और हस्ताक्षर जोड़ें</h1>
+                <p style="font-size:16px;color:#333333;margin:0px 0px 0px 0px">फ़ोटो और हस्ताक्षर को Crop करें, एक इमेज में जोड़ें या अलग-अलग डाउनलोड करें। नाप, DPI, KB और बॉर्डर का रंग एक ही स्क्रीन में। फ्री और बिना Watermark।</p>
+            </div>
+<div class="upload-section-wrapper">
+<div id="errorNote" class="error-note hidden" role="alert"></div>
+<div id="loadNote" class="load-note hidden"></div>
+<div id="workspace" class="workspace-container active">
+<div class="preview-panel resizer-prev">
+<div class="up-grid">
+<div class="up-box" id="photoBox" role="button" tabindex="0" aria-label="फ़ोटो चुनें"><img id="photoThumb" class="hidden" alt="फ़ोटो"><div class="up-ic" id="photoIc"><i class="fas fa-portrait"></i></div><div class="up-tx" id="photoTx">फ़ोटो चुनें (JPG, PNG, WebP, HEIC)</div><button type="button" class="mini-btn hidden" id="photoCrop">Crop करें</button><input type="file" id="photoInput" accept="image/*,.heic,.heif,.tif,.tiff,.avif,.bmp" style="display:none" aria-label="फ़ोटो चुनें"></div>
+<div class="up-box" id="signBox" role="button" tabindex="0" aria-label="हस्ताक्षर चुनें"><img id="signThumb" class="hidden" alt="हस्ताक्षर"><div class="up-ic" id="signIc"><i class="fas fa-pen-nib"></i></div><div class="up-tx" id="signTx">हस्ताक्षर चुनें (JPG, PNG, WebP, HEIC)</div><button type="button" class="mini-btn hidden" id="signCrop">Crop करें</button><input type="file" id="signInput" accept="image/*,.heic,.heif,.tif,.tiff,.avif,.bmp" style="display:none" aria-label="हस्ताक्षर चुनें"></div>
+</div>
+<div class="canvas-wrapper" id="canvasWrapper"><canvas id="view" aria-label="फ़ोटो और हस्ताक्षर का Preview"></canvas></div>
+<div class="toolbar"><button type="button" class="tool-icon-btn" id="newBtn">नई शुरुआत करें</button></div>
+<div id="resBox" class="pj-res hidden"><div id="resList"></div><button type="button" class="mini-btn hidden" id="zipBtn">सारी फ़ाइलें ZIP में डाउनलोड करें</button></div>
+</div>
+<div class="controls-panel resizer-panel">
+<h2>फ़ोटो और हस्ताक्षर जोड़ें</h2>
+<div class="controls-subtitle">Crop, नाप, DPI और KB सब एक जगह</div>
+<div class="seg-lbl">किसकी सेटिंग बदलनी है (नाप, DPI, KB)</div>
+<div class="seg"><button type="button" class="seg-btn active" data-k="join">जुड़ी फ़ाइल</button><button type="button" class="seg-btn" data-k="photo">सिर्फ़ फ़ोटो</button><button type="button" class="seg-btn" data-k="sign">सिर्फ़ हस्ताक्षर</button></div>
+<div class="tabs-header" role="tablist">
+<button type="button" class="tab-btn active" data-tab="join" role="tab" aria-selected="true">जोड़ना</button>
+<button type="button" class="tab-btn" data-tab="fix" role="tab" aria-selected="false">सुधार</button>
+<button type="button" class="tab-btn" data-tab="size" role="tab" aria-selected="false">साइज़</button>
+<button type="button" class="tab-btn" data-tab="kb" role="tab" aria-selected="false">KB और फॉर्मेट</button>
+</div>
+<div id="tab-join" class="tab-content active">
+<div class="g2"><div><label class="lbl" for="layout">जोड़ने का तरीका</label><select id="layout" class="text-input"><option value="pt">ऊपर फ़ोटो, नीचे हस्ताक्षर</option><option value="sp">ऊपर हस्ताक्षर, नीचे फ़ोटो</option><option value="lr">बाएँ फ़ोटो, दाएँ हस्ताक्षर</option><option value="rl">बाएँ हस्ताक्षर, दाएँ फ़ोटो</option></select>
+</div><div><label class="lbl" for="signOut">हस्ताक्षर का हिस्सा</label><select id="signOut" class="text-input"><option value="in">फ़ाइनल नाप के अंदर</option><option value="out">फ़ोटो के बाहर जोड़ें (नाप बढ़ेगा)</option></select>
+</div></div>
+<div class="g2"><div><div class="slider-section"><label for="signPct">हस्ताक्षर वाला हिस्सा (कुल का %) <span id="signPctV">20%</span></label><input type="range" id="signPct" min="10" max="60" step="1" value="20"></div>
+</div><div><label class="lbl" for="signPx">या हस्ताक्षर की ऊँचाई/चौड़ाई px में</label><input type="number" id="signPx" class="text-input" min="0" step="any" value="" placeholder="जैसे 60" inputmode="decimal">
+</div></div>
+<div class="g2"><div><div class="slider-section"><label for="gap">बीच की खाली जगह <span id="gapV">0 px</span></label><input type="range" id="gap" min="0" max="40" step="1" value="0"></div>
+</div><div><div class="slider-section"><label for="signW">हस्ताक्षर की चौड़ाई (हिस्से का %) <span id="signWV">100%</span></label><input type="range" id="signW" min="30" max="100" step="1" value="100"></div>
+</div></div>
+<div class="g3"><div><label class="lbl" for="photoFit">फ़ोटो कैसे बैठे</label><select id="photoFit" class="text-input"><option value="crop">Crop (पूरा भरे)</option><option value="fit">Fit (पूरी फ़ोटो)</option><option value="stretch">Stretch (खींचकर)</option></select>
+</div><div><label class="lbl" for="signFit">हस्ताक्षर कैसे बैठे</label><select id="signFit" class="text-input"><option value="fit">Fit (बिना खिंचे)</option><option value="stretch">Fill (पूरा भरे)</option><option value="crop">Crop (पूरा भरे)</option></select>
+</div><div><label class="lbl" for="bgColor">खाली जगह का रंग</label><input type="color" id="bgColor" class="color-in" value="#ffffff" style="width:100%;height:32px;margin:0px 0px 0px 0px"></div></div>
+<div class="g2"><div><div class="check-list"><label><input type="checkbox" id="borderOn" checked><span>बॉर्डर लगाएँ</span></label></div>
+</div><div><div class="check-list"><label><input type="checkbox" id="divider"><span>फ़ोटो और हस्ताक्षर के बीच लाइन</span></label></div>
+</div></div>
+<div id="bwRow" class="g2c"><div class="slider-section"><label for="bw">बॉर्डर की मोटाई <span id="bwV">3</span></label><input type="range" id="bw" min="1" max="10" step="1" value="3"></div>
+<div><label class="lbl" for="borderColor">बॉर्डर का रंग</label><input type="color" id="borderColor" class="color-in" value="#000000" style="width:100%;height:30px;margin:0px 0px 0px 0px"></div></div>
+<div id="sepRow"><div class="check-list"><label><input type="checkbox" id="borderSep"><span>अलग फ़ोटो और हस्ताक्षर की फ़ाइल पर भी बॉर्डर लगाएँ</span></label></div>
+</div>
+</div><div id="tab-fix" class="tab-content">
+<div class="seg-lbl">फ़ोटो</div>
+<div class="g3"><div><div class="slider-section"><label for="bright">चमक <span id="brightV">0</span></label><input type="range" id="bright" min="-50" max="50" step="1" value="0"></div>
+</div><div><div class="slider-section"><label for="contrast">कंट्रास्ट <span id="contrastV">0</span></label><input type="range" id="contrast" min="-50" max="50" step="1" value="0"></div>
+</div><div><div class="check-list"><label><input type="checkbox" id="gray"><span>काला-सफ़ेद</span></label></div>
+</div></div>
+<div class="seg-lbl">हस्ताक्षर</div>
+<div class="g3"><div><div class="slider-section"><label for="signWhite">पीछे का कागज़ सफ़ेद करें <span id="signWhiteV">0</span></label><input type="range" id="signWhite" min="0" max="100" step="1" value="0"></div>
+</div><div><div class="slider-section"><label for="signDark">स्याही गहरी करें <span id="signDarkV">0</span></label><input type="range" id="signDark" min="0" max="100" step="1" value="0"></div>
+</div><div><div class="check-list"><label><input type="checkbox" id="signGray"><span>काला-सफ़ेद</span></label></div>
+</div></div>
+<p class="hint">ये सुधार जुड़ी फ़ाइल और अलग फ़ाइलों, तीनों पर लगते हैं। हस्ताक्षर रंगीन या लाइन वाले कागज़ पर हो, तो "पीछे का कागज़ सफ़ेद करें" बढ़ाएँ।</p>
+<p class="hint">फ़ोटो या हस्ताक्षर दोबारा काटना हो, तो ऊपर के डिब्बे में "Crop करें" दबाएँ। घुमाना और उलटा करना भी Crop वाली विंडो में है।</p>
+</div><div id="tab-size" class="tab-content">
+<label class="lbl" for="preset">जल्दी चुनें: नाप का Preset</label><select id="preset" class="text-input"><option value="orig">असली नाप (क्रॉप के बाद वाला)</option><option value="custom">अपना नाप</option>
+<optgroup label="फॉर्म की फ़ोटो"><option value="p413">पासपोर्ट 413 × 531 px</option><option value="p3545">पासपोर्ट 35 × 45 mm (300 DPI)</option><option value="p200">UPSC / SSC / Bank 200 × 230 px</option><option value="p400">Railway / Police 400 × 500 px</option><option value="p200s">Stamp साइज़ 200 × 200 px</option></optgroup>
+<optgroup label="हस्ताक्षर"><option value="s140">हस्ताक्षर 140 × 60 px</option><option value="s200">चौड़ा हस्ताक्षर 200 × 80 px</option></optgroup>
+<optgroup label="प्रिंट"><option value="r4">4R प्रिंट 1200 × 1800 px</option><option value="a4">A4 प्रिंट 210 × 297 mm (300 DPI)</option></optgroup></select>
+<div id="sizeFields" class="hidden"><div class="g3"><div><label class="lbl" for="outW">चौड़ाई</label><input type="number" id="outW" class="text-input" min="0" step="any" value="" placeholder="जैसे 200" inputmode="decimal">
+</div><div><label class="lbl" for="outH">ऊँचाई</label><input type="number" id="outH" class="text-input" min="0" step="any" value="" placeholder="जैसे 230" inputmode="decimal">
+</div><div><label class="lbl" for="unit">इकाई</label><select id="unit" class="text-input"><option value="px">px</option><option value="mm">mm</option><option value="cm">cm</option><option value="inch">inch</option></select>
+</div></div></div>
+<div class="g2"><div><label class="lbl" for="dpi">DPI (फ़ाइल में लिखी जाएगी)</label><select id="dpi" class="text-input"><option value="0">DPI मत लिखो</option><option value="72">72 DPI</option><option value="96">96 DPI</option><option value="100">100 DPI</option><option value="150">150 DPI</option><option value="200">200 DPI</option><option value="300">300 DPI</option><option value="600">600 DPI</option></select>
+</div><div id="fitRow"><label class="lbl" for="fitMode">फ़ोटो कैसे बैठे</label><select id="fitMode" class="text-input"><option value="crop">Crop (पूरा भरे)</option><option value="fit">Fit (पूरी इमेज)</option><option value="stretch">Stretch (खींचकर)</option></select>
+</div></div>
+<p class="hint hidden" id="dpiNeed">mm, cm या inch के लिए DPI चुनें। अभी 300 DPI से px बन रहे हैं।</p>
+<div class="size-info" id="sizeCalc"></div>
+<div class="warn-box hidden" id="bigWarn">आउटपुट का नाप ब्राउज़र की सीमा से बड़ा है। नाप घटाएँ।</div>
+<p class="hint">ऊपर "किसकी सेटिंग" में जुड़ी फ़ाइल, फ़ोटो और हस्ताक्षर में से चुनें। तीनों का नाप, DPI और KB अलग रख सकते हैं।</p>
+</div><div id="tab-kb" class="tab-content">
+<div class="g3"><div><label class="lbl" for="maxVal">ज़्यादा से ज़्यादा</label><input type="number" id="maxVal" class="text-input" min="0" step="any" value="" placeholder="जैसे 50" inputmode="decimal">
+</div><div><label class="lbl" for="minVal">कम से कम</label><input type="number" id="minVal" class="text-input" min="0" step="any" value="" placeholder="जैसे 20" inputmode="decimal">
+</div><div><label class="lbl" for="kbUnit">इकाई</label><select id="kbUnit" class="text-input"><option value="KB">KB</option><option value="MB">MB</option></select>
+</div></div>
+<div class="chip-row"><button type="button" class="chip" data-v="10">10 KB</button><button type="button" class="chip" data-v="20">20 KB</button><button type="button" class="chip" data-v="30">30 KB</button><button type="button" class="chip" data-v="50">50 KB</button><button type="button" class="chip" data-v="100">100 KB</button><button type="button" class="chip" data-v="120">120 KB</button><button type="button" class="chip" data-v="150">150 KB</button><button type="button" class="chip" data-v="200">200 KB</button></div>
+<label class="lbl" for="kbBase">KB की गिनती</label><select id="kbBase" class="text-input"><option value="1024">1 KB = 1024 बाइट (आम तौर पर यही)</option><option value="1000">1 KB = 1000 बाइट</option></select>
+<div class="check-list"><label><input type="checkbox" id="margin" checked><span>सीमा से 2% नीचे रखें (सुरक्षित)</span></label></div>
+<div class="check-list"><label><input type="checkbox" id="padB" checked><span>फ़ाइल कम से कम KB से छोटी रहे, तो खाली Comment बाइट जोड़ें</span></label></div>
+<div class="check-list"><label><input type="checkbox" id="shrinkPx"><span>KB न मिले तो नाप थोड़ा घटाने दें</span></label></div>
 
-    function openCropModal(src,title,onApply,onSkip){
-        document.getElementById('cropModalTitle').textContent=title;
-        const ci=document.getElementById('cropImage');ci.src=src;
-        document.getElementById('cropModal').classList.add('active');
-        if(cropperInstance){cropperInstance.destroy();cropperInstance=null;}
-        cropperInstance=new Cropper(ci,{viewMode:1,autoCropArea:0.9,movable:true,zoomable:true,scalable:false,rotatable:false,responsive:true});
-        document.getElementById('cropApplyBtn').onclick=()=>{const c=cropperInstance.getCroppedCanvas({imageSmoothingEnabled:true,imageSmoothingQuality:'high'});closeCropModal();onApply(c.toDataURL('image/jpeg',0.95));};
-        document.getElementById('cropSkipBtn').onclick=()=>{closeCropModal();onSkip(src);};
-        document.getElementById('cropModalClose').onclick=()=>{closeCropModal();onSkip(src);};
-    }
+<div class="g2"><div><label class="lbl" for="fmt">फ़ाइल का फॉर्मेट</label><select id="fmt" class="text-input"><option value="jpeg">JPG (फॉर्म के लिए)</option><option value="png">PNG</option><option value="webp">WebP</option></select>
+</div><div id="qualRow"><div class="slider-section"><label for="qual">JPG / WebP क्वालिटी <span id="qualV">92%</span></label><input type="range" id="qual" min="30" max="100" step="1" value="92"></div>
+</div></div>
+<label class="lbl" for="suffix">फ़ाइल के नाम के पीछे</label><input type="text" id="suffix" class="text-input" value="rojgarsangam" placeholder="जैसे rojgarsangam">
+<p class="hint hidden" id="pngNote">PNG में KB की सीमा नहीं लगती। फॉर्म के लिए JPG चुनें।</p>
+<p class="hint hidden" id="webpNote">WebP फ़ाइल में DPI नहीं लिखा जाता।</p>
+<div class="check-list"><label><input type="checkbox" id="remSet" checked><span>मेरी सेटिंग इस ब्राउज़र में याद रखें (फ़ोटो और हस्ताक्षर नहीं)</span></label></div>
+</div>
+<div class="mk-row"><div class="seg-lbl">क्या बनाएँ:</div><div class="check-list"><label><input type="checkbox" id="mkJoin" checked><span>जुड़ी हुई फ़ाइल</span></label></div>
+<div class="check-list"><label><input type="checkbox" id="mkPhoto"><span>फ़ोटो अलग</span></label></div>
+<div class="check-list"><label><input type="checkbox" id="mkSign"><span>हस्ताक्षर अलग</span></label></div>
+</div>
+<button type="button" id="goBtn" class="download-btn go-btn"><i class="fas fa-magic"></i> फ़ाइलें तैयार करें</button>
+</div>
+</div>
+</div>
+        </div>
+    </section>
 
-    function closeCropModal(){
-        document.getElementById('cropModal').classList.remove('active');
-        if(cropperInstance){cropperInstance.destroy();cropperInstance=null;}
-    }
+    <section class="section-container" style="padding:0px 0px 0px 0px!important">
+        <div class="row-container">
+            <h2 style="font-weight:900;margin:0px 0px 25px 0px!important;text-align:center!important;color:#333333">फ़ोटो और हस्ताक्षर कैसे जोड़ें</h2>
+            <div class="how-grid">
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-upload"></i></div>
+                    <div class="how-step">स्टेप 1</div>
+                    <div class="how-desc">फ़ोटो और हस्ताक्षर चुनें</div>
+                </div>
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-crop-alt"></i></div>
+                    <div class="how-step">स्टेप 2</div>
+                    <div class="how-desc">दोनों को Crop करें</div>
+                </div>
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-sliders-h"></i></div>
+                    <div class="how-step">स्टेप 3</div>
+                    <div class="how-desc">जोड़ना, नाप, DPI और KB तय करें</div>
+                </div>
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-magic"></i></div>
+                    <div class="how-step">स्टेप 4</div>
+                    <div class="how-desc">फ़ाइलें तैयार करें दबाएँ</div>
+                </div>
+                <div class="how-card">
+                    <div class="how-icon"><i class="fas fa-download"></i></div>
+                    <div class="how-step">स्टेप 5</div>
+                    <div class="how-desc">अलग या जुड़ी फ़ाइल डाउनलोड करें</div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    async function applyResult(src,thumbId,badgeId,boxId,recropId,fn){
-        const img=await imgFromSrc(src);fn(img);
-        const t=document.getElementById(thumbId);t.src=src;t.style.display='block';
-        const b=document.getElementById(badgeId);b.textContent=img.naturalWidth+'×'+img.naturalHeight+' px';b.style.display='block';
-        document.getElementById(boxId).classList.add('has-file');
-        document.getElementById(recropId).style.display='inline-block';
-    }
+    <section class="section-container" style="padding:0px 0px 0px 0px!important">
+        <div class="row-container">
+            <h2 style="font-weight:900;margin:0px 0px 15px 0px!important;text-align:center!important;color:#333333">Crop, जोड़ने और डाउनलोड के विकल्प</h2>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">Photo Signature Joiner से आप फ़ोटो और हस्ताक्षर को एक ही इमेज में जोड़ सकते हैं। कई भर्ती और परीक्षा के पोर्टल दोनों को एक फ़ाइल में माँगते हैं। इस टूल में चुनते ही दोनों को Crop कर सकते हैं। फिर जुड़ी फ़ाइल, अलग फ़ोटो और अलग हस्ताक्षर, तीनों बना सकते हैं और अलग-अलग या ZIP में डाउनलोड कर सकते हैं। सारा काम आपके ब्राउज़र में होता है और कोई फ़ाइल अपलोड नहीं होती।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">Crop करना</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">फ़ोटो और हस्ताक्षर चुनते ही Crop की विंडो खुलती है। कोने खींचकर हिस्सा चुनें। "फ़ाइनल हिस्से जैसा" अनुपात चुनने पर Crop सीधे जुड़ी फ़ाइल के हिस्से में बैठता है। घुमाना और उलटा करना भी यहीं है।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">जोड़ने का कंट्रोल</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">फ़ोटो ऊपर और हस्ताक्षर नीचे रख सकते हैं, या बाएँ-दाएँ। हस्ताक्षर का हिस्सा कुल नाप के % में या px में तय करें। बीच की खाली जगह, हस्ताक्षर की चौड़ाई, खाली जगह का रंग, बॉर्डर और बॉर्डर का रंग भी चुन सकते हैं। हस्ताक्षर रंगीन कागज़ पर हो, तो उसका पीछे का हिस्सा सफ़ेद करें।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">नाप, DPI और KB</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">तीनों फ़ाइलों का नाप, DPI और KB अलग-अलग तय होता है। "किसकी सेटिंग बदलनी है" में जुड़ी फ़ाइल, फ़ोटो या हस्ताक्षर चुनें। नाप px, mm, cm या inch में लिखें। टूल चुनी हुई DPI फ़ाइल में लिखता है। KB की सीमा लिखने पर टूल फ़ाइल को उसी सीमा में लाता है और न्यूनतम KB भी पूरी करता है।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">डाउनलोड</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">"क्या बनाएँ" में जो फ़ाइलें चुनीं, वे तैयार होकर नीचे दिखती हैं। हर फ़ाइल का अपना डाउनलोड बटन है। सारी फ़ाइलें एक साथ ZIP में भी ले सकते हैं।</p>
+            <h3 style="font-weight:900;font-size:19px;color:#333333;margin:22px 0px 8px 0px!important;text-align:left">सीमाएँ</h3></h3>
+            <p style="font-size:16px;color:#333333;line-height:1.8;margin:0px 0px 18px 0px!important;text-align:left">हर भर्ती का नाप और नियम अलग होता है। नोटिफिकेशन में लिखी शर्त से मिलाकर ही फ़ाइल भरें। PNG में KB की सीमा नहीं लगती और WebP में DPI नहीं लिखी जाती।</p>
+            <h2 style="font-weight:900;margin:20px 0px 0px 0px!important;text-align:center!important;color:#333333">हर विकल्प का मतलब</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>फ़ोटो और हस्ताक्षर चुनना</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>ऊपर के दो डिब्बों में फ़ोटो और हस्ताक्षर अलग-अलग चुनें। फ़ाइल को डिब्बे में छोड़ भी सकते हैं। JPG, PNG, WebP, HEIC (iPhone), AVIF, BMP, GIF और TIFF चलती हैं। फ़ाइल आपके ब्राउज़र में ही खुलती है और कहीं अपलोड नहीं होती।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>पहले Crop, फिर आगे</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>फ़ाइल चुनते ही Crop की विंडो खुलती है। डिब्बे के कोने खींचकर हिस्सा चुनें। "Crop लगाएँ" दबाएँ। Crop नहीं चाहिए, तो "बिना Crop आगे बढ़ें" दबाएँ। बाद में ज़रूरत हो, तो डिब्बे के आगे "Crop करें" बटन से दोबारा Crop करें।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>Crop का अनुपात</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"खुला" में डिब्बे को किसी भी नाप का बना सकते हैं। "फ़ाइनल हिस्से जैसा" चुनने पर डिब्बा उसी अनुपात में रहता है, जो जुड़ी फ़ाइल में उस फ़ोटो या हस्ताक्षर को मिलेगा। इससे Crop के बाद फ़ोटो खिंचती या कटती नहीं। 3.5 × 4.5, 1 : 1, 3 : 1 जैसे अनुपात भी हैं और "अपना अनुपात" में कोई भी अनुपात लिख सकते हैं।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>घुमाना और उलटा करना</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>Crop की विंडो में "बाएँ घुमाएँ" और "दाएँ घुमाएँ" इमेज को 90 डिग्री घुमाते हैं। "उलटा करें" बायाँ-दायाँ पलट देता है। मोबाइल की आड़ी खिंची फ़ोटो को यहीं सीधा करें।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>किसकी सेटिंग बदलनी है</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>यहाँ तीन चुनाव हैं: जुड़ी फ़ाइल, सिर्फ़ फ़ोटो और सिर्फ़ हस्ताक्षर। नाप, DPI, KB और फॉर्मेट हर चुनाव के अलग रहते हैं। जैसे जुड़ी फ़ाइल 50 KB की और हस्ताक्षर की अलग फ़ाइल 20 KB की बना सकते हैं। बाईं तरफ़ का Preview भी उसी चुनाव का दिखता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>क्या बनाएँ</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"जुड़ी हुई फ़ाइल", "फ़ोटो अलग" और "हस्ताक्षर अलग" में से जो चुनें, "फ़ाइलें तैयार करें" दबाने पर वही बनती हैं। तीनों एक साथ भी बन सकती हैं। हर फ़ाइल के आगे अपना "डाउनलोड" बटन आता है। दो या ज़्यादा फ़ाइलें हों, तो "सारी फ़ाइलें ZIP में" बटन भी दिखता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>जोड़ने का तरीका</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>चार तरीके हैं: ऊपर फ़ोटो और नीचे हस्ताक्षर, ऊपर हस्ताक्षर और नीचे फ़ोटो, बाएँ फ़ोटो और दाएँ हस्ताक्षर, या बाएँ हस्ताक्षर और दाएँ फ़ोटो। ज़्यादातर फॉर्म में ऊपर फ़ोटो और नीचे हस्ताक्षर चलता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>हस्ताक्षर का हिस्सा: अंदर या बाहर</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"फ़ाइनल नाप के अंदर" में कुल नाप वही रहता है, जो आपने साइज़ में चुना। हस्ताक्षर का हिस्सा उसी नाप में बैठता है और फ़ोटो थोड़ी छोटी बैठती है। "फ़ोटो के बाहर जोड़ें" में फ़ोटो पूरे नाप में रहती है और हस्ताक्षर उसके साथ जुड़ता है, इसलिए कुल नाप बढ़ता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>हस्ताक्षर वाला हिस्सा (% और px)</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>% में लिखा हिस्सा जुड़ी फ़ाइल के कुल नाप का हिस्सा है। 20% पुराना और आम नाप है। हस्ताक्षर को ज़्यादा जगह चाहिए, तो इसे बढ़ाएँ। कुछ फॉर्म हस्ताक्षर के लिए px तय करते हैं। तब "या हस्ताक्षर की ऊँचाई/चौड़ाई px में" भरें। यह खाना भरा हो, तो % नहीं चलता।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>बीच की खाली जगह</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>फ़ोटो और हस्ताक्षर के बीच 0 से 40 px की खाली जगह छोड़ सकते हैं। यह जगह "खाली जगह के रंग" की होती है। फॉर्म दोनों को सटाकर माँगे, तो 0 रखें।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>हस्ताक्षर की चौड़ाई</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>यह स्लाइडर हस्ताक्षर को उसके हिस्से के बीच में छोटा या बड़ा रखता है। 100% पर हस्ताक्षर पूरी चौड़ाई लेता है। कम करने पर दोनों तरफ़ खाली जगह बचती है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>फ़ोटो और हस्ताक्षर कैसे बैठे</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"Crop" हिस्से को पूरा भरता है और बाहर का हिस्सा काटता है। "Fit" पूरी इमेज दिखाता है और बची जगह खाली जगह के रंग से भरता है। हस्ताक्षर के लिए "Fit (बिना खिंचे)" सबसे सुरक्षित है, क्योंकि हस्ताक्षर नहीं खिंचता। "Fill" और "Stretch" इमेज को खींचकर भरते हैं, इसलिए हस्ताक्षर या चेहरा बिगड़ सकता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>खाली जगह का रंग</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>Fit में बची जगह और बीच की खाली जगह इसी रंग से भरती है। फॉर्म सफ़ेद पृष्ठभूमि माँगता है, इसलिए पहले से सफ़ेद चुना है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>बॉर्डर, उसका रंग और बीच की लाइन</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"बॉर्डर लगाएँ" जुड़ी फ़ाइल के चारों तरफ़ लाइन बनाता है। मोटाई स्लाइडर से घटाएँ या बढ़ाएँ और रंग चुनने वाले खाने से कोई भी रंग लगाएँ। पहले से काला रंग चुना रहता है। "फ़ोटो और हस्ताक्षर के बीच लाइन" दोनों को अलग दिखाती है, और वह बॉर्डर के रंग की बनती है। "अलग फ़ाइल पर भी बॉर्डर" चुनने पर बॉर्डर अलग फ़ोटो और अलग हस्ताक्षर पर भी लगती है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>फ़ोटो की चमक, कंट्रास्ट और काला-सफ़ेद</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>चमक फ़ोटो को हल्का या गहरा करती है। कंट्रास्ट उजले और गहरे हिस्से का फ़र्क बढ़ाता या घटाता है। "काला-सफ़ेद" फ़ोटो को Gray रंगों में बदल देता है। ये बदलाव सिर्फ़ फ़ोटो पर लगते हैं।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>हस्ताक्षर के सुधार</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"पीछे का कागज़ सफ़ेद करें" हस्ताक्षर के पीछे के हल्के रंग, दाग और लाइनों को सफ़ेद कर देता है। "स्याही गहरी करें" हल्की स्याही को गाढ़ा करता है। "काला-सफ़ेद" रंगीन हस्ताक्षर को Gray रंग में बदलता है। ये सुधार जुड़ी फ़ाइल और अलग हस्ताक्षर, दोनों पर लगते हैं।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>नाप का Preset</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>पासपोर्ट, UPSC, SSC, Bank, Railway, Stamp साइज़, हस्ताक्षर, 4R और A4 जैसे नाप टूल एक क्लिक में भर देता है। नोटिफिकेशन बदल सकता है, इसलिए नाप फॉर्म की शर्त से मिलाएँ।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>असली नाप और अपना नाप</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>"असली नाप" में जुड़ी फ़ाइल उसी नाप की बनती है, जो Crop के बाद फ़ोटो का है। अलग फ़ोटो और अलग हस्ताक्षर भी अपने Crop वाले नाप में बनते हैं। "अपना नाप" में चौड़ाई और ऊँचाई px, mm, cm या inch में लिखें। mm, cm या inch लिखने पर DPI से px बनते हैं। जैसे 35 × 45 mm पर 300 DPI में 413 × 531 px बनते हैं।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>DPI</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>DPI तय करता है कि mm, cm या inch के नाप से कितने px बनेंगे। साथ ही चुनी हुई DPI फ़ाइल के अंदर असल में लिखी रहती है। कुछ सख़्त पोर्टल DPI की जाँच करते हैं। "DPI मत लिखो" चुनने पर फ़ाइल में DPI नहीं लिखी जाती। WebP में DPI नहीं रहती।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>अलग फ़ाइल में कैसे बैठे</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>यह चुनाव "सिर्फ़ फ़ोटो" और "सिर्फ़ हस्ताक्षर" में दिखता है। Crop के बाद फ़ाइल का नाप आपके चुने नाप से अलग हो, तो Crop, Fit या Stretch से तय करें कि इमेज कैसे बैठे।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>ज़्यादा से ज़्यादा साइज़ (KB)</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>फॉर्म की सीमा यहाँ लिखें, जैसे 50 KB। टूल क्वालिटी घटाकर फ़ाइल को उसी सीमा के अंदर लाता है और नाप नहीं बदलता। 10 KB से 200 KB के बटन से एक क्लिक में सीमा भर सकते हैं।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>कम से कम साइज़ (KB)</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>कई फॉर्म फ़ाइल को एक न्यूनतम सीमा से बड़ा भी माँगते हैं, जैसे 20 से 50 KB। टूल पहले क्वालिटी बढ़ाता है। फ़ाइल फिर भी छोटी रहे, तो "खाली Comment बाइट जोड़ें" चालू रखने पर उसमें खाली बाइट जुड़ते हैं। इमेज में कोई बदलाव नहीं होता।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>KB की गिनती और सुरक्षित मार्जिन</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>कुछ साइट 1 KB को 1024 बाइट गिनती हैं और कुछ 1000 बाइट। फॉर्म साफ़ न बताए, तो 1024 रखें और "सीमा से 2% नीचे रखें" चालू रखें। इससे फ़ाइल दोनों गिनती में पास होती है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>KB न मिले तो नाप थोड़ा घटाने दें</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>सबसे कम क्वालिटी पर भी फ़ाइल बड़ी रहे, तो यह विकल्प नाप थोड़ा-थोड़ा घटाता है। नाप तय हो, तो इसे बंद रखें और KB की सीमा बढ़ाएँ।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>फ़ाइल का फॉर्मेट और क्वालिटी</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>JPG की फ़ाइल छोटी बनती है और ज़्यादातर फॉर्म यही लेते हैं। PNG में क्वालिटी नहीं घटती, इसलिए KB की सीमा नहीं लगती। WebP की फ़ाइल छोटी बनती है, पर कई सरकारी फॉर्म उसे नहीं लेते। क्वालिटी स्लाइडर तब काम करता है, जब KB की सीमा खाली हो।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>फ़ाइल का नाम</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>जुड़ी फ़ाइल का नाम photo-signature, अलग फ़ोटो का photo और अलग हस्ताक्षर का signature होता है। "फ़ाइल के नाम के पीछे" में लिखा शब्द इनके पीछे जुड़ता है। जैसे photo-signature-rojgarsangam.jpg। खाली छोड़ने पर कोई शब्द नहीं जुड़ता।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>सेटिंग याद रखना</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>इसे चुनने पर तीनों चुनावों की सेटिंग सिर्फ़ आपके ब्राउज़र में सेव होती है। अगली बार वही सेटिंग भरी मिलती है। फ़ोटो और हस्ताक्षर सेव नहीं होते। चुनाव हटाने पर टूल सेव सेटिंग मिटा देता है।</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)"><span>निजता</span><i class="faq-icon">+</i></div>
+                    <div class="faq-answer"><p>फ़ोटो और हस्ताक्षर कहीं अपलोड नहीं होते। टूल फ़ाइल को दोबारा बनाता है, इसलिए EXIF और GPS लोकेशन फ़ाइल में नहीं जाते।</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    function setupUpload(boxId,inputId,thumbId,badgeId,recropId,title,fn){
-        const box=document.getElementById(boxId),inp=document.getElementById(inputId);
-        const go=file=>{
-            if(!/^image\/(jpeg|png|webp)$/.test(file.type)){alert('Please Upload JPG, PNG or WebP.');return;}
-            const r=new FileReader();
-            r.onload=ev=>openCropModal(ev.target.result,title,async s=>await applyResult(s,thumbId,badgeId,boxId,recropId,fn),async s=>await applyResult(s,thumbId,badgeId,boxId,recropId,fn));
-            r.readAsDataURL(file);
-        };
-        box.addEventListener('click',e=>{if(e.target.closest('.recrop-btn'))return;inp.click();});
-        inp.addEventListener('change',e=>{if(e.target.files[0])go(e.target.files[0]);inp.value='';});
-        box.addEventListener('dragover',e=>{e.preventDefault();box.classList.add('dragover');});
-        box.addEventListener('dragleave',()=>box.classList.remove('dragover'));
-        box.addEventListener('drop',e=>{e.preventDefault();box.classList.remove('dragover');const f=Array.from(e.dataTransfer.files).find(f=>/^image\/(jpeg|png|webp)$/.test(f.type));if(f)go(f);});
-        document.getElementById(recropId).addEventListener('click',e=>{
-            e.stopPropagation();
-            const s=document.getElementById(thumbId).src;if(!s)return;
-            openCropModal(s,title,async x=>await applyResult(x,thumbId,badgeId,boxId,recropId,fn),async x=>await applyResult(x,thumbId,badgeId,boxId,recropId,fn));
-        });
-    }
+    <section class="section">
+        <div class="row-custom">
+            <div class="ad-manager-placeholder" data-ad-type="responsive"></div>
+        </div>
+    </section>
 
-    setupUpload('photoBox','photoInput','photoThumb','photoBadge','photoRecrop','Crop Photo',i=>{photoImg=i;});
-    setupUpload('signBox','signInput','signThumb','signBadge','signRecrop','Crop Signature',i=>{signImg=i;});
+    <div id="cropModal" class="cm-overlay" role="dialog" aria-modal="true" aria-label="Crop">
+        <div class="cm-box">
+            <div class="cm-head"><b id="cmTitle">Crop करें</b><button type="button" class="cm-x" id="cmClose" aria-label="बंद करें">✕</button></div>
+            <div class="cm-tools">
+                <div><span class="cm-lbl">Crop का अनुपात</span><select id="cmAspect" aria-label="Crop का अनुपात"><option value="free">खुला (कोई भी)</option><option value="target">फ़ाइनल हिस्से जैसा</option><option value="7:9">3.5 × 4.5 (पासपोर्ट)</option><option value="20:23">200 × 230</option><option value="4:5">4 : 5</option><option value="3:4">3 : 4</option><option value="1:1">1 : 1</option><option value="3:1">3 : 1 (हस्ताक्षर)</option><option value="4:1">4 : 1 (हस्ताक्षर)</option><option value="2:1">2 : 1</option><option value="custom">अपना अनुपात</option></select></div>
+                <div id="cmCustom" class="hidden"><span class="cm-lbl">चौड़ाई : ऊँचाई</span><input type="number" id="cmAw" min="1" value="3" aria-label="अनुपात की चौड़ाई"> : <input type="number" id="cmAh" min="1" value="4" aria-label="अनुपात की ऊँचाई"></div>
+                <button type="button" class="mini-btn" id="cmRotL">बाएँ घुमाएँ</button>
+                <button type="button" class="mini-btn" id="cmRotR">दाएँ घुमाएँ</button>
+                <button type="button" class="mini-btn" id="cmFlip">उलटा करें</button>
+            </div>
+            <div class="cm-stage"><canvas id="cmCanvas" aria-label="Crop का क्षेत्र"></canvas></div>
+            <div class="cm-size" id="cmSize"></div>
+            <div class="cm-hint">डिब्बे के कोने या किनारे खींचकर हिस्सा चुनें। डिब्बे के अंदर खींचकर उसे खिसकाएँ।</div>
+            <div class="cm-act"><button type="button" class="mini-btn" id="cmApply">Crop लगाएँ</button><button type="button" class="mini-btn" id="cmSkip">बिना Crop आगे बढ़ें</button></div>
+        </div>
+    </div>
+    <div id="processingOverlay" class="processing-overlay">
+        <div class="processing-box">
+            <div class="processing-icon"><i class="fas fa-magic"></i></div>
+            <div class="processing-title" id="processingTitle">काम चल रहा है</div>
+            <div class="processing-text" id="processingText">ब्राउज़र बंद न करें।</div>
+        </div>
+    </div>
+    </main>
+    <footer id="footer-placeholder"></footer>
+    <script>
+const $=id=>document.getElementById(id);
 
-    document.getElementById('outputSize').addEventListener('change',function(){
-        document.getElementById('customSizeRow').style.display=this.value==='custom'?'block':'none';
-    });
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?3988292384^c>>>1:c>>>1;t[n]=c>>>0}return t})();
 
-    document.querySelectorAll('.kb-btn').forEach(btn=>{
-        btn.addEventListener('click',function(){
-            document.querySelectorAll('.kb-btn').forEach(b=>b.classList.remove('active'));
-            this.classList.add('active');selectedKB=parseInt(this.dataset.kb);
-            document.getElementById('customKbInput').value='';
-        });
-    });
-    document.getElementById('customKbInput').addEventListener('input',()=>{
-        document.querySelectorAll('.kb-btn').forEach(b=>b.classList.remove('active'));selectedKB=null;
-    });
+function fmtSize(b){if(b>=1048576)return(b/1048576).toFixed(2)+" MB";return Math.max(1,Math.round(b/1024))+" KB"}
 
-    document.getElementById('joinBtn').addEventListener('click',async()=>{
-        hideError();
-        if(!photoImg){showError('Please upload a Photo.');return;}
-        if(!signImg){showError('Please upload a Signature.');return;}
-        const sizeVal=document.getElementById('outputSize').value;
-        if(sizeVal==='custom'&&(!parseInt(document.getElementById('customW').value)||!parseInt(document.getElementById('customH').value))){showError('Please enter Custom Width and Height.');return;}
+function baseName(n){return n.replace(/\.[^.]+$/,"")}
 
-        document.getElementById('processingOverlay').classList.add('active');
-        await new Promise(r=>setTimeout(r,80));
+function safeName(n){return n.replace(/[\\/:*?"<>|#&']/g," ").replace(/\s+/g," ").trim()||"image"}
 
-        try{
-            let canvasW,canvasH;
-            if(sizeVal==='original'){canvasW=photoImg.naturalWidth;canvasH=photoImg.naturalHeight;}
-            else if(sizeVal==='custom'){canvasW=parseInt(document.getElementById('customW').value);canvasH=parseInt(document.getElementById('customH').value);}
-            else{[canvasW,canvasH]=sizeVal.split('x').map(Number);}
+function mk(w,h){const c=document.createElement("canvas");c.width=w;c.height=h;return c}
 
-            const signAreaH=Math.round(canvasH*0.20);
-            const photoAreaH=canvasH-signAreaH;
+function loadScript(key){if(!loaded[key]){loaded[key]=new Promise((res,rej)=>{const s=document.createElement("script");s.src=LIBS[key];s.onload=res;s.onerror=()=>{loaded[key]=null;rej(new Error("lib"))};document.head.appendChild(s)})}return loaded[key]}
 
-            const canvas=document.getElementById('outputCanvas');
-            canvas.width=canvasW;canvas.height=canvasH;
-            const ctx=canvas.getContext('2d');
+function canvasBlob(c,type,q){return new Promise(res=>c.toBlob(res,type,q))}
 
-            ctx.fillStyle='#ffffff';
-            ctx.fillRect(0,0,canvasW,canvasH);
-            ctx.drawImage(photoImg,0,0,canvasW,photoAreaH);
-            ctx.fillStyle='#ffffff';
-            ctx.fillRect(0,photoAreaH,canvasW,signAreaH);
-            ctx.drawImage(signImg,0,photoAreaH,canvasW,signAreaH);
+async function sniff(file){const b=new Uint8Array(await file.slice(0,64).arrayBuffer());const is=(a,o)=>a.every((v,i)=>b[(o||0)+i]===v);if(is([255,216,255]))return"jpeg";if(is([137,80,78,71]))return"png";if(is([71,73,70,56]))return"gif";if(is([82,73,70,70])&&is([87,69,66,80],8))return"webp";if(is([66,77]))return"bmp";if(is([73,73,42,0])||is([77,77,0,42]))return"tiff";if(is([0,0,1,0]))return"ico";if(is([102,116,121,112],4)){const brand=String.fromCharCode.apply(null,Array.from(b.slice(8,12)));return/avif|avis/.test(brand)?"avif":"heic"}const t=(new TextDecoder).decode(b).toLowerCase();if(t.indexOf("<svg")>=0||t.indexOf("<?xml")>=0)return"svg";const n=file.name.toLowerCase();if(/\.svg$/.test(n))return"svg";if(/\.(heic|heif)$/.test(n))return"heic";if(/\.(tif|tiff)$/.test(n))return"tiff";if(file.type.indexOf("image/")===0)return"other";return""}
 
-            ctx.strokeStyle='#cccccc';
-            ctx.lineWidth=1;
-            ctx.beginPath();ctx.moveTo(0,photoAreaH);ctx.lineTo(canvasW,photoAreaH);ctx.stroke();
+async function decode(blob){try{return await createImageBitmap(blob)}catch(e){return await new Promise((res,rej)=>{const u=URL.createObjectURL(blob);const im=new Image;im.onload=()=>{const w=im.naturalWidth||1200;const h=im.naturalHeight||900;const c=mk(w,h);c.getContext("2d").drawImage(im,0,0,w,h);URL.revokeObjectURL(u);res(c)};im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error("decode"))};im.src=u})}}
 
-            const targetKB=selectedKB||parseInt(document.getElementById('customKbInput').value)||null;
-            let dataURL;
-            if(targetKB&&targetKB>0){
-                let lo=0.01,hi=1.0,best=canvas.toDataURL('image/jpeg',0.8);
-                for(let i=0;i<20;i++){const mid=(lo+hi)/2,d=canvas.toDataURL('image/jpeg',mid);if(b64KB(d)<=targetKB){best=d;lo=mid;}else hi=mid;if(hi-lo<0.005)break;}
-                dataURL=best;
-            }else{
-                dataURL=canvas.toDataURL('image/jpeg',0.92);
-            }
+async function svgToPng(file){const text=await file.text();const u=URL.createObjectURL(new Blob([text],{type:"image/svg+xml"}));const im=await new Promise((res,rej)=>{const i=new Image;i.onload=()=>res(i);i.onerror=()=>rej(new Error("svg"));i.src=u});let w=im.naturalWidth||1e3;let h=im.naturalHeight||1e3;const k=Math.max(1,Math.min(4,1600/Math.max(w,h)));w=Math.round(w*k);h=Math.round(h*k);const c=mk(w,h);c.getContext("2d").drawImage(im,0,0,w,h);URL.revokeObjectURL(u);return canvasBlob(c,"image/png")}
 
-            const kb=b64KB(dataURL);
-            document.getElementById('outSize').textContent=fmtKB(kb);
-            document.getElementById('outDims').textContent=canvasW+'×'+canvasH+' px';
-            document.getElementById('statDims').textContent=canvasW+'×'+canvasH+' px';
-            document.getElementById('statSign').textContent=canvasW+'×'+signAreaH+' px';
-            document.getElementById('statFile').textContent=fmtKB(kb);
+async function tiffToPngs(file){await loadScript("tiff");const buf=await file.arrayBuffer();const ifds=UTIF.decode(buf);const out=[];for(let i=0;i<ifds.length;i++){UTIF.decodeImage(buf,ifds[i]);const ifd=ifds[i];if(!ifd.width||!ifd.height)continue;const rgba=UTIF.toRGBA8(ifd);const c=mk(ifd.width,ifd.height);c.getContext("2d").putImageData(new ImageData(new Uint8ClampedArray(rgba.buffer,rgba.byteOffset,rgba.length),ifd.width,ifd.height),0,0);out.push(await canvasBlob(c,"image/png"))}return out}
 
-            document.getElementById('downloadBtn').onclick=()=>{
-                const a=document.createElement('a');a.href=dataURL;a.download='photo-signature-rojgarsangam.jpg';
-                document.body.appendChild(a);a.click();document.body.removeChild(a);
-            };
+async function heicToJpegs(file){await loadScript("heic");const r=await heic2any({blob:file,toType:"image/jpeg",quality:.95});return Array.isArray(r)?r:[r]}
 
-            document.getElementById('resultSection').classList.add('active');
-            document.getElementById('resultSection').scrollIntoView({behavior:'smooth',block:'start'});
+function crc32(u8){let c=4294967295;for(let i=0;i<u8.length;i++)c=CRC[(c^u8[i])&255]^c>>>8;return(c^4294967295)>>>0}
 
-        }catch(e){console.error(e);alert('Error: '+e.message);}
-        finally{document.getElementById('processingOverlay').classList.remove('active');}
-    });
+function setDpiPng(u8,dpi){const ppu=Math.round(dpi/.0254);const chunk=new Uint8Array(21);const dv=new DataView(chunk.buffer);dv.setUint32(0,9);chunk.set([112,72,89,115],4);dv.setUint32(8,ppu);dv.setUint32(12,ppu);chunk[16]=1;dv.setUint32(17,crc32(chunk.subarray(4,17)));const out=new Uint8Array(u8.length+21);out.set(u8.subarray(0,33),0);out.set(chunk,33);out.set(u8.subarray(33),54);return out}
 
-    document.getElementById('joinAgainBtn').addEventListener('click',()=>{
-        photoImg=null;signImg=null;selectedKB=null;
-        ['photoThumb','signThumb'].forEach(id=>{const e=document.getElementById(id);e.style.display='none';e.src='';});
-        ['photoBadge','signBadge'].forEach(id=>{const e=document.getElementById(id);e.style.display='none';e.textContent='';});
-        ['photoRecrop','signRecrop'].forEach(id=>{document.getElementById(id).style.display='none';});
-        ['photoBox','signBox'].forEach(id=>document.getElementById(id).classList.remove('has-file'));
-        document.getElementById('outputSize').value='original';
-        document.getElementById('customSizeRow').style.display='none';
-        document.getElementById('customKbInput').value='';
-        document.querySelectorAll('.kb-btn').forEach(b=>b.classList.remove('active'));
-        document.getElementById('resultSection').classList.remove('active');
-        hideError();
-        window.scrollTo({top:0,behavior:'smooth'});
-    });
+function setDpiJpeg(u8,dpi){const d=Math.min(65535,Math.max(1,Math.round(dpi)));if(u8[2]===255&&u8[3]===224&&u8[6]===74&&u8[7]===70){const o=u8.slice();o[13]=1;o[14]=d>>8;o[15]=d&255;o[16]=d>>8;o[17]=d&255;return o}const seg=new Uint8Array([255,224,0,16,74,70,73,70,0,1,1,1,d>>8,d&255,d>>8,d&255,0,0]);const o=new Uint8Array(u8.length+18);o[0]=255;o[1]=216;o.set(seg,2);o.set(u8.subarray(2),20);return o}
+
+async function encodeBlob(c,fmt,q,dpi){const type=fmt==="jpeg"?"image/jpeg":fmt==="webp"?"image/webp":"image/png";const b=await canvasBlob(c,type,q);if(!b)throw new Error("enc");if(fmt==="webp"||!dpi)return b;const u8=new Uint8Array(await b.arrayBuffer());const o=fmt==="png"?setDpiPng(u8,dpi):setDpiJpeg(u8,dpi);return new Blob([o],{type:type})}
+
+function resample(src,sx,sy,sw,sh,dw,dh){let c=mk(Math.max(1,Math.round(sw)),Math.max(1,Math.round(sh)));let x=c.getContext("2d");x.imageSmoothingQuality="high";x.drawImage(src,sx,sy,sw,sh,0,0,c.width,c.height);while(c.width/2>dw&&c.height/2>dh){const n=mk(Math.max(1,Math.floor(c.width/2)),Math.max(1,Math.floor(c.height/2)));const nx=n.getContext("2d");nx.imageSmoothingQuality="high";nx.drawImage(c,0,0,n.width,n.height);c=n}const out=mk(dw,dh);const ox=out.getContext("2d");ox.imageSmoothingQuality="high";ox.drawImage(c,0,0,dw,dh);return out}
+
+function padJpeg(u8,need){let off=2;if(u8[2]===255&&u8[3]===224)off=4+(u8[4]<<8|u8[5]);const parts=[];let rem=need;while(rem>0){const tot=Math.max(4,Math.min(rem,65537));const seg=new Uint8Array(tot);seg[0]=255;seg[1]=254;seg[2]=tot-2>>8;seg[3]=tot-2&255;seg.fill(32,4);parts.push(seg);rem-=tot}const add=parts.reduce((a,p)=>a+p.length,0);const o=new Uint8Array(u8.length+add);o.set(u8.subarray(0,off),0);let p=off;parts.forEach(s=>{o.set(s,p);p+=s.length});o.set(u8.subarray(off),p);return o}
+
+function padPng(u8,need){const len=Math.max(0,need-12-8);const data=new Uint8Array(8+len);data.set([67,111,109,109,101,110,116,0],0);data.fill(32,8);const chunk=new Uint8Array(12+data.length);const dv=new DataView(chunk.buffer);dv.setUint32(0,data.length);chunk.set([116,69,88,116],4);chunk.set(data,8);dv.setUint32(8+data.length,crc32(chunk.subarray(4,8+data.length)));const o=new Uint8Array(u8.length+chunk.length);o.set(u8.subarray(0,33),0);o.set(chunk,33);o.set(u8.subarray(33),33+chunk.length);return o}
+
+async function padBlob(blob,fmt,need){const u8=new Uint8Array(await blob.arrayBuffer());const o=fmt==="png"?padPng(u8,need):padJpeg(u8,need);return new Blob([o],{type:blob.type})}
+
+async function encodeRange(c,fmt,dpi,o){const type=fmt==="jpeg"?"image/jpeg":fmt==="webp"?"image/webp":"image/png";const enc=async q=>{const b=await encodeBlob(c,fmt,q,dpi);if(b.type!==type)throw new Error("fmt");return b};let blob;let q=o.q;let fail=false;let note="";if(fmt==="png"){blob=await enc();q=null;if(o.max&&blob.size>o.max){fail=true;note='PNG की क्वालिटी घटाई नहीं जा सकती, इसलिए KB की सीमा नहीं मिली। JPG चुनें या "px घटाने दें" चालू करें।'}}else if(o.max){let lo=.05;let hi=.98;const top=await enc(hi);if(top.size<=o.max){blob=top;q=hi}else{const bot=await enc(lo);if(bot.size>o.max){blob=bot;q=lo;fail=true;note="KB की सीमा नहीं मिली। क्वालिटी सबसे कम करने पर भी फ़ाइल "+fmtSize(bot.size)+' रही। "px घटाने दें" चालू करें या साइज़ छोटा रखें।'}else{blob=bot;q=lo;for(let i=0;i<9;i++){const mid=(lo+hi)/2;const b=await enc(mid);if(b.size<=o.max){blob=b;q=mid;lo=mid}else hi=mid}}}}else{blob=await enc(q);if(o.min&&blob.size<o.min){const b=await enc(.98);if(b.size>blob.size){blob=b;q=.98}}}if(!fail&&o.min&&blob.size<o.min){if(o.pad&&fmt!=="webp"){blob=await padBlob(blob,fmt,o.min-blob.size);note="फ़ाइल न्यूनतम KB से छोटी थी, इसलिए इसमें खाली Comment बाइट जोड़े हैं। इमेज में कोई बदलाव नहीं हुआ।"}else{fail=true;note="फ़ाइल न्यूनतम KB ("+fmtSize(o.min)+") से छोटी रही।"+(fmt==="webp"?" WebP में खाली बाइट नहीं जुड़ते। JPG चुनें।":' "खाली बाइट जोड़ें" चालू करें या बड़ा साइज़ रखें।')}}return{blob:blob,q:q,fail:fail,note:note}}
+
+function kbBase(){return+$("kbBase").value}
+
+function kbBytes(id){const v=parseFloat($(id).value);if(!v||v<=0)return 0;return Math.round(v*($("kbUnit").value==="MB"?kbBase()*kbBase():kbBase()))}
+
+function limits(){const max=kbBytes("maxVal");const min=kbBytes("minVal");let eff=max;if(max&&$("margin").checked){const m=Math.floor(max*.98);if(!min||min<=m)eff=m}return{max:eff,rawMax:max,min:min}}
+
+function saveBlob(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}
+
+const MAXSRC=8e7;
+
+const MAXOUT=1e4;
+
+const MAXOUTPX=6e7;
+
+const LIBS={
+tiff:"https://cdn.jsdelivr.net/npm/utif@3.1.0/UTIF.js",
+heic:"https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"
+};
+
+const PRESETS={p413:[413,531,"px",300],p3545:[35,45,"mm",300],p200:[200,230,"px",0],p400:[400,500,"px",0],p200s:[200,200,"px",0],s140:[140,60,"px",0],s200:[200,80,"px",0],r4:[1200,1800,"px",0],a4:[210,297,"mm",300]};
+
+const CFG=["preset","outW","outH","unit","dpi","fitMode","maxVal","minVal","kbUnit","fmt","qual"];
+
+const SHARED=["layout","signOut","signPct","signPx","gap","signW","photoFit","signFit","bgColor","borderOn","borderSep","bw","borderColor","divider","bright","contrast","gray","signWhite","signDark","signGray","kbBase","margin","padB","shrinkPx","suffix","mkJoin","mkPhoto","mkSign"];
+
+const KINDS=["join","photo","sign"];
+
+const KNAME={
+join:"जुड़ी हुई फ़ाइल",
+photo:"फ़ोटो",
+sign:"हस्ताक्षर"
+};
+
+const loaded={
+
+};
+
+const S={
+photo:null,
+sign:null
+};
+
+let act="join";
+
+let cfgs={
+
+};
+
+let results={
+
+};
+
+let busy=false;
+
+let rafId=0;
+
+let cm=null;
+
+const view=$("view");
+
+function readCfg(){const o={};CFG.forEach(id=>{o[id]=$(id).value});return o}
+
+function writeCfg(o){CFG.forEach(id=>{if(id in o)$(id).value=o[id]})}
+
+function withCfg(kind,fn){if(kind===act)return fn();const keep=readCfg();writeCfg(cfgs[kind]);const r=fn();writeCfg(keep);return r}
+
+function toPx(v,unit,dpi){if(unit==="mm")return v*dpi/25.4;if(unit==="cm")return v*dpi/2.54;if(unit==="inch")return v*dpi;return v}
+
+function dpiVal(){return+$("dpi").value}
+
+function sz(c){return{w:c.width,h:c.height}}
+
+function srcDims(kind){if(kind==="sign")return S.sign?sz(S.sign.crop):null;if(kind==="photo")return S.photo?sz(S.photo.crop):null;if(S.photo)return sz(S.photo.crop);if(S.sign)return sz(S.sign.crop);return null}
+
+function baseDims(){const o=srcDims(act==="join"?"join":act)||{w:600,h:800};if($("preset").value==="orig")return{w:o.w,h:o.h,ok:true};const dpi=dpiVal()||300;const u=$("unit").value;const w=Math.round(toPx(+$("outW").value||0,u,dpi));const h=Math.round(toPx(+$("outH").value||0,u,dpi));if(w<1||h<1)return{w:o.w,h:o.h,ok:false};return{w:w,h:h,ok:true}}
+
+function baseFor(kind){return withCfg(kind,()=>{const sv=act;act=kind;const b=baseDims();act=sv;return b})}
+
+function joinGeom(W,H,k){const lay=$("layout").value;const horiz=lay==="lr"||lay==="rl";const p=Math.min(.8,Math.max(.05,+$("signPct").value/100));const px=(+$("signPx").value||0)*k;const gap=Math.round((+$("gap").value||0)*k);const out=$("signOut").value==="out";const main=horiz?W:H;let S1;let P;let T;if(!out){T=main;S1=px?Math.min(Math.round(px),Math.round(T*.8)):Math.round(T*p);S1=Math.max(1,S1);P=Math.max(1,T-S1-gap);T=P+S1+gap}else{P=main;S1=Math.max(1,px?Math.round(px):Math.round(P*p/(1-p)));T=P+gap+S1}const sw=Math.min(1,Math.max(.3,+$("signW").value/100));const first=lay==="pt"||lay==="lr";let g;if(!horiz){const py=first?0:S1+gap;const sy=first?P+gap:0;const iw=Math.max(1,Math.round(W*sw));g={tw:W,th:T,photo:{x:0,y:py,w:W,h:P},cell:{x:0,y:sy,w:W,h:S1},box:{x:Math.round((W-iw)/2),y:sy,w:iw,h:S1}}}else{const px0=first?0:S1+gap;const sx=first?P+gap:0;const ih=Math.max(1,Math.round(H*sw));g={tw:T,th:H,photo:{x:px0,y:0,w:P,h:H},cell:{x:sx,y:0,w:S1,h:H},box:{x:sx,y:Math.round((H-ih)/2),w:S1,h:ih}}}g.horiz=horiz;g.first=first;g.gap=gap;return g}
+
+function kindGeom(kind,W,H,k){const w=Math.max(1,Math.round(W*k));const h=Math.max(1,Math.round(H*k));if(kind==="join")return joinGeom(w,h,k);return{tw:w,th:h}}
+
+function adjPhoto(c){const br=+$("bright").value;const ct=+$("contrast").value;const gr=$("gray").checked;if(!br&&!ct&&!gr)return;const x=c.getContext("2d");const d=x.getImageData(0,0,c.width,c.height);const a=d.data;const f=1+ct/100;const lut=new Uint8ClampedArray(256);for(let i=0;i<256;i++)lut[i]=(i-128)*f+128+br*2.55;for(let i=0;i<a.length;i+=4){let r=lut[a[i]];let g=lut[a[i+1]];let b=lut[a[i+2]];if(gr){const v=.299*r+.587*g+.114*b;r=v;g=v;b=v}a[i]=r;a[i+1]=g;a[i+2]=b}x.putImageData(d,0,0)}
+
+function adjSign(c){const w=+$("signWhite").value;const dk=+$("signDark").value;const gr=$("signGray").checked;if(!w&&!dk&&!gr)return;const x=c.getContext("2d");const d=x.getImageData(0,0,c.width,c.height);const a=d.data;const wp=255-w*1.2;const lut=new Uint8ClampedArray(256);for(let i=0;i<256;i++)lut[i]=Math.pow(Math.min(1,i/wp),1+dk/40)*255;for(let i=0;i<a.length;i+=4){let r=lut[a[i]];let g=lut[a[i+1]];let b=lut[a[i+2]];if(gr){const v=.299*r+.587*g+.114*b;r=v;g=v;b=v}a[i]=r;a[i+1]=g;a[i+2]=b}x.putImageData(d,0,0)}
+
+function drawFit(x,src,r,fit,bg,adj){const sw=src.width;const sh=src.height;let c;if(fit==="fit"){const s=Math.min(r.w/sw,r.h/sh);const dw=Math.max(1,Math.round(sw*s));const dh=Math.max(1,Math.round(sh*s));c=resample(src,0,0,sw,sh,dw,dh);adj(c);x.fillStyle=bg;x.fillRect(r.x,r.y,r.w,r.h);x.drawImage(c,r.x+Math.round((r.w-dw)/2),r.y+Math.round((r.h-dh)/2))}else if(fit==="crop"){const s=Math.max(r.w/sw,r.h/sh);const vw=Math.min(sw,r.w/s);const vh=Math.min(sh,r.h/s);c=resample(src,(sw-vw)/2,(sh-vh)/2,vw,vh,r.w,r.h);adj(c);x.drawImage(c,r.x,r.y)}else{c=resample(src,0,0,sw,sh,r.w,r.h);adj(c);x.drawImage(c,r.x,r.y)}}
+
+function holder(w,h,text){const c=mk(w,h);const x=c.getContext("2d");x.fillStyle="#eceff6";x.fillRect(0,0,w,h);x.strokeStyle="#667799";x.setLineDash([8,6]);x.strokeRect(2,2,w-4,h-4);x.fillStyle="#4a5878";x.font="bold "+Math.max(12,Math.round(Math.min(w,h)*.12))+"px Arial, sans-serif";x.textAlign="center";x.textBaseline="middle";x.fillText(text,w/2,h/2);return c}
+
+function drawBorder(x,tw,th){const lw=Math.max(1,Math.round(tw*+$("bw").value/500));x.strokeStyle=$("borderColor").value;x.lineWidth=lw;x.strokeRect(lw/2,lw/2,tw-lw,th-lw)}
+
+function renderKind(kind,k,full,ph){const b=baseDims();const g=kindGeom(kind,b.w,b.h,k);const bg=$("bgColor").value;const pc=S.photo?full?S.photo.crop:S.photo.prev:null;const sc=S.sign?full?S.sign.crop:S.sign.prev:null;if(kind==="join"){const c=mk(g.tw,g.th);const x=c.getContext("2d");x.fillStyle=bg;x.fillRect(0,0,g.tw,g.th);if(pc)drawFit(x,pc,g.photo,$("photoFit").value,bg,adjPhoto);else if(ph)x.drawImage(holder(g.photo.w,g.photo.h,"फ़ोटो चुनें"),g.photo.x,g.photo.y);if(sc)drawFit(x,sc,g.box,$("signFit").value,bg,adjSign);else if(ph)x.drawImage(holder(g.box.w,g.box.h,"हस्ताक्षर चुनें"),g.box.x,g.box.y);if($("divider").checked){const lw=Math.max(1,Math.round(g.tw*.004));x.fillStyle=$("borderColor").value;const edge=g.first?g.horiz?g.photo.x+g.photo.w:g.photo.y+g.photo.h:g.horiz?g.cell.x+g.cell.w:g.cell.y+g.cell.h;const at=Math.round(edge+g.gap/2-lw/2);if(g.horiz)x.fillRect(at,0,lw,g.th);else x.fillRect(0,at,g.tw,lw)}if($("borderOn").checked)drawBorder(x,g.tw,g.th);return c}const src=kind==="photo"?pc:sc;const c=mk(g.tw,g.th);const x=c.getContext("2d");x.fillStyle=bg;x.fillRect(0,0,g.tw,g.th);if(src)drawFit(x,src,{x:0,y:0,w:g.tw,h:g.th},$("fitMode").value,bg,kind==="photo"?adjPhoto:adjSign);else if(ph)x.drawImage(holder(g.tw,g.th,kind==="photo"?"फ़ोटो चुनें":"हस्ताक्षर चुनें"),0,0);if($("borderOn").checked&&$("borderSep").checked)drawBorder(x,g.tw,g.th);return c}
+
+function showError(msg){const e=$("errorNote");e.textContent=msg;e.classList.toggle("hidden",!msg)}
+
+function showWarn(msg){const e=$("loadNote");e.textContent=msg;e.classList.toggle("hidden",!msg)}
+
+function mmText(w,h){const d=dpiVal();if(!d)return"";return" ("+(w*25.4/d).toFixed(1)+" × "+(h*25.4/d).toFixed(1)+" mm, "+d+" DPI)"}
+
+function syncUi(){document.querySelectorAll(".seg-btn").forEach(b=>b.classList.toggle("active",b.dataset.k===act));$("fitRow").classList.toggle("hidden",act==="join");const orig=$("preset").value==="orig";$("sizeFields").classList.toggle("hidden",orig);$("dpiNeed").classList.toggle("hidden",orig||$("unit").value==="px"||dpiVal()>0);const o=$("fmt").value;$("pngNote").classList.toggle("hidden",o!=="png");$("webpNote").classList.toggle("hidden",o!=="webp");$("qualRow").classList.toggle("hidden",o==="png");$("bwRow").classList.toggle("hidden",!$("borderOn").checked);$("sepRow").classList.toggle("hidden",!$("borderOn").checked);const b=baseDims();const g=kindGeom(act,b.w,b.h,1);let tx=KNAME[act]+" का फ़ाइनल नाप: "+g.tw+" × "+g.th+" px"+mmText(g.tw,g.th)+"।";if(act==="join")tx+=" फ़ोटो का हिस्सा "+g.photo.w+" × "+g.photo.h+" px और हस्ताक्षर का हिस्सा "+g.cell.w+" × "+g.cell.h+" px।";if(!b.ok)tx="चौड़ाई और ऊँचाई दोनों भरें। तब तक असली नाप चल रहा है। "+tx;$("sizeCalc").textContent=tx;$("bigWarn").classList.toggle("hidden",!(g.tw>MAXOUT||g.th>MAXOUT||g.tw*g.th>MAXOUTPX))}
+
+function drawView(){rafId=0;const b=baseDims();const g=kindGeom(act,b.w,b.h,1);const k=Math.min(1,640/Math.max(g.tw,g.th*1.2));const c=renderKind(act,k,false,true);view.width=c.width;view.height=c.height;view.getContext("2d").drawImage(c,0,0)}
+
+function schedule(){clearResults();syncUi();if(!rafId)rafId=requestAnimationFrame(drawView)}
+
+function clearResults(){results={};$("resBox").classList.add("hidden");$("resList").textContent=""}
+
+function switchKind(k){if(k===act)return;cfgs[act]=readCfg();act=k;writeCfg(cfgs[k]);schedule();saveSet()}
+
+function boxInfo(kind){const it=S[kind];const id=kind==="photo"?"photo":"sign";const th=$(id+"Thumb");if(!it)return;th.src=it.prev.toDataURL("image/jpeg",.7);th.classList.remove("hidden");$(id+"Ic").classList.add("hidden");$(id+"Tx").textContent=it.name+" | "+it.crop.width+" × "+it.crop.height+" px";$(id+"Crop").classList.remove("hidden")}
+
+async function loadFile(kind,f){showError("");showWarn("");$("processingOverlay").classList.add("active");$("processingTitle").textContent="फ़ाइल खोल रहा है";$("processingText").textContent="कुछ सेकंड रुकें।";let ok=false;try{const t=await sniff(f);if(!t)throw new Error("kind");let blob=f;if(t==="svg")blob=await svgToPng(f);else if(t==="tiff")blob=(await tiffToPngs(f))[0];else if(t==="heic")blob=(await heicToJpegs(f))[0];const bmp=await decode(blob);if(!bmp.width||!bmp.height)throw new Error("decode");let k=1;if(bmp.width*bmp.height>MAXSRC)k=Math.sqrt(MAXSRC/(bmp.width*bmp.height));const full=mk(Math.max(1,Math.round(bmp.width*k)),Math.max(1,Math.round(bmp.height*k)));const fx=full.getContext("2d");fx.imageSmoothingQuality="high";fx.drawImage(bmp,0,0,full.width,full.height);if(bmp.close)bmp.close();S[kind]={orig:full,crop:full,prev:previewOf(full),name:baseName(f.name)||kind,bytes:f.size,done:false};ok=true}catch(e){showError("यह फ़ाइल इमेज की तरह नहीं खुली। JPG, PNG, WebP जैसी इमेज चुनें।")}$("processingOverlay").classList.remove("active");if(ok){boxInfo(kind);schedule();openCrop(kind)}}
+
+function previewOf(c){const kp=Math.min(1,1200/Math.max(c.width,c.height));return kp<1?resample(c,0,0,c.width,c.height,Math.max(1,Math.round(c.width*kp)),Math.max(1,Math.round(c.height*kp))):c}
+
+function applyOp(src,op){const w=src.width;const h=src.height;if(op==="flip"){const c=mk(w,h);const x=c.getContext("2d");x.translate(w,0);x.scale(-1,1);x.drawImage(src,0,0);return c}const c=mk(h,w);const x=c.getContext("2d");if(op==="cw"){x.translate(h,0);x.rotate(Math.PI/2)}else{x.translate(0,w);x.rotate(-Math.PI/2)}x.drawImage(src,0,0);return c}
+
+function targetAspect(kind){const b=baseFor("join");const g=withCfg("join",()=>kindGeom("join",b.w,b.h,1));if($("mkJoin").checked){const r=kind==="photo"?g.photo:g.box;return r.w/r.h}if(kind==="photo"&&!$("mkPhoto").checked)return 0;if(kind==="sign"&&!$("mkSign").checked)return 0;const o=withCfg(kind,()=>$("preset").value==="orig");if(o)return 0;const bb=baseFor(kind);return bb.w/bb.h}
+
+function cmAspect(){const v=$("cmAspect").value;if(v==="free")return 0;if(v==="target")return targetAspect(cm.kind)||0;if(v==="custom"){const a=+$("cmAw").value;const b=+$("cmAh").value;return a>0&&b>0?a/b:0}const p=v.split(":");return+p[0]/+p[1]}
+
+function cmInit(){const W=cm.src.width;const H=cm.src.height;cm.aspect=cmAspect();let w=W;let h=H;if(cm.aspect){w=Math.min(W,H*cm.aspect);h=w/cm.aspect}const l=(W-w)/2;const t=(H-h)/2;cm.r={l:l,t:t,r:l+w,b:t+h};cmDraw()}
+
+function openCrop(kind){const it=S[kind];if(!it)return;cm={kind:kind,src:it.orig,aspect:0,r:null,drag:null,s:1};$("cmTitle").textContent=kind==="photo"?"फ़ोटो को Crop करें":"हस्ताक्षर को Crop करें";const t=targetAspect(kind);$("cmAspect").value=t?"target":"free";$("cmCustom").classList.add("hidden");$("cropModal").classList.add("active");cmInit()}
+
+function cmDraw(){if(!cm)return;const W=cm.src.width;const H=cm.src.height;const maxW=Math.min(760,window.innerWidth-60);const maxH=Math.max(200,Math.min(480,window.innerHeight*.5));cm.s=Math.min(maxW/W,maxH/H,3);const c=$("cmCanvas");c.width=Math.max(1,Math.round(W*cm.s));c.height=Math.max(1,Math.round(H*cm.s));const x=c.getContext("2d");x.imageSmoothingQuality="high";x.drawImage(cm.src,0,0,c.width,c.height);const r=cm.r;const s=cm.s;x.fillStyle="rgba(0,0,0,0.55)";x.fillRect(0,0,c.width,r.t*s);x.fillRect(0,r.b*s,c.width,c.height-r.b*s);x.fillRect(0,r.t*s,r.l*s,(r.b-r.t)*s);x.fillRect(r.r*s,r.t*s,c.width-r.r*s,(r.b-r.t)*s);x.strokeStyle="#ffffff";x.lineWidth=2;x.setLineDash([6,4]);x.strokeRect(r.l*s,r.t*s,(r.r-r.l)*s,(r.b-r.t)*s);x.setLineDash([]);x.fillStyle="#ffffff";x.strokeStyle="#00079e";x.lineWidth=1.5;cmHandles().forEach(h=>{x.fillRect(h.x-5,h.y-5,10,10);x.strokeRect(h.x-5,h.y-5,10,10)});$("cmSize").textContent="चुना हुआ हिस्सा: "+Math.round(r.r-r.l)+" × "+Math.round(r.b-r.t)+" px"}
+
+function cmHandles(){const r=cm.r;const s=cm.s;const mx=(r.l+r.r)/2*s;const my=(r.t+r.b)/2*s;return[{n:"nw",x:r.l*s,y:r.t*s},{n:"n",x:mx,y:r.t*s},{n:"ne",x:r.r*s,y:r.t*s},{n:"e",x:r.r*s,y:my},{n:"se",x:r.r*s,y:r.b*s},{n:"s",x:mx,y:r.b*s},{n:"sw",x:r.l*s,y:r.b*s},{n:"w",x:r.l*s,y:my}]}
+
+function cmPoint(e){const c=$("cmCanvas");const b=c.getBoundingClientRect();return{x:(e.clientX-b.left)*c.width/b.width,y:(e.clientY-b.top)*c.height/b.height}}
+
+function cmHit(p){const hs=cmHandles();for(let i=0;i<hs.length;i++){if(Math.abs(p.x-hs[i].x)<=14&&Math.abs(p.y-hs[i].y)<=14)return hs[i].n}const r=cm.r;const s=cm.s;if(p.x>=r.l*s&&p.x<=r.r*s&&p.y>=r.t*s&&p.y<=r.b*s)return"move";return""}
+
+const CURS={
+nw:"nwse-resize",
+se:"nwse-resize",
+ne:"nesw-resize",
+sw:"nesw-resize",
+n:"ns-resize",
+s:"ns-resize",
+e:"ew-resize",
+w:"ew-resize",
+move:"move",
+"":"crosshair"
+};
+
+function cmMove(h,p0,p){const W=cm.src.width;const H=cm.src.height;const MIN=Math.max(8,Math.min(W,H)*.03);const r0=cm.d0;const A=cm.aspect;const px=Math.min(W,Math.max(0,p.x/cm.s));const py=Math.min(H,Math.max(0,p.y/cm.s));let l=r0.l;let t=r0.t;let r=r0.r;let b=r0.b;if(h==="move"){const w=r0.r-r0.l;const hh=r0.b-r0.t;l=Math.min(W-w,Math.max(0,r0.l+(p.x-p0.x)/cm.s));t=Math.min(H-hh,Math.max(0,r0.t+(p.y-p0.y)/cm.s));r=l+w;b=t+hh}else if(!A){if(h.includes("w"))l=Math.min(px,r0.r-MIN);if(h.includes("e"))r=Math.max(px,r0.l+MIN);if(h.includes("n"))t=Math.min(py,r0.b-MIN);if(h.includes("s"))b=Math.max(py,r0.t+MIN)}else if(h.length===2){const ax=h.includes("w")?r0.r:r0.l;const ay=h.includes("n")?r0.b:r0.t;const dx=h.includes("w")?-1:1;const dy=h.includes("n")?-1:1;let w=Math.max(MIN,(px-ax)*dx);let hh=Math.max(MIN,(py-ay)*dy);if(w/hh>A)w=hh*A;else hh=w/A;const s=Math.min(1,(dx>0?W-ax:ax)/w,(dy>0?H-ay:ay)/hh);w*=s;hh*=s;l=dx>0?ax:ax-w;r=l+w;t=dy>0?ay:ay-hh;b=t+hh}else if(h==="e"||h==="w"){const ax=h==="e"?r0.l:r0.r;const dx=h==="e"?1:-1;let w=Math.max(MIN,(px-ax)*dx);let hh=w/A;const cy=(r0.t+r0.b)/2;const s=Math.min(1,2*Math.min(cy,H-cy)/hh,(dx>0?W-ax:ax)/w);w*=s;hh*=s;l=dx>0?ax:ax-w;r=l+w;t=cy-hh/2;b=cy+hh/2}else{const ay=h==="s"?r0.t:r0.b;const dy=h==="s"?1:-1;let hh=Math.max(MIN,(py-ay)*dy);let w=hh*A;const cx=(r0.l+r0.r)/2;const s=Math.min(1,2*Math.min(cx,W-cx)/w,(dy>0?H-ay:ay)/hh);w*=s;hh*=s;t=dy>0?ay:ay-hh;b=t+hh;l=cx-w/2;r=cx+w/2}cm.r={l:l,t:t,r:r,b:b}}
+
+function cmApply(){const it=S[cm.kind];const r=cm.r;const w=Math.max(1,Math.round(r.r-r.l));const h=Math.max(1,Math.round(r.b-r.t));const c=mk(w,h);c.getContext("2d").drawImage(cm.src,Math.round(r.l),Math.round(r.t),w,h,0,0,w,h);it.orig=cm.src;it.crop=c;it.prev=previewOf(c);it.done=true;cmClose()}
+
+function cmSkip(){const it=S[cm.kind];it.orig=cm.src;it.crop=cm.src;it.prev=previewOf(cm.src);it.done=true;cmClose()}
+
+function cmClose(){const k=cm?cm.kind:"";$("cropModal").classList.remove("active");cm=null;if(k)boxInfo(k);schedule()}
+
+function cmOp(op){if(!cm)return;cm.src=applyOp(cm.src,op);S[cm.kind].orig=cm.src;cmInit()}
+
+function resetAll(){S.photo=null;S.sign=null;["photo","sign"].forEach(id=>{$(id+"Thumb").classList.add("hidden");$(id+"Ic").classList.remove("hidden");$(id+"Tx").textContent=id==="photo"?"फ़ोटो चुनें (JPG, PNG, WebP, HEIC)":"हस्ताक्षर चुनें (JPG, PNG, WebP, HEIC)";$(id+"Crop").classList.add("hidden")});showError("");showWarn("");schedule()}
+
+function checkInput(){const want={join:$("mkJoin").checked,photo:$("mkPhoto").checked,sign:$("mkSign").checked};if(!want.join&&!want.photo&&!want.sign)return"कम से कम एक फ़ाइल चुनें: जुड़ी हुई, फ़ोटो या हस्ताक्षर।";if((want.join||want.photo)&&!S.photo)return"फ़ोटो चुनें।";if((want.join||want.sign)&&!S.sign)return"हस्ताक्षर चुनें।";let msg="";KINDS.forEach(k=>{if(!want[k]||msg)return;withCfg(k,()=>{const sv=act;act=k;const b=baseDims();if($("preset").value!=="orig"&&!b.ok)msg=KNAME[k]+": चौड़ाई और ऊँचाई दोनों भरें।";const g=kindGeom(k,b.w,b.h,1);if(g.tw>MAXOUT||g.th>MAXOUT||g.tw*g.th>MAXOUTPX)msg=KNAME[k]+": आउटपुट का नाप ब्राउज़र की सीमा से बड़ा है। नाप घटाएँ।";const mx=kbBytes("maxVal");const mn=kbBytes("minVal");if(mx&&mn&&mn>mx)msg=KNAME[k]+": कम से कम KB, ज़्यादा से ज़्यादा KB से बड़ी है।";act=sv})});return msg}
+
+function extFor(){const f=$("fmt").value;return f==="jpeg"?"jpg":f}
+
+function nameFor(kind,ext){const base=kind==="join"?"photo-signature":kind==="photo"?"photo":"signature";const suf=safeName($("suffix").value||"");return base+(suf?"-"+suf:"")+"."+ext}
+
+async function exportKind(kind){const sv=act;act=kind;const keep=readCfg();writeCfg(cfgs[kind]);try{const fmt=$("fmt").value;const dpi=dpiVal();const L=limits();const b=baseDims();let scale=1;let shrinkNote="";const q=+$("qual").value/100;const pad=$("padB").checked;const shrink=$("shrinkPx").checked;const ext=extFor();for(let t=0;t<14;t++){const c=renderKind(kind,scale,true,false);const r=await encodeRange(c,fmt,dpi,{q:q,max:fmt==="png"&&!L.max?0:L.max,min:L.min,pad:pad});if(r.fail&&shrink&&L.max&&r.blob.size>L.max){scale*=.88;shrinkNote="KB की सीमा के लिए नाप "+Math.round(scale*100)+"% तक घटाना पड़ा।";continue}return{kind:kind,blob:r.blob,w:c.width,h:c.height,note:[shrinkNote,r.note].filter(Boolean).join(" "),fail:r.fail,ext:ext,dpi:dpi,name:nameFor(kind,ext)}}const c=renderKind(kind,scale,true,false);const r=await encodeRange(c,fmt,dpi,{q:.05,max:L.max,min:0,pad:false});return{kind:kind,blob:r.blob,w:c.width,h:c.height,note:"KB की सीमा नहीं मिली।",fail:true,ext:ext,dpi:dpi,name:nameFor(kind,ext)}}finally{writeCfg(keep);act=sv}}
+
+function saveBlobNamed(r){saveBlob(r.blob,r.name)}
+
+function showResults(list){const box=$("resList");box.textContent="";list.forEach(r=>{const row=document.createElement("div");row.className="pj-row"+(r.fail?" bad":"");const img=document.createElement("img");img.alt=KNAME[r.kind];img.src=URL.createObjectURL(r.blob);const tx=document.createElement("div");tx.className="pj-tx";const t1=document.createElement("b");t1.textContent=KNAME[r.kind]+": "+r.w+" × "+r.h+" px | "+fmtSize(r.blob.size)+" | "+r.ext.toUpperCase()+(r.dpi?" | "+r.dpi+" DPI":"");tx.appendChild(t1);if(r.note){const n=document.createElement("span");n.textContent=r.note;tx.appendChild(n)}const bt=document.createElement("button");bt.type="button";bt.className="pj-dl";bt.textContent="डाउनलोड";bt.addEventListener("click",()=>saveBlobNamed(r));row.appendChild(img);row.appendChild(tx);row.appendChild(bt);box.appendChild(row)});$("zipBtn").classList.toggle("hidden",list.length<2);$("resBox").classList.remove("hidden")}
+
+async function runGo(){if(busy)return;cfgs[act]=readCfg();const err=checkInput();showError(err);if(err)return;busy=true;$("processingOverlay").classList.add("active");$("processingTitle").textContent="फ़ाइलें तैयार कर रहा है";$("processingText").textContent="ब्राउज़र बंद न करें।";await new Promise(r=>setTimeout(r,60));try{const list=[];for(const k of KINDS){const on=k==="join"?$("mkJoin").checked:k==="photo"?$("mkPhoto").checked:$("mkSign").checked;if(on)list.push(await exportKind(k))}results={};list.forEach(r=>{results[r.kind]=r});showResults(list)}catch(e){showError("फ़ाइलें तैयार नहीं हो सकीं। छोटा नाप या दूसरी फ़ोटो आज़माएँ।")}$("processingOverlay").classList.remove("active");busy=false}
+
+async function downloadZip(){const list=KINDS.filter(k=>results[k]).map(k=>results[k]);if(!list.length)return;try{if(typeof JSZip==="undefined")throw new Error("zip");const z=new JSZip;list.forEach(r=>z.file(r.name,r.blob));const blob=await z.generateAsync({type:"blob"});saveBlob(blob,"photo-signature-files.zip")}catch(e){showError("ZIP नहीं बन सकी। हर फ़ाइल अलग डाउनलोड करें।")}}
+
+function saveSet(){try{if(!$("remSet").checked){localStorage.removeItem("rs-joiner");return}cfgs[act]=readCfg();const sh={};SHARED.forEach(id=>{const el=$(id);sh[id]=el.type==="checkbox"?el.checked:el.value});localStorage.setItem("rs-joiner",JSON.stringify({cfgs:cfgs,sh:sh,act:act}))}catch(e){}}
+
+function loadSet(){let o=null;try{o=JSON.parse(localStorage.getItem("rs-joiner")||"null")}catch(e){}if(!o||!o.cfgs||!o.sh)return;SHARED.forEach(id=>{if(!(id in o.sh))return;const el=$(id);if(el.type==="checkbox")el.checked=!!o.sh[id];else el.value=o.sh[id]});KINDS.forEach(k=>{if(o.cfgs[k])cfgs[k]=Object.assign({},cfgs[k],o.cfgs[k])});act=KINDS.indexOf(o.act)>=0?o.act:"join";writeCfg(cfgs[act])}
+
+function applyPreset(v){const p=PRESETS[v];if(!p)return;$("outW").value=p[0];$("outH").value=p[1];$("unit").value=p[2];$("dpi").value=String(p[3])}
+
+function pickTab(name){document.querySelectorAll(".tab-btn").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);b.setAttribute("aria-selected",on?"true":"false")});document.querySelectorAll(".tab-content").forEach(p=>p.classList.toggle("active",p.id==="tab-"+name))}
+
+function bindRange(id,vid,suffix){const el=$(id);const upd=()=>{$(vid).textContent=el.value+(suffix||"")};el.addEventListener("input",upd);upd()}
+
+function bindBox(kind){const id=kind==="photo"?"photo":"sign";const box=$(id+"Box");box.addEventListener("click",()=>$(id+"Input").click());box.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();$(id+"Input").click()}});box.addEventListener("dragover",e=>{e.preventDefault();box.classList.add("dragover")});box.addEventListener("dragleave",()=>box.classList.remove("dragover"));box.addEventListener("drop",e=>{e.preventDefault();box.classList.remove("dragover");if(e.dataTransfer.files.length)loadFile(kind,e.dataTransfer.files[0])});$(id+"Input").addEventListener("change",e=>{if(e.target.files.length)loadFile(kind,e.target.files[0]);e.target.value=""});$(id+"Crop").addEventListener("click",e=>{e.stopPropagation();openCrop(kind)})}
+
+KINDS.forEach(k=>{cfgs[k]=readCfg()});
+
+cfgs.photo.fitMode="crop";
+
+cfgs.sign.fitMode="fit";
+
+document.querySelectorAll(".tab-btn").forEach(b=>b.addEventListener("click",()=>pickTab(b.dataset.tab)));
+
+document.querySelectorAll(".seg-btn").forEach(b=>b.addEventListener("click",()=>switchKind(b.dataset.k)));
+
+[["signPct","signPctV","%"],["gap","gapV"," px"],["signW","signWV","%"],["bw","bwV",""],["bright","brightV",""],["contrast","contrastV",""],["signWhite","signWhiteV",""],["signDark","signDarkV",""],["qual","qualV","%"]].forEach(a=>bindRange(a[0],a[1],a[2]));
+
+CFG.concat(SHARED).forEach(id=>{$(id).addEventListener("input",()=>{schedule();saveSet()})});
+
+$("preset").addEventListener("change",()=>{const v=$("preset").value;if(PRESETS[v])applyPreset(v);else if(v==="custom"&&!$("outW").value){const o=srcDims(act)||{w:600,h:800};$("outW").value=o.w;$("outH").value=o.h;$("unit").value="px"}schedule();saveSet()});
+
+["outW","outH","unit","dpi"].forEach(id=>$(id).addEventListener("input",()=>{if(PRESETS[$("preset").value])$("preset").value="custom";schedule()}));
+
+$("remSet").addEventListener("change",saveSet);
+
+document.querySelectorAll(".chip[data-v]").forEach(c=>c.addEventListener("click",()=>{$("maxVal").value=c.dataset.v;$("kbUnit").value="KB";schedule();saveSet()}));
+
+bindBox("photo");
+
+bindBox("sign");
+
+$("goBtn").addEventListener("click",runGo);
+
+$("zipBtn").addEventListener("click",downloadZip);
+
+$("newBtn").addEventListener("click",resetAll);
+
+$("cmAspect").addEventListener("change",()=>{$("cmCustom").classList.toggle("hidden",$("cmAspect").value!=="custom");if(cm)cmInit()});
+
+["cmAw","cmAh"].forEach(id=>$(id).addEventListener("input",()=>{if(cm)cmInit()}));
+
+$("cmApply").addEventListener("click",()=>cm&&cmApply());
+
+$("cmSkip").addEventListener("click",()=>cm&&cmSkip());
+
+$("cmClose").addEventListener("click",()=>{if(!cm)return;if(!S[cm.kind].done)cmSkip();else cmClose()});
+
+$("cmRotL").addEventListener("click",()=>cmOp("ccw"));
+
+$("cmRotR").addEventListener("click",()=>cmOp("cw"));
+
+$("cmFlip").addEventListener("click",()=>cmOp("flip"));
+
+const cv=$("cmCanvas");
+
+cv.addEventListener("pointerdown",e=>{if(!cm)return;const p=cmPoint(e);const h=cmHit(p);if(!h)return;cm.drag={h:h,p0:p};cm.d0=Object.assign({},cm.r);cv.setPointerCapture(e.pointerId)});
+
+cv.addEventListener("pointermove",e=>{if(!cm)return;const p=cmPoint(e);if(cm.drag){cmMove(cm.drag.h,cm.drag.p0,p);cmDraw()}else cv.style.cursor=CURS[cmHit(p)]});
+
+const cmEnd=()=>{if(cm)cm.drag=null};
+
+cv.addEventListener("pointerup",cmEnd);
+
+cv.addEventListener("pointercancel",cmEnd);
+
+window.addEventListener("resize",()=>{if(cm)cmDraw();schedule()});
+
+loadSet();
+
+document.querySelectorAll(".seg-btn").forEach(b=>b.classList.toggle("active",b.dataset.k===act));
+
+syncUi();
+
+schedule();
     </script>
+    <script src="/js/ad-manager.js" defer></script>
+    <script src="/js/main.js" defer></script>
 </body>
 </html>
