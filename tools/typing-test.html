@@ -72,35 +72,39 @@
 
 <style>
 
-:root{--tt-bg:#f1f5f9;--tt-card:#ffffff;--tt-text:#0f172a;--tt-muted:#475569;--tt-border:#cbd5e1;--tt-pri:#1d4ed8;--tt-pri-h:#1e40af;--tt-ok:#15803d;--tt-err:#b91c1c;--tt-warn:#b45309;--tt-soft:#eff6ff;--tt-ui:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--tt-hi:Mangal,'Noto Serif Devanagari',serif}
+:root{--tt-bg:#f8fafc;--tt-surf:#f1f5f9;--tt-card:#ffffff;--tt-text:#0f172a;--tt-muted:#475569;--tt-border:#e2e8f0;--tt-border-s:#cbd5e1;--tt-pri:#2563eb;--tt-pri-h:#1d4ed8;--tt-ok:#16a34a;--tt-err:#dc2626;--tt-warn:#d97706;--tt-soft:#eff6ff;--tt-ui:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--tt-hi:Mangal,'Noto Serif Devanagari',serif}
 
-.tt-dark{--tt-bg:#0f172a;--tt-card:#1e293b;--tt-text:#f8fafc;--tt-muted:#94a3b8;--tt-border:#334155;--tt-pri:#3b82f6;--tt-pri-h:#2563eb;--tt-soft:#172554}
+.tt-dark{--tt-bg:#0b1120;--tt-surf:#0f172a;--tt-card:#1e293b;--tt-text:#f8fafc;--tt-muted:#94a3b8;--tt-border:#334155;--tt-border-s:#475569;--tt-pri:#3b82f6;--tt-pri-h:#2563eb;--tt-soft:#172554}
 
 body{background:#f1f5f9}
 
-.tt-wrap{display:block!important;max-width:1120px;margin:0 auto;padding:18px 16px 36px;color:var(--tt-text)}
+.tt-wrap{display:block!important;max-width:1160px;margin:0 auto;padding:20px 16px 40px;color:var(--tt-text)}
 
-.tt-hero{display:block!important;background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);color:#fff;border-radius:16px;padding:24px 28px;margin-bottom:18px;box-shadow:0 8px 24px rgba(15,23,42,.12)}
+.tt-hero{display:block!important;position:relative;overflow:hidden;background:linear-gradient(135deg,#0b1120 0%,#1e293b 48%,#1d4ed8 100%);color:#fff;border-radius:18px;padding:28px 32px;margin-bottom:20px;box-shadow:0 12px 32px rgba(15,23,42,.18)}
 
-.tt-hero h1{margin:0 0 8px;font-size:1.7rem;line-height:1.35;color:#fff}
+.tt-hero::after{content:"";position:absolute;top:-60px;right:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(59,130,246,.35) 0%,rgba(59,130,246,0) 70%);pointer-events:none}
+
+.tt-hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#e0f2fe;padding:4px 12px;border-radius:99px;font-size:.78rem;font-weight:700;letter-spacing:.3px;margin-bottom:10px;font-family:var(--tt-ui)}
+
+.tt-hero h1{margin:0 0 8px;font-size:1.8rem;line-height:1.3;color:#fff;font-weight:800}
 
 .tt-hero p{margin:0;color:#dbeafe;font-size:.98rem;line-height:1.65;max-width:860px}
 
-.tt-app{display:block!important;background:var(--tt-card);border:1px solid var(--tt-border);border-radius:16px;padding:20px;box-shadow:0 6px 24px rgba(15,23,42,.06);font-family:var(--tt-ui)!important}
+.tt-app{display:block!important;background:var(--tt-card);border:1px solid var(--tt-border);border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(15,23,42,.06);font-family:var(--tt-ui)!important}
 
 .tt-app button,.tt-app select,.tt-app input,.tt-app textarea{font-family:var(--tt-ui)}
 
-.tt-banner{background:#fef3c7;color:#78350f;border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:.9rem;display:none}
+.tt-banner{background:#fffbeb;color:#92400e;border:1px solid #f59e0b;border-radius:12px;padding:11px 16px;margin-bottom:14px;font-size:.9rem;display:none}
 
 .tt-banner.show{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 
-.tt-tabs{display:flex;gap:8px;flex-wrap:wrap;background:var(--tt-bg);padding:6px;border-radius:12px;margin-bottom:16px;border:1px solid var(--tt-border)}
+.tt-tabs{display:flex;gap:6px;flex-wrap:wrap;background:var(--tt-surf);padding:6px;border-radius:14px;margin-bottom:18px;border:1px solid var(--tt-border)}
 
-.tt-tab{flex:1 1 auto;min-width:105px;padding:10px 14px;border:none;border-radius:8px;background:transparent;color:var(--tt-muted);font-weight:700;cursor:pointer;font-size:.92rem;transition:all .15s ease}
+.tt-tab{flex:1 1 auto;min-width:115px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 14px;border:none;border-radius:10px;background:transparent;color:var(--tt-muted);font-weight:700;cursor:pointer;font-size:.9rem;transition:all .16s ease}
 
-.tt-tab:hover{color:var(--tt-text);background:rgba(29,78,216,.06)}
+.tt-tab:hover{color:var(--tt-text);background:rgba(37,99,235,.07)}
 
-.tt-tab.active{background:var(--tt-pri);color:#fff;box-shadow:0 2px 8px rgba(29,78,216,.28)}
+.tt-tab.active{background:var(--tt-pri);color:#fff;box-shadow:0 4px 12px rgba(37,99,235,.32)}
 
 .tt-tab:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
 
@@ -108,155 +112,191 @@ body{background:#f1f5f9}
 
 .tt-panel.active{display:block}
 
-.tt-qbar{display:grid;grid-template-columns:1.35fr 1.2fr .9fr .7fr auto;gap:10px;align-items:end;margin-bottom:12px}
+.tt-qbar{display:grid;grid-template-columns:1.4fr 1.25fr .95fr .65fr auto;gap:12px;align-items:end;background:var(--tt-bg);border:1px solid var(--tt-border);border-radius:14px;padding:14px;margin-bottom:14px}
 
-.tt-field{display:flex;flex-direction:column;gap:4px}
+.tt-field{display:flex;flex-direction:column;gap:5px}
 
-.tt-field label{font-size:.78rem;font-weight:700;color:var(--tt-muted);text-transform:uppercase;letter-spacing:.3px}
+.tt-field label{font-size:.74rem;font-weight:800;color:var(--tt-muted);text-transform:uppercase;letter-spacing:.45px}
 
-.tt-field select,.tt-field input,.tt-field textarea{padding:9px 11px;border:1px solid var(--tt-border);border-radius:9px;background:var(--tt-bg);color:var(--tt-text);font-size:.92rem}
+.tt-field select,.tt-field input,.tt-field textarea{padding:9px 12px;border:1px solid var(--tt-border-s);border-radius:10px;background:var(--tt-card);color:var(--tt-text);font-size:.91rem;transition:border-color .15s ease,box-shadow .15s ease}
 
-.tt-adv-btn{height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--tt-border);background:var(--tt-bg);color:var(--tt-text);font-weight:700;cursor:pointer;font-size:.86rem;white-space:nowrap}
+.tt-field select:focus,.tt-field input:focus,.tt-field textarea:focus{border-color:var(--tt-pri);box-shadow:0 0 0 3px rgba(37,99,235,.14)}
 
-.tt-adv-btn:hover{border-color:var(--tt-pri);color:var(--tt-pri)}
+.tt-adv-btn{height:40px;padding:0 15px;border-radius:10px;border:1px solid var(--tt-border-s);background:var(--tt-card);color:var(--tt-text);font-weight:700;cursor:pointer;font-size:.86rem;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;transition:all .15s ease}
 
-.tt-adv-box{display:none;border:1px solid var(--tt-border);border-radius:12px;padding:14px;background:var(--tt-bg);margin-bottom:12px}
+.tt-adv-btn:hover{border-color:var(--tt-pri);color:var(--tt-pri);background:var(--tt-soft)}
+
+.tt-adv-box{display:none;border:1px solid var(--tt-border);border-radius:14px;padding:16px;background:var(--tt-bg);margin-bottom:14px}
 
 .tt-adv-box.open{display:block}
 
-.tt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.tt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 
-.tt-hud{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:10px 14px;border:1px solid var(--tt-border);border-radius:12px;background:var(--tt-bg);margin-bottom:12px}
+.tt-hud{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:12px 16px;border:1px solid var(--tt-border);border-radius:14px;background:linear-gradient(180deg,var(--tt-card) 0%,var(--tt-bg) 100%);margin-bottom:14px}
 
-.tt-hud-stats{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tt-hud-stats{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 
-.tt-pill{background:var(--tt-card);border:1px solid var(--tt-border);border-radius:8px;padding:6px 12px;font-size:.88rem;font-weight:700;color:var(--tt-text)}
+.tt-pill{background:var(--tt-card);border:1px solid var(--tt-border-s);border-radius:10px;padding:7px 13px;font-size:.86rem;font-weight:700;color:var(--tt-text);box-shadow:0 1px 2px rgba(15,23,42,.04)}
 
-.tt-pill-time{background:#0f172a;color:#fff;border-color:#0f172a;font-size:1.05rem;min-width:86px;text-align:center;font-variant-numeric:tabular-nums}
+.tt-pill-time{background:#0f172a;color:#fff;border-color:#0f172a;font-size:1.1rem;min-width:92px;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:.5px;box-shadow:0 3px 10px rgba(15,23,42,.2)}
 
-.tt-hud-acts{display:flex;gap:6px;flex-wrap:wrap}
+.tt-pill-wpm{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
 
-.tt-passage{border:1px solid var(--tt-border);border-radius:12px;padding:18px 20px;background:var(--tt-bg);max-height:210px;overflow-y:auto;margin-bottom:12px;user-select:none;word-wrap:break-word;font-size:19px;line-height:1.9;letter-spacing:.2px}
+.tt-pill-acc{background:#f0fdf4;color:#15803d;border-color:#bbf7d0}
+
+.tt-dark .tt-pill-wpm{background:#172554;color:#93c5fd;border-color:#1e40af}
+
+.tt-dark .tt-pill-acc{background:#052e16;color:#86efac;border-color:#166534}
+
+.tt-hud-acts{display:flex;gap:7px;flex-wrap:wrap}
+
+.tt-passage{border:1px solid var(--tt-border-s);border-top:4px solid var(--tt-pri);border-radius:14px;padding:20px 22px;background:var(--tt-bg);max-height:220px;overflow-y:auto;margin-bottom:14px;user-select:none;word-wrap:break-word;font-size:19px;line-height:1.95;letter-spacing:.2px;box-shadow:inset 0 2px 6px rgba(15,23,42,.03)}
 
 .tt-passage.hi-font,.tt-input.hi-font{font-family:var(--tt-hi)!important}
 
-.tt-w{padding:1px 4px;border-radius:5px;display:inline-block;margin:1px 2px}
+.tt-w{padding:2px 5px;border-radius:6px;display:inline-block;margin:1px 2px}
 
-.tt-w-cur{background:#fde047;color:#0f172a;text-decoration:underline;font-weight:700}
+.tt-w-cur{background:#fef08a;color:#0f172a;box-shadow:0 0 0 1px #eab308;font-weight:700}
 
 .tt-w-ok{color:var(--tt-ok)}
 
 .tt-w-err{color:var(--tt-err);text-decoration:underline;text-decoration-thickness:2px;background:#fee2e2}
 
-.tt-input{width:100%;min-height:120px;padding:14px 16px;border:2px solid var(--tt-border);border-radius:12px;background:var(--tt-card);color:var(--tt-text);resize:vertical;box-sizing:border-box;margin-bottom:12px;font-size:18px;line-height:1.7}
+.tt-input{width:100%;min-height:122px;padding:15px 18px;border:2px solid var(--tt-border-s);border-radius:14px;background:var(--tt-card);color:var(--tt-text);resize:vertical;box-sizing:border-box;margin-bottom:14px;font-size:18px;line-height:1.75;transition:border-color .15s ease,box-shadow .15s ease}
 
-.tt-input:focus{border-color:var(--tt-pri);box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.tt-input:focus{border-color:var(--tt-pri);box-shadow:0 0 0 4px rgba(37,99,235,.14)}
 
-.tt-action-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.tt-action-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:16px}
 
 .tt-btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 
-.btn-pri,.btn-sec,.btn-dng,.btn-sm{padding:9px 16px;border-radius:9px;border:none;font-weight:700;cursor:pointer;font-size:.9rem;transition:all .15s ease}
+.btn-pri,.btn-sec,.btn-dng,.btn-sm{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:10px;border:none;font-weight:700;cursor:pointer;font-size:.9rem;transition:all .15s ease}
 
-.btn-pri{background:var(--tt-pri);color:#fff}
+.btn-pri{background:linear-gradient(180deg,#3b82f6 0%,#2563eb 100%);color:#fff;box-shadow:0 3px 10px rgba(37,99,235,.28)}
 
-.btn-pri:hover{background:var(--tt-pri-h)}
+.btn-pri:hover{background:linear-gradient(180deg,#2563eb 0%,#1d4ed8 100%);transform:translateY(-1px)}
 
-.btn-sec{background:var(--tt-card);color:var(--tt-text);border:1px solid var(--tt-border)}
+.btn-sec{background:var(--tt-card);color:var(--tt-text);border:1px solid var(--tt-border-s)}
 
-.btn-sec:hover{border-color:var(--tt-pri);color:var(--tt-pri)}
+.btn-sec:hover{border-color:var(--tt-pri);color:var(--tt-pri);background:var(--tt-soft)}
 
 .btn-dng{background:#dc2626;color:#fff}
 
-.btn-sm{padding:6px 11px;font-size:.82rem;background:var(--tt-card);color:var(--tt-text);border:1px solid var(--tt-border)}
+.btn-dng:hover{background:#b91c1c}
 
-.btn-sm:hover{border-color:var(--tt-pri);color:var(--tt-pri)}
+.btn-sm{padding:7px 12px;font-size:.82rem;background:var(--tt-card);color:var(--tt-text);border:1px solid var(--tt-border-s)}
 
-.kb-wrap{background:#e2e8f0;border:1px solid #cbd5e1;border-radius:14px;padding:12px;overflow-x:auto;margin-bottom:12px}
+.btn-sm:hover{border-color:var(--tt-pri);color:var(--tt-pri);background:var(--tt-soft)}
 
-.tt-dark .kb-wrap{background:#0f172a;border-color:#334155}
+.kb-wrap{background:#eef2f6;border:1px solid #cbd5e1;border-radius:16px;padding:14px;overflow-x:auto;margin-bottom:14px;box-shadow:inset 0 2px 6px rgba(15,23,42,.05)}
 
-.kb-row{display:flex;justify-content:center;gap:5px;margin-bottom:5px;min-width:760px}
+.tt-dark .kb-wrap{background:#0b1120;border-color:#334155}
 
-.kb-key{flex:1 1 0;min-width:44px;height:48px;border:1px solid #94a3b8;border-bottom-width:3px;border-radius:8px;background:#ffffff;color:#0f172a;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:2px 4px;user-select:none;transition:transform .08s ease}
+.kb-row{display:flex;justify-content:center;gap:6px;margin-bottom:6px;min-width:820px}
 
-.tt-dark .kb-key{background:#1e293b;color:#f8fafc;border-color:#475569}
+.kb-key{flex:1 1 0;min-width:48px;height:56px;border:1.5px solid #cbd5e1;border-radius:9px;background:#ffffff;color:#0f172a;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:2px 4px;user-select:none;box-shadow:0 2px 0 rgba(15,23,42,.12);transition:transform .08s ease,box-shadow .08s ease}
 
-.kb-f-LP,.kb-f-RP{background:#fff1f2}
+.tt-dark .kb-key{background:#1e293b;color:#f8fafc;border-color:#475569;box-shadow:0 2px 0 rgba(0,0,0,.45)}
 
-.kb-f-LR,.kb-f-RR{background:#fffbeb}
+.kb-f-LP,.kb-f-RP{background:#fff1f2;border-color:#fda4af}
 
-.kb-f-LM,.kb-f-RM{background:#f0fdf4}
+.kb-f-LR,.kb-f-RR{background:#fffbeb;border-color:#fcd34d}
 
-.kb-f-LI,.kb-f-RI{background:#eff6ff}
+.kb-f-LM,.kb-f-RM{background:#ecfdf5;border-color:#6ee7b7}
 
-.kb-f-TH{background:#f8fafc}
+.kb-f-LI,.kb-f-RI{background:#eff6ff;border-color:#93c5fd}
 
-.tt-dark .kb-f-LP,.tt-dark .kb-f-RP,.tt-dark .kb-f-LR,.tt-dark .kb-f-RR,.tt-dark .kb-f-LM,.tt-dark .kb-f-RM,.tt-dark .kb-f-LI,.tt-dark .kb-f-RI,.tt-dark .kb-f-TH{background:#1e293b}
+.kb-f-TH{background:#eef2ff;border-color:#a5b4fc}
 
-.kb-home::after{content:"";position:absolute;bottom:4px;width:12px;height:2px;background:#475569;border-radius:2px}
+.tt-dark .kb-f-LP,.tt-dark .kb-f-RP{background:#2d1520;border-color:#be123c}
 
-.kb-sp{background:#cbd5e1!important;color:#1e293b!important;font-weight:700}
+.tt-dark .kb-f-LR,.tt-dark .kb-f-RR{background:#2b2110;border-color:#b45309}
 
-.tt-dark .kb-sp{background:#334155!important;color:#e2e8f0!important}
+.tt-dark .kb-f-LM,.tt-dark .kb-f-RM{background:#0f2920;border-color:#047857}
 
-.kb-sp-lbl{font-size:.76rem;font-weight:700}
+.tt-dark .kb-f-LI,.tt-dark .kb-f-RI{background:#132340;border-color:#1d4ed8}
 
-.kb-c-backspace{flex:1.9 1 0;min-width:86px}
+.tt-dark .kb-f-TH{background:#1e1b4b;border-color:#4338ca}
 
-.kb-c-tab{flex:1.45 1 0;min-width:66px}
+.kb-home::after{content:"";position:absolute;bottom:5px;width:14px;height:2.5px;background:#334155;border-radius:2px}
 
-.kb-c-capslock{flex:1.7 1 0;min-width:78px}
+.tt-dark .kb-home::after{background:#cbd5e1}
 
-.kb-c-enter{flex:2.1 1 0;min-width:94px}
+.kb-sp{background:#e2e8f0!important;border-color:#94a3b8!important;color:#1e293b!important;font-weight:700}
 
-.kb-c-shiftleft,.kb-c-shiftright{flex:2.35 1 0;min-width:104px}
+.tt-dark .kb-sp{background:#334155!important;border-color:#475569!important;color:#e2e8f0!important}
 
-.kb-c-controlleft,.kb-c-controlright,.kb-c-altleft,.kb-c-altright{flex:1.3 1 0;min-width:58px}
+.kb-sp-lbl{font-size:.76rem;font-weight:700;letter-spacing:.2px}
 
-.kb-c-space{flex:6.5 1 0;min-width:260px;background:#ffffff!important}
+.kb-c-backspace{flex:2 1 0;min-width:92px}
 
-.kb-s{position:absolute;top:3px;left:5px;font-size:.66rem;color:#64748b;line-height:1}
+.kb-c-tab{flex:1.5 1 0;min-width:68px}
 
-.kb-n{font-size:.98rem;font-weight:700;line-height:1.1;margin-top:8px}
+.kb-c-capslock{flex:1.8 1 0;min-width:84px}
 
-.kb-active{background:#f59e0b!important;color:#0f172a!important;border-color:#b45309!important;transform:translateY(1px);box-shadow:0 0 0 3px rgba(245,158,11,.35)}
+.kb-c-enter{flex:2.2 1 0;min-width:98px}
+
+.kb-c-shiftleft,.kb-c-shiftright{flex:2.4 1 0;min-width:108px}
+
+.kb-c-controlleft,.kb-c-controlright,.kb-c-metaleft,.kb-c-metaright,.kb-c-altleft,.kb-c-altright{flex:1.25 1 0;min-width:56px}
+
+.kb-c-space{flex:6 1 0;min-width:240px;background:#eef2ff!important;border-color:#a5b4fc!important;color:#1e1b4b!important}
+
+.tt-dark .kb-c-space{background:#1e1b4b!important;border-color:#4338ca!important;color:#e0e7ff!important}
+
+.kb-s,.kb-en{position:absolute;top:4px;left:6px;font-size:.66rem;color:#64748b;line-height:1;font-weight:700}
+
+.tt-dark .kb-s,.tt-dark .kb-en{color:#94a3b8}
+
+.kb-s-r{position:absolute;top:4px;right:6px;font-size:.78rem;color:#334155;line-height:1;font-weight:700}
+
+.tt-dark .kb-s-r{color:#cbd5e1}
+
+.kb-n{font-size:1.05rem;font-weight:800;line-height:1.1;margin-top:8px}
+
+.kb-fc{position:absolute;bottom:3px;right:5px;font-size:.56rem;color:#64748b;line-height:1;font-weight:700}
+
+.tt-dark .kb-fc{color:#94a3b8}
+
+.kb-active{background:#f59e0b!important;color:#0f172a!important;border-color:#b45309!important;transform:translateY(2px);box-shadow:0 0 0 3px rgba(245,158,11,.4)!important}
+
+.kb-active .kb-s,.kb-active .kb-en,.kb-active .kb-s-r,.kb-active .kb-fc{color:#0f172a!important}
 
 .kb-weak-hi{background:#fecaca!important;border-color:#dc2626!important;color:#7f1d1d!important}
 
 .kb-weak-md{background:#fef3c7!important;border-color:#d97706!important;color:#78350f!important}
 
-.kb-legend{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:.78rem;color:#334155;font-weight:600}
+.kb-legend{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px;padding-top:8px;border-top:1px solid rgba(148,163,184,.35);font-size:.78rem;color:#334155;font-weight:700}
 
 .tt-dark .kb-legend{color:#cbd5e1}
 
 .kb-lg{display:inline-flex;align-items:center;gap:5px}
 
-.lg-dot{width:10px;height:10px;border-radius:3px;display:inline-block;border:1px solid #94a3b8}
+.lg-dot{width:11px;height:11px;border-radius:3px;display:inline-block;border:1px solid rgba(15,23,42,.25)}
 
-.lg-p{background:#fecdd3}.lg-r{background:#fde68a}.lg-m{background:#bbf7d0}.lg-i{background:#bfdbfe}.lg-t{background:#e2e8f0}
+.lg-p{background:#fda4af}.lg-r{background:#fcd34d}.lg-m{background:#6ee7b7}.lg-i{background:#93c5fd}.lg-t{background:#a5b4fc}
 
-.kb-hint-pill{background:#f59e0b;color:#0f172a;padding:2px 10px;border-radius:99px;font-weight:800}
+.kb-hint-pill{background:#f59e0b;color:#0f172a;padding:3px 11px;border-radius:99px;font-weight:800}
 
-.tt-disc{font-size:.8rem;color:var(--tt-muted);padding:8px 12px;border-radius:8px;background:var(--tt-soft);border-left:4px solid var(--tt-pri);margin-top:6px}
+.tt-disc{font-size:.82rem;color:var(--tt-muted);padding:10px 14px;border-radius:10px;background:var(--tt-soft);border-left:4px solid var(--tt-pri);margin-top:8px}
 
-.tt-card-box{border:1px solid var(--tt-border);border-radius:12px;padding:16px;background:var(--tt-bg);margin-bottom:14px}
+.tt-card-box{border:1px solid var(--tt-border);border-radius:14px;padding:18px;background:var(--tt-bg);margin-bottom:14px}
 
-.tt-card-h{font-size:1.02rem;font-weight:800;color:var(--tt-text);margin:0 0 10px}
+.tt-card-h{font-size:1.04rem;font-weight:800;color:var(--tt-text);margin:0 0 12px}
 
 .tt-row-flex{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
 
-.tt-status{font-size:.88rem;font-weight:600;color:var(--tt-pri);margin:6px 0}
+.tt-status{font-size:.88rem;font-weight:700;color:var(--tt-pri);margin:6px 0}
 
-.rep-card{border:1px solid var(--tt-border);border-radius:14px;padding:18px;background:var(--tt-card);margin-top:16px}
+.rep-card{border:1px solid var(--tt-border);border-radius:16px;padding:20px;background:var(--tt-card);margin-top:18px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
 
-.rep-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.rep-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:14px}
 
 .rep-head h3{margin:0;font-size:1.25rem}
 
 .rep-meta{margin:4px 0 0;font-size:.85rem;color:var(--tt-muted)}
 
-.badge{display:inline-block;padding:3px 10px;border-radius:99px;font-size:.78rem;font-weight:700;margin-left:8px;vertical-align:middle}
+.badge{display:inline-block;padding:4px 11px;border-radius:99px;font-size:.78rem;font-weight:700;margin-left:8px;vertical-align:middle}
 
 .badge-pass{background:#dcfce7;color:#166534}
 
@@ -264,37 +304,37 @@ body{background:#f1f5f9}
 
 .badge-prac{background:#dbeafe;color:#1e40af}
 
-.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:12px}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-bottom:14px}
 
-.kpi-card{border:1px solid var(--tt-border);border-radius:10px;padding:12px;background:var(--tt-bg);display:flex;flex-direction:column;gap:2px}
+.kpi-card{border:1px solid var(--tt-border);border-radius:12px;padding:13px;background:var(--tt-bg);display:flex;flex-direction:column;gap:3px}
 
-.kpi-card span{font-size:.78rem;color:var(--tt-muted);font-weight:600}
+.kpi-card span{font-size:.78rem;color:var(--tt-muted);font-weight:700}
 
-.kpi-card strong{font-size:1.35rem}
+.kpi-card strong{font-size:1.4rem;color:var(--tt-text)}
 
 .kpi-card small{font-size:.74rem;color:var(--tt-muted)}
 
-.rep-cmp{background:var(--tt-soft);padding:10px 12px;border-radius:8px;font-size:.9rem;margin-bottom:12px}
+.rep-cmp{background:var(--tt-soft);padding:11px 14px;border-radius:10px;font-size:.9rem;margin-bottom:12px}
 
 .delta-up{color:#15803d;font-weight:700}
 
 .delta-dn{color:#b91c1c;font-weight:700}
 
-.rep-sec{margin-top:14px}
+.rep-sec{margin-top:16px}
 
 .rep-sec h4{margin:0 0 8px;font-size:1rem}
 
 .bd-grid{display:flex;flex-wrap:wrap;gap:8px}
 
-.bd-grid span{background:var(--tt-bg);border:1px solid var(--tt-border);border-radius:8px;padding:6px 10px;font-size:.85rem}
+.bd-grid span{background:var(--tt-bg);border:1px solid var(--tt-border);border-radius:8px;padding:6px 11px;font-size:.85rem;font-weight:600}
 
 .speed-svg{width:100%;max-width:600px;height:auto;display:block}
 
 .wk-chips{display:flex;flex-wrap:wrap;gap:8px}
 
-.wk-chip{background:#fee2e2;color:#7f1d1d;border:1px solid #fca5a5;border-radius:8px;padding:5px 10px;font-size:.85rem}
+.wk-chip{background:#fee2e2;color:#7f1d1d;border:1px solid #fca5a5;border-radius:8px;padding:5px 10px;font-size:.85rem;font-weight:600}
 
-.diff-box{border:1px solid var(--tt-border);border-radius:10px;padding:12px;background:var(--tt-bg);line-height:2;max-height:280px;overflow-y:auto}
+.diff-box{border:1px solid var(--tt-border);border-radius:12px;padding:14px;background:var(--tt-bg);line-height:2;max-height:280px;overflow-y:auto}
 
 .df-ok{color:var(--tt-ok)}
 
@@ -306,33 +346,37 @@ body{background:#f1f5f9}
 
 .df-add{color:#6b21a8;border-bottom:2px dashed #7e22ce;background:#f3e8ff;padding:1px 3px;border-radius:4px}
 
-.rep-reasons{background:#fef2f2;color:#991b1b;border:1px solid #fecaca;border-radius:8px;padding:10px 16px;margin:0 0 12px;font-size:.88rem}
+.rep-reasons{background:#fef2f2;color:#991b1b;border:1px solid #fecaca;border-radius:10px;padding:10px 16px;margin:0 0 12px;font-size:.88rem}
 
-.rep-tips{margin:0;padding-left:20px;line-height:1.6}
+.rep-tips{margin:0;padding-left:20px;line-height:1.65}
 
 .rep-disc,.muted{font-size:.84rem;color:var(--tt-muted)}
 
 .tt-tbl{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:8px}
 
-.tt-tbl th,.tt-tbl td{border:1px solid var(--tt-border);padding:9px 10px;text-align:left}
+.tt-tbl th,.tt-tbl td{border:1px solid var(--tt-border);padding:10px 11px;text-align:left}
 
-.tt-tbl th{background:var(--tt-card)}
+.tt-tbl th{background:var(--tt-card);font-weight:700}
 
-.tt-guide{display:block!important;margin-top:24px;background:var(--tt-card);border:1px solid var(--tt-border);border-radius:16px;padding:26px 28px;line-height:1.85;box-shadow:0 4px 16px rgba(15,23,42,.04)}
+.tt-guide{display:block!important;margin-top:26px;background:var(--tt-card);border:1px solid var(--tt-border);border-radius:18px;padding:28px 30px;line-height:1.85;box-shadow:0 8px 24px rgba(15,23,42,.05)}
 
-.tt-guide h2{margin:0 0 12px;font-size:1.4rem;color:var(--tt-text);border-bottom:2px solid var(--tt-soft);padding-bottom:8px}
+.tt-guide h2{margin:0 0 12px;font-size:1.45rem;color:var(--tt-text);border-bottom:2px solid var(--tt-soft);padding-bottom:10px}
 
-.tt-guide h3{margin:20px 0 10px;font-size:1.12rem;color:var(--tt-pri)}
+.tt-guide h3{margin:22px 0 12px;font-size:1.15rem;color:var(--tt-pri)}
 
-.tt-guide p{margin:0 0 12px;color:var(--tt-text);font-size:.98rem}
+.tt-guide p{margin:0 0 14px;color:var(--tt-text);font-size:.98rem}
 
-.tt-guide ul,.tt-guide ol{padding-left:22px;margin:8px 0 14px}
+.tt-feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;list-style:none;padding:0;margin:12px 0 18px}
 
-.tt-guide li{margin-bottom:8px;font-size:.96rem}
+.tt-feat-grid li{background:var(--tt-bg);border:1px solid var(--tt-border);border-left:4px solid var(--tt-pri);border-radius:12px;padding:14px 16px;font-size:.94rem;line-height:1.7}
+
+.tt-steps{padding-left:22px;margin:10px 0 6px}
+
+.tt-steps li{margin-bottom:10px;font-size:.96rem;padding-left:4px}
 
 @media print{header,footer,.ad-manager-placeholder,.tt-hero,.tt-tabs,.tt-guide,.no-print,.tt-banner,.tt-qbar,.tt-adv-box,.tt-hud,.tt-input,.tt-action-row,#kbContainer,.tt-disc{display:none!important}.tt-app,.rep-card,.tt-passage{border:none!important;box-shadow:none!important;max-height:none!important;overflow:visible!important}}
 
-@media(max-width:860px){.tt-qbar{grid-template-columns:1fr 1fr}.tt-adv-btn{grid-column:1/-1}.tt-hero{padding:18px}.tt-hero h1{font-size:1.35rem}.tt-guide{padding:18px}}
+@media(max-width:860px){.tt-qbar{grid-template-columns:1fr 1fr}.tt-adv-btn{grid-column:1/-1;justify-content:center}.tt-hero{padding:20px}.tt-hero h1{font-size:1.38rem}.tt-guide{padding:20px}.tt-app{padding:14px}}
 
 </style>
 
@@ -348,9 +392,11 @@ body{background:#f1f5f9}
 
 <div class="tt-hero">
 
+<div class="tt-hero-badge"><i class="fa-solid fa-keyboard"></i> 14 Govt Exams &bull; English QWERTY &amp; Hindi Mangal InScript &bull; 100% Free</div>
+
 <h1>सरकारी परीक्षा Typing Skill Test ऑनलाइन फ्री</h1>
 
-<p>SSC CGL DEST, SSC CHSL, RRB NTPC, UPSSSC, Allahabad High Court व UPPSC RO/ARO के लिए English QWERTY और Hindi Mangal InScript का असली परीक्षा जैसा अभ्यास — ऑटोमैटिक लेवल सिस्टम, पूरी रिपोर्ट, PDF डाउनलोड और ब्राउज़र बैकअप के साथ।</p>
+<p>SSC CGL DEST, SSC CHSL, RRB NTPC, UPSSSC, Allahabad High Court व UPPSC RO/ARO के लिए असली परीक्षा जैसा अभ्यास — ऑटोमैटिक लेवल सिस्टम, पूरी रिपोर्ट, PDF डाउनलोड और ब्राउज़र बैकअप के साथ।</p>
 
 </div>
 
@@ -366,15 +412,15 @@ body{background:#f1f5f9}
 
 <nav class="tt-tabs" role="tablist" aria-label="Typing Tool Sections">
 
-<button type="button" class="tt-tab active" role="tab" aria-selected="true" data-tab="tabTest">Typing Test</button>
+<button type="button" class="tt-tab active" role="tab" aria-selected="true" data-tab="tabTest"><i class="fa-solid fa-keyboard"></i> Typing Test</button>
 
-<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabLearn">Learn Keys</button>
+<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabLearn"><i class="fa-solid fa-graduation-cap"></i> Learn Keys</button>
 
-<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabProgress">Progress</button>
+<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabProgress"><i class="fa-solid fa-chart-line"></i> Progress</button>
 
-<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabPassages">Passages</button>
+<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabPassages"><i class="fa-solid fa-book-open"></i> Passages</button>
 
-<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabSettings">Settings & Backup</button>
+<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabSettings"><i class="fa-solid fa-sliders"></i> Settings &amp; Backup</button>
 
 </nav>
 
@@ -384,13 +430,13 @@ body{background:#f1f5f9}
 
 <div class="tt-field"><label for="selExam">Exam</label><select id="selExam"></select></div>
 
-<div class="tt-field"><label for="selLangLay">Language & Keyboard</label><select id="selLangLay"></select></div>
+<div class="tt-field"><label for="selLangLay">Language &amp; Keyboard</label><select id="selLangLay"></select></div>
 
 <div class="tt-field"><label for="selMode">Mode</label><select id="selMode"><option value="practice">Practice (Hints On)</option><option value="exam">Exam (Strict)</option><option value="paper">Paper to Screen</option></select></div>
 
 <div class="tt-field"><label for="inpDur">Time (Min)</label><input type="number" id="inpDur" min="1" max="60" value="10"></div>
 
-<button type="button" class="tt-adv-btn" id="btnToggleAdv" aria-expanded="false">Options &#9662;</button>
+<button type="button" class="tt-adv-btn" id="btnToggleAdv" aria-expanded="false"><i class="fa-solid fa-sliders"></i> Options &#9662;</button>
 
 </div>
 
@@ -426,9 +472,9 @@ body{background:#f1f5f9}
 
 <span class="tt-pill tt-pill-time" id="timerDisplay">10:00</span>
 
-<span class="tt-pill" id="liveWpm">WPM: 0</span>
+<span class="tt-pill tt-pill-wpm" id="liveWpm">WPM: 0</span>
 
-<span class="tt-pill" id="liveAcc">Acc: 100%</span>
+<span class="tt-pill tt-pill-acc" id="liveAcc">Acc: 100%</span>
 
 <span class="tt-pill" id="liveKeys">Keys: 0</span>
 
@@ -440,15 +486,15 @@ body{background:#f1f5f9}
 
 <div class="tt-hud-acts no-print">
 
-<button type="button" class="btn-sm" id="btnNewPassage">New Passage</button>
+<button type="button" class="btn-sm" id="btnNewPassage"><i class="fa-solid fa-rotate"></i> New Passage</button>
 
-<button type="button" class="btn-sm" id="btnWeakDrill">Weak Keys</button>
+<button type="button" class="btn-sm" id="btnWeakDrill"><i class="fa-solid fa-bullseye"></i> Weak Keys</button>
 
-<button type="button" class="btn-sm" id="btnToggleKb">Hide Keyboard</button>
+<button type="button" class="btn-sm" id="btnToggleKb"><i class="fa-solid fa-keyboard"></i> Hide Keyboard</button>
 
-<button type="button" class="btn-sm" id="btnPrintPassage" style="display:none">Print Passage</button>
+<button type="button" class="btn-sm" id="btnPrintPassage" style="display:none"><i class="fa-solid fa-print"></i> Print Passage</button>
 
-<button type="button" class="btn-sm" id="btnFullscreen">Fullscreen</button>
+<button type="button" class="btn-sm" id="btnFullscreen"><i class="fa-solid fa-expand"></i> Fullscreen</button>
 
 </div>
 
@@ -462,11 +508,11 @@ body{background:#f1f5f9}
 
 <div class="tt-btns">
 
-<button type="button" class="btn-pri" id="btnStart">Start</button>
+<button type="button" class="btn-pri" id="btnStart"><i class="fa-solid fa-play"></i> Start Test</button>
 
-<button type="button" class="btn-pri" id="btnSubmit">Submit & View Report</button>
+<button type="button" class="btn-pri" id="btnSubmit"><i class="fa-solid fa-check-double"></i> Submit &amp; View Report</button>
 
-<button type="button" class="btn-sec" id="btnRestart">Restart</button>
+<button type="button" class="btn-sec" id="btnRestart"><i class="fa-solid fa-rotate-left"></i> Restart</button>
 
 </div>
 
@@ -484,7 +530,7 @@ body{background:#f1f5f9}
 
 <div id="tabLearn" class="tt-panel" role="tabpanel">
 
-<div class="tt-grid" style="margin-bottom:12px">
+<div class="tt-grid" style="margin-bottom:14px">
 
 <div class="tt-field"><label for="learnLayout">Lesson Layout</label><select id="learnLayout"><option value="qwerty">English QWERTY</option><option value="inscript">Hindi Mangal InScript</option></select></div>
 
@@ -500,7 +546,7 @@ body{background:#f1f5f9}
 
 <div id="tabProgress" class="tt-panel" role="tabpanel">
 
-<div class="tt-row-flex"><button type="button" class="btn-pri" id="btnSummaryPdf">Download Summary PDF</button><button type="button" class="btn-sec" id="btnExportCsv">Export CSV</button><button type="button" class="btn-sec" id="btnProgWeakDrill">Practice Weak Keys</button></div>
+<div class="tt-row-flex"><button type="button" class="btn-pri" id="btnSummaryPdf"><i class="fa-solid fa-file-pdf"></i> Download Summary PDF</button><button type="button" class="btn-sec" id="btnExportCsv"><i class="fa-solid fa-file-csv"></i> Export CSV</button><button type="button" class="btn-sec" id="btnProgWeakDrill"><i class="fa-solid fa-bullseye"></i> Practice Weak Keys</button></div>
 
 <div id="progKpis" class="kpi-grid"></div>
 
@@ -522,11 +568,11 @@ body{background:#f1f5f9}
 
 <div id="tabSettings" class="tt-panel" role="tabpanel">
 
-<div class="tt-card-box"><div class="tt-card-h">Display & Typing Preferences</div><div class="tt-grid"><div class="tt-field"><label for="setFont">Font Size (px)</label><input type="number" id="setFont" min="14" max="28" value="18"></div><div class="tt-field"><label for="setLine">Line Spacing</label><input type="number" id="setLine" min="1.3" max="2.5" step="0.1" value="1.8"></div><div class="tt-field"><label for="setTheme">Theme</label><select id="setTheme"><option value="light">Light</option><option value="dark">Dark</option></select></div><div class="tt-field"><label for="setSound">Key Click Sound</label><select id="setSound"><option value="0">Off</option><option value="1">On</option></select></div><div class="tt-field"><label for="setHigh">Live Word Highlight</label><select id="setHigh"><option value="1">On (Practice Mode)</option><option value="0">Off</option></select></div><div class="tt-field"><label for="setShift">Shift Keystroke Count</label><select id="setShift"><option value="1">1 Keystroke (Default)</option><option value="2">2 Keystrokes</option></select></div></div><div class="tt-row-flex" style="margin-top:12px"><button type="button" class="btn-pri" id="btnSaveSet">Save Settings</button><span id="setMsg" class="tt-status"></span></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Display &amp; Typing Preferences</div><div class="tt-grid"><div class="tt-field"><label for="setFont">Font Size (px)</label><input type="number" id="setFont" min="14" max="28" value="18"></div><div class="tt-field"><label for="setLine">Line Spacing</label><input type="number" id="setLine" min="1.3" max="2.5" step="0.1" value="1.8"></div><div class="tt-field"><label for="setTheme">Theme</label><select id="setTheme"><option value="light">Light</option><option value="dark">Dark</option></select></div><div class="tt-field"><label for="setSound">Key Click Sound</label><select id="setSound"><option value="0">Off</option><option value="1">On</option></select></div><div class="tt-field"><label for="setHigh">Live Word Highlight</label><select id="setHigh"><option value="1">On (Practice Mode)</option><option value="0">Off</option></select></div><div class="tt-field"><label for="setShift">Shift Keystroke Count</label><select id="setShift"><option value="1">1 Keystroke (Default)</option><option value="2">2 Keystrokes</option></select></div></div><div class="tt-row-flex" style="margin-top:12px"><button type="button" class="btn-pri" id="btnSaveSet">Save Settings</button><span id="setMsg" class="tt-status"></span></div></div>
 
-<div class="tt-card-box"><div class="tt-card-h">Backup, Export & Import (Browser Storage)</div><p class="muted">Clearing browser data removes your history. Export a backup regularly. Safari may clear inactive site storage after 7 days.</p><div id="storagePersistInfo" class="tt-status"></div><div class="tt-row-flex"><button type="button" class="btn-pri" id="btnExportJson">Export Backup (JSON)</button><button type="button" class="btn-sec" id="btnSetCsv">Export History (CSV)</button><button type="button" class="btn-sec" id="btnReqPersist">Request Persistent Storage</button></div><div class="tt-field" style="margin-top:10px"><label for="inpImportFile">Import JSON Backup File</label><input type="file" id="inpImportFile" accept=".json,application/json"></div><div id="importPreview" class="tt-disc" style="display:none;margin-top:8px"></div><div id="importBtns" class="tt-row-flex" style="display:none;margin-top:8px"><button type="button" class="btn-pri" id="btnImpMerge">Merge Backup (Recommended)</button><button type="button" class="btn-dng" id="btnImpReplace">Replace All Data</button></div><div id="impMsg" class="tt-status"></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Backup, Export &amp; Import (Browser Storage)</div><p class="muted">Clearing browser data removes your history. Export a backup regularly. Safari may clear inactive site storage after 7 days.</p><div id="storagePersistInfo" class="tt-status"></div><div class="tt-row-flex"><button type="button" class="btn-pri" id="btnExportJson">Export Backup (JSON)</button><button type="button" class="btn-sec" id="btnSetCsv">Export History (CSV)</button><button type="button" class="btn-sec" id="btnReqPersist">Request Persistent Storage</button></div><div class="tt-field" style="margin-top:10px"><label for="inpImportFile">Import JSON Backup File</label><input type="file" id="inpImportFile" accept=".json,application/json"></div><div id="importPreview" class="tt-disc" style="display:none;margin-top:8px"></div><div id="importBtns" class="tt-row-flex" style="display:none;margin-top:8px"><button type="button" class="btn-pri" id="btnImpMerge">Merge Backup (Recommended)</button><button type="button" class="btn-dng" id="btnImpReplace">Replace All Data</button></div><div id="impMsg" class="tt-status"></div></div>
 
-<div class="tt-card-box" style="border-color:#fca5a5"><div class="tt-card-h">Clear All Local Data</div><p class="muted">Export a backup before deleting. Type <strong>DELETE</strong> below to permanently erase all tests, levels, key stats, and custom passages from this browser.</p><div class="tt-row-flex"><button type="button" class="btn-sec" id="btnPreClearExport">Export Backup First</button><input type="text" id="inpClearConfirm" placeholder="Type DELETE to confirm" style="padding:8px 10px;border:1px solid var(--tt-border);border-radius:8px"><button type="button" class="btn-dng" id="btnClearAll">Clear All Data</button></div><div id="clearMsg" class="tt-status"></div></div>
+<div class="tt-card-box" style="border-color:#fca5a5"><div class="tt-card-h">Clear All Local Data</div><p class="muted">Export a backup before deleting. Type <strong>DELETE</strong> below to permanently erase all tests, levels, key stats, and custom passages from this browser.</p><div class="tt-row-flex"><button type="button" class="btn-sec" id="btnPreClearExport">Export Backup First</button><input type="text" id="inpClearConfirm" placeholder="Type DELETE to confirm" style="padding:8px 10px;border:1px solid var(--tt-border-s);border-radius:8px"><button type="button" class="btn-dng" id="btnClearAll">Clear All Data</button></div><div id="clearMsg" class="tt-status"></div></div>
 
 </div>
 
@@ -542,27 +588,27 @@ body{background:#f1f5f9}
 
 <h3>टूल के मुख्य फीचर्स</h3>
 
-<ul>
+<ul class="tt-feat-grid">
 
-<li><strong>14 सरकारी परीक्षाओं के Preset:</strong> हर परीक्षा के समय, स्पीड टारगेट (WPM / Key Depressions / KDPH), Backspace नियम, Error Limit और अंक तालिका पहले से सेट हैं। जरूरत होने पर <em>Options</em> बटन से किसी भी नियम को बदल सकते हैं।</li>
+<li><strong>14 सरकारी परीक्षाओं के Preset:</strong> हर परीक्षा के समय, स्पीड टारगेट (WPM / KDPH), Backspace नियम, Error Limit और अंक तालिका पहले से सेट हैं। <em>Options</em> बटन से किसी भी नियम को बदल सकते हैं।</li>
 
 <li><strong>English QWERTY और Hindi Mangal InScript:</strong> कंप्यूटर की भाषा बदले बिना सीधे हिंदी मंगल इनस्क्रिप्ट टाइप करें, या पहले से इंस्टॉल IME के लिए <em>Device Keyboard</em> चुनें।</li>
 
-<li><strong>1 से 10 तक अपने आप कठिन होने वाला Adaptive Level:</strong> लगातार 3 टेस्ट में लक्ष्य गति और 95% या अधिक Accuracy लाने पर अगला लेवल खुलता है।</li>
+<li><strong>1 से 10 तक Adaptive Level:</strong> लगातार 3 टेस्ट में लक्ष्य गति और 95% या अधिक Accuracy लाने पर अगला लेवल अपने आप खुलता है।</li>
 
-<li><strong>Weak Key Drill और फुल कीबोर्ड:</strong> जिन अक्षरों या मात्राओं में आपकी गलती अधिक या रफ्तार धीमी है (20+ प्रयास के बाद), टूल उन्हीं से विशेष अभ्यास पैसेज तैयार करता है।</li>
+<li><strong>Weak Key Drill और फुल कीबोर्ड:</strong> जिन अक्षरों या मात्राओं में आपकी गलती अधिक है (20+ प्रयास के बाद), टूल उन्हीं से विशेष अभ्यास पैसेज तैयार करता है।</li>
 
-<li><strong>पूरी रिपोर्ट और PDF डाउनलोड:</strong> Gross/Net WPM, KDPH, Accuracy %, Full व Half Mistake का अलग ब्योरा, Word Diff, प्रति-मिनट स्पीड ग्राफ और हिंदी मात्राओं सहित साफ PDF डाउनलोड या Print Report की सुविधा मिलती है।</li>
+<li><strong>पूरी रिपोर्ट और PDF डाउनलोड:</strong> Gross/Net WPM, KDPH, Accuracy %, Full व Half Mistake, Word Diff, प्रति-मिनट स्पीड ग्राफ और हिंदी मात्राओं सहित साफ PDF डाउनलोड की सुविधा।</li>
 
-<li><strong>JSON Backup Export / Import और CSV:</strong> ब्राउज़र बदलने या डेटा साफ करने से पहले <em>Settings & Backup</em> से JSON बैकअप सेव करें और बाद में <em>Merge</em> या <em>Replace</em> से वहीं से आगे बढ़ें।</li>
+<li><strong>JSON Backup Export / Import और CSV:</strong> ब्राउज़र बदलने या डेटा साफ करने से पहले <em>Settings &amp; Backup</em> से JSON बैकअप सेव करें और बाद में <em>Merge</em> या <em>Replace</em> से वहीं से आगे बढ़ें।</li>
 
 </ul>
 
 <h3>इस टूल का इस्तेमाल कैसे करें</h3>
 
-<ol>
+<ol class="tt-steps">
 
-<li><strong>परीक्षा और भाषा चुनें:</strong> सबसे ऊपर दिए <em>Exam</em> और <em>Language & Keyboard</em> से अपनी परीक्षा व भाषा चुनें।</li>
+<li><strong>परीक्षा और भाषा चुनें:</strong> सबसे ऊपर दिए <em>Exam</em> और <em>Language &amp; Keyboard</em> से अपनी परीक्षा व भाषा चुनें।</li>
 
 <li><strong>मोड चुनें:</strong> शुरुआती अभ्यास के लिए <em>Practice</em>, असली परीक्षा जैसे माहौल के लिए <em>Exam (Strict)</em> या कागज़ से देखकर टाइप करने के लिए <em>Paper to Screen</em> चुनें।</li>
 
@@ -570,7 +616,7 @@ body{background:#f1f5f9}
 
 <li><strong>शुरुआती अभ्यास (Learn Keys):</strong> अगर आप QWERTY या Mangal InScript सीख रहे हैं, तो <em>Learn Keys</em> टैब में उँगली गाइड और पूरे ऑन-स्क्रीन कीबोर्ड के साथ अभ्यास करें।</li>
 
-<li><strong>प्रगति और बैकअप:</strong> <em>Progress</em> टैब में पूरा इतिहास व Summary PDF देखें और <em>Settings & Backup</em> से नियमित JSON बैकअप डाउनलोड करें।</li>
+<li><strong>प्रगति और बैकअप:</strong> <em>Progress</em> टैब में पूरा इतिहास व Summary PDF देखें और <em>Settings &amp; Backup</em> से नियमित JSON बैकअप डाउनलोड करें।</li>
 
 </ol>
 
@@ -584,7 +630,7 @@ body{background:#f1f5f9}
 
 <script src="/js/typing/presets.js"></script>
 
-<script src="/js/typing/keyboards.js"></script>
+<script src="/js/typing/keyboards.js?v=2"></script>
 
 <script src="/js/typing/passages.js"></script>
 
@@ -656,7 +702,7 @@ function updateTargetChip(){const baseTarget=currentPreset.target&&typeof curren
 
 function loadLevelForCurrent(){return S.getLevelState(curLang,curLayout).then(st=>{currentLevel=st.level||1;$("selLevel").value=String(currentLevel);return st})}
 
-function renderPassageBox(){const box=$("passageBox");const mode=$("selMode").value;if(mode==="paper"){box.style.display="none";$("btnPrintPassage").style.display="inline-block";return}box.style.display="block";$("btnPrintPassage").style.display="none";if(!currentPassage){box.textContent="";return}const refWords=E.splitWords(currentPassage.text);const typedWords=E.splitWords($("typingInput").value);const showHints=mode==="practice"&&settings.highlight;box.innerHTML="";refWords.forEach((w,idx)=>{const sp=document.createElement("span");sp.className="tt-w";sp.textContent=w;if(showHints){if(idx<typedWords.length)sp.classList.add(typedWords[idx]===w?"tt-w-ok":"tt-w-err");else if(idx===typedWords.length)sp.classList.add("tt-w-cur")}box.appendChild(sp);box.appendChild(document.createTextNode(" "))});const curEl=box.querySelector(".tt-w-cur");if(curEl)curEl.scrollIntoView({block:"nearest"})}
+function renderPassageBox(){const box=$("passageBox");const mode=$("selMode").value;if(mode==="paper"){box.style.display="none";$("btnPrintPassage").style.display="inline-flex";return}box.style.display="block";$("btnPrintPassage").style.display="none";if(!currentPassage){box.textContent="";return}const refWords=E.splitWords(currentPassage.text);const typedWords=E.splitWords($("typingInput").value);const showHints=mode==="practice"&&settings.highlight;box.innerHTML="";refWords.forEach((w,idx)=>{const sp=document.createElement("span");sp.className="tt-w";sp.textContent=w;if(showHints){if(idx<typedWords.length)sp.classList.add(typedWords[idx]===w?"tt-w-ok":"tt-w-err");else if(idx===typedWords.length)sp.classList.add("tt-w-cur")}box.appendChild(sp);box.appendChild(document.createTextNode(" "))});const curEl=box.querySelector(".tt-w-cur");if(curEl)curEl.scrollIntoView({block:"nearest"})}
 
 function loadFreshPassage(customText){const mins=Number($("inpDur").value)||10;const lvSpec=P.getLevelSpec(currentLevel);if(customText){currentPassage={id:"drill-"+Date.now(),lang:curLang,level:lvSpec.passageLevel,topic:"Custom / Drill",text:customText,wordCount:B.countWords(customText)}}else{currentPassage=B.buildPassageForDuration(curLang,lvSpec.passageLevel,mins,recentPassageIds,customPassages);if(currentPassage&&currentPassage.id){recentPassageIds.push(currentPassage.id);if(recentPassageIds.length>15)recentPassageIds=recentPassageIds.slice(-15)}}resetTestState();renderPassageBox()}
 
@@ -682,7 +728,7 @@ function submitTest(auto){if(!currentPassage)return;const typed=$("typingInput")
 
 function bindReportActions(rep,weak,prev){const pdfBtn=$("reportContainer").querySelector('[data-act="pdf-test"]');const prBtn=$("reportContainer").querySelector('[data-act="print-rep"]');if(pdfBtn)pdfBtn.addEventListener("click",()=>{pdfBtn.disabled=true;pdfBtn.textContent="Generating PDF...";R.downloadTestPdf(rep,weak,prev).catch(err=>alert(err.message)).finally(()=>{pdfBtn.disabled=false;pdfBtn.textContent="Download PDF"})});if(prBtn)prBtn.addEventListener("click",R.printReport)}
 
-function renderOnScreenKb(activeCode){const box=$("kbContainer");const mode=$("selMode").value;const btn=$("btnToggleKb");if(mode==="exam"||curLayout==="device"||isMobileTouch||!showKb){box.innerHTML="";btn.textContent="Show Keyboard";return}btn.textContent="Hide Keyboard";box.innerHTML=K.renderKeyboardHtml(curLayout,{activeCode:activeCode||""})}
+function renderOnScreenKb(activeCode){const box=$("kbContainer");const mode=$("selMode").value;const btn=$("btnToggleKb");if(mode==="exam"||curLayout==="device"||isMobileTouch||!showKb){box.innerHTML="";btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Show Keyboard';return}btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Hide Keyboard';box.innerHTML=K.renderKeyboardHtml(curLayout,{activeCode:activeCode||""})}
 
 function initLearnTab(){const lay=$("learnLayout").value;const lessons=K.getLearnLessons(lay);const sel=$("learnLesson");sel.innerHTML="";lessons.forEach(l=>{const opt=document.createElement("option");opt.value=l.id;opt.textContent=l.title;sel.appendChild(opt)});loadLearnLesson()}
 
@@ -710,7 +756,7 @@ function switchTab(id){document.querySelectorAll(".tt-tab").forEach(b=>{const on
 
 document.querySelectorAll(".tt-tab").forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.tab)));
 
-$("btnToggleAdv").addEventListener("click",()=>{const open=$("advBox").classList.toggle("open");$("btnToggleAdv").setAttribute("aria-expanded",open?"true":"false");$("btnToggleAdv").textContent=open?"Options \u25B4":"Options \u25BE"});
+$("btnToggleAdv").addEventListener("click",()=>{const open=$("advBox").classList.toggle("open");$("btnToggleAdv").setAttribute("aria-expanded",open?"true":"false");$("btnToggleAdv").innerHTML=open?'<i class="fa-solid fa-sliders"></i> Options \u25B4':'<i class="fa-solid fa-sliders"></i> Options \u25BE'});
 
 $("btnToggleKb").addEventListener("click",()=>{showKb=!showKb;renderOnScreenKb()});
 
