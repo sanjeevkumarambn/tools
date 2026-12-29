@@ -11,6 +11,7 @@ https://tools.rojgarsangam.in/tools/age-calculator
 https://tools.rojgarsangam.in/tools/name-dob-on-photo
 https://tools.rojgarsangam.in/tools/photo-signature-joiner
 https://tools.rojgarsangam.in/tools/percentage-cgpa-converter
+https://tools.rojgarsangam.in/tools/typing-test
 https://tools.rojgarsangam.in/legal/privacy-policy
 https://tools.rojgarsangam.in/legal/terms-and-conditions
 https://tools.rojgarsangam.in/legal/disclaimer
