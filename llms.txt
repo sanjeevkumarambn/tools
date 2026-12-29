@@ -18,6 +18,7 @@
 - [Name and DOB on Photo](https://tools.rojgarsangam.in/tools/name-dob-on-photo): फ़ोटो पर नाम और जन्म तारीख़ की पट्टी लगाएँ।
 - [Photo and Signature Joiner](https://tools.rojgarsangam.in/tools/photo-signature-joiner): फ़ोटो और हस्ताक्षर को Crop करके एक इमेज में जोड़ें।
 - [Percentage and CGPA Converter](https://tools.rojgarsangam.in/tools/percentage-cgpa-converter): CGPA, SGPA और प्रतिशत एक-दूसरे में बदलें।
+- [Typing Skill Test](https://tools.rojgarsangam.in/tools/typing-test): सरकारी परीक्षाओं के लिए English QWERTY और Hindi Mangal InScript टाइपिंग अभ्यास, रिपोर्ट, PDF व ब्राउज़र बैकअप।
 
 ## जानकारी और नीतियाँ
 
