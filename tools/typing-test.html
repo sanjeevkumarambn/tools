@@ -72,29 +72,35 @@
 
 <style>
 
-:root{--tt-bg:#f8fafc;--tt-card:#ffffff;--tt-text:#0f172a;--tt-muted:#475569;--tt-border:#cbd5e1;--tt-pri:#1d4ed8;--tt-pri-h:#1e40af;--tt-ok:#15803d;--tt-err:#b91c1c;--tt-warn:#b45309;--tt-soft:#eff6ff;--tt-hi-font:Mangal,'Noto Serif Devanagari',serif}
+:root{--tt-bg:#f1f5f9;--tt-card:#ffffff;--tt-text:#0f172a;--tt-muted:#475569;--tt-border:#cbd5e1;--tt-pri:#1d4ed8;--tt-pri-h:#1e40af;--tt-ok:#15803d;--tt-err:#b91c1c;--tt-warn:#b45309;--tt-soft:#eff6ff;--tt-ui:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--tt-hi:Mangal,'Noto Serif Devanagari',serif}
 
-.tt-dark{--tt-bg:#0f172a;--tt-card:#1e293b;--tt-text:#f1f5f9;--tt-muted:#94a3b8;--tt-border:#334155;--tt-pri:#3b82f6;--tt-pri-h:#2563eb;--tt-soft:#1e3a5f}
+.tt-dark{--tt-bg:#0f172a;--tt-card:#1e293b;--tt-text:#f8fafc;--tt-muted:#94a3b8;--tt-border:#334155;--tt-pri:#3b82f6;--tt-pri-h:#2563eb;--tt-soft:#172554}
 
-.tt-wrap{max-width:1100px;margin:0 auto;padding:16px;color:var(--tt-text)}
+body{background:#f1f5f9}
 
-.tt-hero{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;border-radius:14px;padding:24px;margin-bottom:16px}
+.tt-wrap{display:block!important;max-width:1120px;margin:0 auto;padding:18px 16px 36px;color:var(--tt-text)}
 
-.tt-hero h1{margin:0 0 8px;font-size:1.75rem;line-height:1.3}
+.tt-hero{display:block!important;background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);color:#fff;border-radius:16px;padding:24px 28px;margin-bottom:18px;box-shadow:0 8px 24px rgba(15,23,42,.12)}
 
-.tt-hero p{margin:0;color:#dbeafe;font-size:1rem;line-height:1.6}
+.tt-hero h1{margin:0 0 8px;font-size:1.7rem;line-height:1.35;color:#fff}
 
-.tt-app{background:var(--tt-card);border:1px solid var(--tt-border);border-radius:14px;padding:18px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.tt-hero p{margin:0;color:#dbeafe;font-size:.98rem;line-height:1.65;max-width:860px}
 
-.tt-banner{background:#fef3c7;color:#78350f;border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:.92rem;display:none}
+.tt-app{display:block!important;background:var(--tt-card);border:1px solid var(--tt-border);border-radius:16px;padding:20px;box-shadow:0 6px 24px rgba(15,23,42,.06);font-family:var(--tt-ui)!important}
+
+.tt-app button,.tt-app select,.tt-app input,.tt-app textarea{font-family:var(--tt-ui)}
+
+.tt-banner{background:#fef3c7;color:#78350f;border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:.9rem;display:none}
 
 .tt-banner.show{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 
-.tt-tabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:2px solid var(--tt-border);padding-bottom:10px;margin-bottom:16px}
+.tt-tabs{display:flex;gap:8px;flex-wrap:wrap;background:var(--tt-bg);padding:6px;border-radius:12px;margin-bottom:16px;border:1px solid var(--tt-border)}
 
-.tt-tab{padding:9px 16px;border:1px solid var(--tt-border);border-radius:8px;background:var(--tt-bg);color:var(--tt-text);font-weight:600;cursor:pointer;font-size:.94rem}
+.tt-tab{flex:1 1 auto;min-width:105px;padding:10px 14px;border:none;border-radius:8px;background:transparent;color:var(--tt-muted);font-weight:700;cursor:pointer;font-size:.92rem;transition:all .15s ease}
 
-.tt-tab.active{background:var(--tt-pri);color:#fff;border-color:var(--tt-pri)}
+.tt-tab:hover{color:var(--tt-text);background:rgba(29,78,216,.06)}
+
+.tt-tab.active{background:var(--tt-pri);color:#fff;box-shadow:0 2px 8px rgba(29,78,216,.28)}
 
 .tt-tab:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
 
@@ -102,45 +108,55 @@
 
 .tt-panel.active{display:block}
 
-.tt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:12px}
+.tt-qbar{display:grid;grid-template-columns:1.35fr 1.2fr .9fr .7fr auto;gap:10px;align-items:end;margin-bottom:12px}
 
 .tt-field{display:flex;flex-direction:column;gap:4px}
 
-.tt-field label{font-size:.82rem;font-weight:600;color:var(--tt-muted)}
+.tt-field label{font-size:.78rem;font-weight:700;color:var(--tt-muted);text-transform:uppercase;letter-spacing:.3px}
 
-.tt-field select,.tt-field input,.tt-field textarea{padding:8px 10px;border:1px solid var(--tt-border);border-radius:8px;background:var(--tt-bg);color:var(--tt-text);font-size:.93rem}
+.tt-field select,.tt-field input,.tt-field textarea{padding:9px 11px;border:1px solid var(--tt-border);border-radius:9px;background:var(--tt-bg);color:var(--tt-text);font-size:.92rem}
 
-.tt-disc{font-size:.82rem;color:var(--tt-muted);background:var(--tt-soft);border-left:4px solid var(--tt-pri);padding:8px 12px;border-radius:6px;margin-bottom:12px}
+.tt-adv-btn{height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--tt-border);background:var(--tt-bg);color:var(--tt-text);font-weight:700;cursor:pointer;font-size:.86rem;white-space:nowrap}
 
-.tt-rules-box{border:1px dashed var(--tt-border);border-radius:10px;padding:10px 12px;margin-bottom:12px;background:var(--tt-bg)}
+.tt-adv-btn:hover{border-color:var(--tt-pri);color:var(--tt-pri)}
 
-.tt-rules-box summary{cursor:pointer;font-weight:600;font-size:.9rem;color:var(--tt-pri)}
+.tt-adv-box{display:none;border:1px solid var(--tt-border);border-radius:12px;padding:14px;background:var(--tt-bg);margin-bottom:12px}
 
-.tt-passage{border:1px solid var(--tt-border);border-radius:10px;padding:16px;background:var(--tt-bg);max-height:220px;overflow-y:auto;margin-bottom:12px;user-select:none;word-wrap:break-word}
+.tt-adv-box.open{display:block}
 
-.tt-passage.hi-font,.tt-input.hi-font{font-family:var(--tt-hi-font)}
+.tt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
 
-.tt-w{padding:1px 3px;border-radius:4px;display:inline-block;margin:1px 2px}
+.tt-hud{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:10px 14px;border:1px solid var(--tt-border);border-radius:12px;background:var(--tt-bg);margin-bottom:12px}
 
-.tt-w-cur{background:#fde68a;color:#0f172a;text-decoration:underline;font-weight:700}
+.tt-hud-stats{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+.tt-pill{background:var(--tt-card);border:1px solid var(--tt-border);border-radius:8px;padding:6px 12px;font-size:.88rem;font-weight:700;color:var(--tt-text)}
+
+.tt-pill-time{background:#0f172a;color:#fff;border-color:#0f172a;font-size:1.05rem;min-width:86px;text-align:center;font-variant-numeric:tabular-nums}
+
+.tt-hud-acts{display:flex;gap:6px;flex-wrap:wrap}
+
+.tt-passage{border:1px solid var(--tt-border);border-radius:12px;padding:18px 20px;background:var(--tt-bg);max-height:210px;overflow-y:auto;margin-bottom:12px;user-select:none;word-wrap:break-word;font-size:19px;line-height:1.9;letter-spacing:.2px}
+
+.tt-passage.hi-font,.tt-input.hi-font{font-family:var(--tt-hi)!important}
+
+.tt-w{padding:1px 4px;border-radius:5px;display:inline-block;margin:1px 2px}
+
+.tt-w-cur{background:#fde047;color:#0f172a;text-decoration:underline;font-weight:700}
 
 .tt-w-ok{color:var(--tt-ok)}
 
 .tt-w-err{color:var(--tt-err);text-decoration:underline;text-decoration-thickness:2px;background:#fee2e2}
 
-.tt-input{width:100%;min-height:130px;padding:14px;border:2px solid var(--tt-border);border-radius:10px;background:var(--tt-card);color:var(--tt-text);resize:vertical;box-sizing:border-box;margin-bottom:12px}
+.tt-input{width:100%;min-height:120px;padding:14px 16px;border:2px solid var(--tt-border);border-radius:12px;background:var(--tt-card);color:var(--tt-text);resize:vertical;box-sizing:border-box;margin-bottom:12px;font-size:18px;line-height:1.7}
 
-.tt-input:focus{border-color:var(--tt-pri)}
+.tt-input:focus{border-color:var(--tt-pri);box-shadow:0 0 0 3px rgba(29,78,216,.12)}
 
-.tt-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:10px 14px;border:1px solid var(--tt-border);border-radius:10px;background:var(--tt-bg);margin-bottom:14px}
+.tt-action-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px}
 
-.tt-stats{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-weight:600;font-size:.95rem}
+.tt-btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 
-.tt-timer{font-size:1.35rem;font-weight:800;color:var(--tt-pri);min-width:74px}
-
-.tt-btns{display:flex;gap:8px;flex-wrap:wrap}
-
-.btn-pri,.btn-sec,.btn-dng{padding:9px 15px;border-radius:8px;border:none;font-weight:600;cursor:pointer;font-size:.9rem}
+.btn-pri,.btn-sec,.btn-dng,.btn-sm{padding:9px 16px;border-radius:9px;border:none;font-weight:700;cursor:pointer;font-size:.9rem;transition:all .15s ease}
 
 .btn-pri{background:var(--tt-pri);color:#fff}
 
@@ -148,29 +164,91 @@
 
 .btn-sec{background:var(--tt-card);color:var(--tt-text);border:1px solid var(--tt-border)}
 
+.btn-sec:hover{border-color:var(--tt-pri);color:var(--tt-pri)}
+
 .btn-dng{background:#dc2626;color:#fff}
 
-.kb-wrap{background:var(--tt-bg);border:1px solid var(--tt-border);border-radius:10px;padding:10px;overflow-x:auto;margin-bottom:14px}
+.btn-sm{padding:6px 11px;font-size:.82rem;background:var(--tt-card);color:var(--tt-text);border:1px solid var(--tt-border)}
 
-.kb-row{display:flex;justify-content:center;gap:4px;margin-bottom:4px}
+.btn-sm:hover{border-color:var(--tt-pri);color:var(--tt-pri)}
 
-.kb-key{min-width:44px;height:44px;border:1px solid var(--tt-border);border-radius:6px;background:var(--tt-card);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.82rem;position:relative;padding:2px}
+.kb-wrap{background:#e2e8f0;border:1px solid #cbd5e1;border-radius:14px;padding:12px;overflow-x:auto;margin-bottom:12px}
 
-.kb-space{min-width:240px}
+.tt-dark .kb-wrap{background:#0f172a;border-color:#334155}
 
-.kb-s{font-size:.66rem;color:var(--tt-muted);line-height:1}
+.kb-row{display:flex;justify-content:center;gap:5px;margin-bottom:5px;min-width:760px}
 
-.kb-n{font-size:.9rem;font-weight:700;line-height:1.1}
+.kb-key{flex:1 1 0;min-width:44px;height:48px;border:1px solid #94a3b8;border-bottom-width:3px;border-radius:8px;background:#ffffff;color:#0f172a;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:2px 4px;user-select:none;transition:transform .08s ease}
 
-.kb-active{background:#f59e0b;color:#0f172a;border-color:#b45309;transform:scale(1.05)}
+.tt-dark .kb-key{background:#1e293b;color:#f8fafc;border-color:#475569}
 
-.kb-weak-hi{background:#fecaca;border-color:#dc2626;color:#7f1d1d}
+.kb-f-LP,.kb-f-RP{background:#fff1f2}
 
-.kb-weak-md{background:#fef3c7;border-color:#d97706;color:#78350f}
+.kb-f-LR,.kb-f-RR{background:#fffbeb}
 
-.kb-hint{text-align:center;font-size:.85rem;margin-top:6px;color:var(--tt-warn)}
+.kb-f-LM,.kb-f-RM{background:#f0fdf4}
 
-.rep-card{border:1px solid var(--tt-border);border-radius:12px;padding:16px;background:var(--tt-card);margin-top:16px}
+.kb-f-LI,.kb-f-RI{background:#eff6ff}
+
+.kb-f-TH{background:#f8fafc}
+
+.tt-dark .kb-f-LP,.tt-dark .kb-f-RP,.tt-dark .kb-f-LR,.tt-dark .kb-f-RR,.tt-dark .kb-f-LM,.tt-dark .kb-f-RM,.tt-dark .kb-f-LI,.tt-dark .kb-f-RI,.tt-dark .kb-f-TH{background:#1e293b}
+
+.kb-home::after{content:"";position:absolute;bottom:4px;width:12px;height:2px;background:#475569;border-radius:2px}
+
+.kb-sp{background:#cbd5e1!important;color:#1e293b!important;font-weight:700}
+
+.tt-dark .kb-sp{background:#334155!important;color:#e2e8f0!important}
+
+.kb-sp-lbl{font-size:.76rem;font-weight:700}
+
+.kb-c-backspace{flex:1.9 1 0;min-width:86px}
+
+.kb-c-tab{flex:1.45 1 0;min-width:66px}
+
+.kb-c-capslock{flex:1.7 1 0;min-width:78px}
+
+.kb-c-enter{flex:2.1 1 0;min-width:94px}
+
+.kb-c-shiftleft,.kb-c-shiftright{flex:2.35 1 0;min-width:104px}
+
+.kb-c-controlleft,.kb-c-controlright,.kb-c-altleft,.kb-c-altright{flex:1.3 1 0;min-width:58px}
+
+.kb-c-space{flex:6.5 1 0;min-width:260px;background:#ffffff!important}
+
+.kb-s{position:absolute;top:3px;left:5px;font-size:.66rem;color:#64748b;line-height:1}
+
+.kb-n{font-size:.98rem;font-weight:700;line-height:1.1;margin-top:8px}
+
+.kb-active{background:#f59e0b!important;color:#0f172a!important;border-color:#b45309!important;transform:translateY(1px);box-shadow:0 0 0 3px rgba(245,158,11,.35)}
+
+.kb-weak-hi{background:#fecaca!important;border-color:#dc2626!important;color:#7f1d1d!important}
+
+.kb-weak-md{background:#fef3c7!important;border-color:#d97706!important;color:#78350f!important}
+
+.kb-legend{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:.78rem;color:#334155;font-weight:600}
+
+.tt-dark .kb-legend{color:#cbd5e1}
+
+.kb-lg{display:inline-flex;align-items:center;gap:5px}
+
+.lg-dot{width:10px;height:10px;border-radius:3px;display:inline-block;border:1px solid #94a3b8}
+
+.lg-p{background:#fecdd3}.lg-r{background:#fde68a}.lg-m{background:#bbf7d0}.lg-i{background:#bfdbfe}.lg-t{background:#e2e8f0}
+
+.kb-hint-pill{background:#f59e0b;color:#0f172a;padding:2px 10px;border-radius:99px;font-weight:800}
+
+.tt-disc{font-size:.8rem;color:var(--tt-muted);padding:8px 12px;border-radius:8px;background:var(--tt-soft);border-left:4px solid var(--tt-pri);margin-top:6px}
+
+.tt-card-box{border:1px solid var(--tt-border);border-radius:12px;padding:16px;background:var(--tt-bg);margin-bottom:14px}
+
+.tt-card-h{font-size:1.02rem;font-weight:800;color:var(--tt-text);margin:0 0 10px}
+
+.tt-row-flex{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+
+.tt-status{font-size:.88rem;font-weight:600;color:var(--tt-pri);margin:6px 0}
+
+.rep-card{border:1px solid var(--tt-border);border-radius:14px;padding:18px;background:var(--tt-card);margin-top:16px}
 
 .rep-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:12px}
 
@@ -186,13 +264,13 @@
 
 .badge-prac{background:#dbeafe;color:#1e40af}
 
-.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin-bottom:12px}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:12px}
 
-.kpi-card{border:1px solid var(--tt-border);border-radius:10px;padding:10px;background:var(--tt-bg);display:flex;flex-direction:column;gap:2px}
+.kpi-card{border:1px solid var(--tt-border);border-radius:10px;padding:12px;background:var(--tt-bg);display:flex;flex-direction:column;gap:2px}
 
-.kpi-card span{font-size:.78rem;color:var(--tt-muted)}
+.kpi-card span{font-size:.78rem;color:var(--tt-muted);font-weight:600}
 
-.kpi-card strong{font-size:1.3rem}
+.kpi-card strong{font-size:1.35rem}
 
 .kpi-card small{font-size:.74rem;color:var(--tt-muted)}
 
@@ -234,31 +312,27 @@
 
 .rep-disc,.muted{font-size:.84rem;color:var(--tt-muted)}
 
-.tt-tbl{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:10px}
+.tt-tbl{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:8px}
 
-.tt-tbl th,.tt-tbl td{border:1px solid var(--tt-border);padding:8px;text-align:left}
+.tt-tbl th,.tt-tbl td{border:1px solid var(--tt-border);padding:9px 10px;text-align:left}
 
-.tt-tbl th{background:var(--tt-bg)}
+.tt-tbl th{background:var(--tt-card)}
 
-.tt-guide{margin-top:24px;background:var(--tt-card);border:1px solid var(--tt-border);border-radius:14px;padding:22px;line-height:1.8}
+.tt-guide{display:block!important;margin-top:24px;background:var(--tt-card);border:1px solid var(--tt-border);border-radius:16px;padding:26px 28px;line-height:1.85;box-shadow:0 4px 16px rgba(15,23,42,.04)}
 
-.tt-guide h2{margin:0 0 12px;font-size:1.35rem;color:var(--tt-text)}
+.tt-guide h2{margin:0 0 12px;font-size:1.4rem;color:var(--tt-text);border-bottom:2px solid var(--tt-soft);padding-bottom:8px}
 
-.tt-guide h3{margin:18px 0 8px;font-size:1.1rem;color:var(--tt-pri)}
+.tt-guide h3{margin:20px 0 10px;font-size:1.12rem;color:var(--tt-pri)}
 
-.tt-guide ul,.tt-guide ol{padding-left:22px;margin:8px 0}
+.tt-guide p{margin:0 0 12px;color:var(--tt-text);font-size:.98rem}
 
-.tt-guide li{margin-bottom:6px}
+.tt-guide ul,.tt-guide ol{padding-left:22px;margin:8px 0 14px}
 
-.tt-row-flex{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.tt-guide li{margin-bottom:8px;font-size:.96rem}
 
-.tt-card-box{border:1px solid var(--tt-border);border-radius:10px;padding:14px;background:var(--tt-bg);margin-bottom:12px}
+@media print{header,footer,.ad-manager-placeholder,.tt-hero,.tt-tabs,.tt-guide,.no-print,.tt-banner,.tt-qbar,.tt-adv-box,.tt-hud,.tt-input,.tt-action-row,#kbContainer,.tt-disc{display:none!important}.tt-app,.rep-card,.tt-passage{border:none!important;box-shadow:none!important;max-height:none!important;overflow:visible!important}}
 
-.tt-status{font-size:.88rem;font-weight:600;color:var(--tt-pri);margin:6px 0}
-
-@media print{header,footer,.ad-manager-placeholder,.tt-hero,.tt-tabs,.tt-guide,.no-print,.tt-banner,#tabTest .tt-grid,#tabTest .tt-disc,#tabTest .tt-rules-box,#tabTest .tt-input,#tabTest .tt-bar,#kbContainer{display:none!important}.tt-app,.rep-card,.tt-passage{border:none!important;box-shadow:none!important;max-height:none!important;overflow:visible!important}}
-
-@media(max-width:720px){.tt-hero h1{font-size:1.35rem}.kb-key{min-width:28px;height:36px;font-size:.72rem}.kb-space{min-width:140px}}
+@media(max-width:860px){.tt-qbar{grid-template-columns:1fr 1fr}.tt-adv-btn{grid-column:1/-1}.tt-hero{padding:18px}.tt-hero h1{font-size:1.35rem}.tt-guide{padding:18px}}
 
 </style>
 
@@ -272,15 +346,15 @@
 
 <div class="ad-manager-placeholder ad-leaderboard"></div>
 
-<section class="tt-hero">
+<div class="tt-hero">
 
 <h1>सरकारी परीक्षा Typing Skill Test ऑनलाइन फ्री</h1>
 
-<p>SSC CGL DEST, SSC CHSL, RRB NTPC, UPSSSC, Allahabad High Court, UPPSC RO/ARO व अन्य सरकारी परीक्षाओं के लिए English QWERTY और Hindi Mangal InScript का असली परीक्षा जैसा अभ्यास करें — ऑटोमैटिक लेवल सिस्टम, पूरी रिपोर्ट, PDF डाउनलोड और ब्राउज़र बैकअप के साथ।</p>
+<p>SSC CGL DEST, SSC CHSL, RRB NTPC, UPSSSC, Allahabad High Court व UPPSC RO/ARO के लिए English QWERTY और Hindi Mangal InScript का असली परीक्षा जैसा अभ्यास — ऑटोमैटिक लेवल सिस्टम, पूरी रिपोर्ट, PDF डाउनलोड और ब्राउज़र बैकअप के साथ।</p>
 
-</section>
+</div>
 
-<section class="tt-app" aria-label="Typing Skill Test Tool">
+<div class="tt-app" role="region" aria-label="Typing Skill Test Tool">
 
 <div id="mobileNotice" class="tt-banner"><span>Use a computer or a physical keyboard for exam practice. Report, history, export and import remain available on mobile.</span></div>
 
@@ -292,61 +366,117 @@
 
 <nav class="tt-tabs" role="tablist" aria-label="Typing Tool Sections">
 
-<button type="button" class="tt-tab active" role="tab" aria-selected="true" data-tab="tabTest">Test</button>
+<button type="button" class="tt-tab active" role="tab" aria-selected="true" data-tab="tabTest">Typing Test</button>
 
-<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabLearn">Learn</button>
+<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabLearn">Learn Keys</button>
 
 <button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabProgress">Progress</button>
 
 <button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabPassages">Passages</button>
 
-<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabSettings">Settings</button>
+<button type="button" class="tt-tab" role="tab" aria-selected="false" data-tab="tabSettings">Settings & Backup</button>
 
 </nav>
 
 <div id="tabTest" class="tt-panel active" role="tabpanel">
 
+<div class="tt-qbar">
+
+<div class="tt-field"><label for="selExam">Exam</label><select id="selExam"></select></div>
+
+<div class="tt-field"><label for="selLangLay">Language & Keyboard</label><select id="selLangLay"></select></div>
+
+<div class="tt-field"><label for="selMode">Mode</label><select id="selMode"><option value="practice">Practice (Hints On)</option><option value="exam">Exam (Strict)</option><option value="paper">Paper to Screen</option></select></div>
+
+<div class="tt-field"><label for="inpDur">Time (Min)</label><input type="number" id="inpDur" min="1" max="60" value="10"></div>
+
+<button type="button" class="tt-adv-btn" id="btnToggleAdv" aria-expanded="false">Options &#9662;</button>
+
+</div>
+
+<div id="advBox" class="tt-adv-box">
+
 <div class="tt-grid">
 
-<div class="tt-field"><label for="selExam">Exam Preset</label><select id="selExam"></select></div>
-
 <div class="tt-field"><label for="selCat">Category</label><select id="selCat"><option value="UR">UR / General</option><option value="OBC">OBC</option><option value="EWS">EWS</option><option value="SC">SC</option><option value="ST">ST</option><option value="PWD">PwD</option><option value="Others">Others</option></select></div>
-
-<div class="tt-field"><label for="selLang">Language</label><select id="selLang"><option value="en">English</option><option value="hi">Hindi (Devanagari)</option></select></div>
-
-<div class="tt-field"><label for="selLayout">Keyboard Layout</label><select id="selLayout"></select></div>
-
-<div class="tt-field"><label for="selMode">Mode</label><select id="selMode"><option value="practice">Practice (Live hints)</option><option value="exam">Exam (Strict)</option><option value="paper">Paper to Screen</option></select></div>
-
-<div class="tt-field"><label for="inpDur">Duration (min)</label><input type="number" id="inpDur" min="1" max="60" value="10"></div>
 
 <div class="tt-field"><label for="selLevel">Adaptive Level</label><select id="selLevel"></select></div>
 
 <div class="tt-field"><label for="selWarmup">Warm-up</label><select id="selWarmup"><option value="0">Off</option><option value="1">1 min</option><option value="2">2 min</option><option value="3">3 min</option><option value="5">5 min</option></select></div>
 
+<div class="tt-field"><label for="ovBackspace">Backspace Rule</label><select id="ovBackspace"><option value="full">Full Backspace</option><option value="word">Current Word Only</option><option value="twoWords">Current + Previous Word</option><option value="off">Disabled</option></select></div>
+
+<div class="tt-field"><label for="ovErrLim">Max Error %</label><input type="number" id="ovErrLim" min="0" max="50" step="0.5" placeholder="Preset default"></div>
+
+<div class="tt-field"><label for="ovTargetWpm">Target WPM</label><input type="number" id="ovTargetWpm" min="5" max="120" placeholder="Preset default"></div>
+
+<div class="tt-field"><label for="ovPenalty">Penalty Words</label><input type="number" id="ovPenalty" min="0" max="20" value="0"></div>
+
+<div class="tt-field"><label for="ovFreeErr">Free Mistakes</label><input type="number" id="ovFreeErr" min="0" max="50" value="0"></div>
+
+<div class="tt-field"><label for="ovFreePct">Free Error %</label><input type="number" id="ovFreePct" min="0" max="25" step="0.5" value="0"></div>
+
 </div>
 
-<div class="tt-disc" id="presetDisc">Practice estimate. Check the latest official notification.</div>
+</div>
 
-<details class="tt-rules-box" id="customRulesBox"><summary>Customize Exam Rules (Backspace, Error Limit, Penalty, Target WPM)</summary><div class="tt-grid" style="margin-top:10px"><div class="tt-field"><label for="ovBackspace">Backspace Rule</label><select id="ovBackspace"><option value="full">Full Backspace</option><option value="word">Current Word Only</option><option value="twoWords">Current + Previous Word</option><option value="off">Disabled</option></select></div><div class="tt-field"><label for="ovErrLim">Max Error % (optional)</label><input type="number" id="ovErrLim" min="0" max="50" step="0.5" placeholder="Preset default"></div><div class="tt-field"><label for="ovTargetWpm">Target WPM (optional)</label><input type="number" id="ovTargetWpm" min="5" max="120" placeholder="Preset default"></div><div class="tt-field"><label for="ovPenalty">Penalty Words / Error</label><input type="number" id="ovPenalty" min="0" max="20" value="0"></div><div class="tt-field"><label for="ovFreeErr">Free Mistakes (count)</label><input type="number" id="ovFreeErr" min="0" max="50" value="0"></div><div class="tt-field"><label for="ovFreePct">Free Mistakes (%)</label><input type="number" id="ovFreePct" min="0" max="25" step="0.5" value="0"></div></div></details>
+<div class="tt-hud">
 
-<div class="tt-row-flex no-print"><button type="button" class="btn-sec" id="btnNewPassage">New Passage</button><button type="button" class="btn-sec" id="btnWeakDrill">Weak Key Drill</button><button type="button" class="btn-sec" id="btnPrintPassage" style="display:none">Print Passage (Paper Mode)</button><span id="levelTargetChip" class="muted"></span></div>
+<div class="tt-hud-stats">
+
+<span class="tt-pill tt-pill-time" id="timerDisplay">10:00</span>
+
+<span class="tt-pill" id="liveWpm">WPM: 0</span>
+
+<span class="tt-pill" id="liveAcc">Acc: 100%</span>
+
+<span class="tt-pill" id="liveKeys">Keys: 0</span>
+
+<span class="tt-pill" id="liveBack">BS: 0</span>
+
+<span class="tt-pill" id="levelTargetChip">Level 1</span>
+
+</div>
+
+<div class="tt-hud-acts no-print">
+
+<button type="button" class="btn-sm" id="btnNewPassage">New Passage</button>
+
+<button type="button" class="btn-sm" id="btnWeakDrill">Weak Keys</button>
+
+<button type="button" class="btn-sm" id="btnToggleKb">Hide Keyboard</button>
+
+<button type="button" class="btn-sm" id="btnPrintPassage" style="display:none">Print Passage</button>
+
+<button type="button" class="btn-sm" id="btnFullscreen">Fullscreen</button>
+
+</div>
+
+</div>
 
 <div id="passageBox" class="tt-passage" aria-live="off"></div>
 
-<textarea id="typingInput" class="tt-input" placeholder="Click Start or begin typing here..." spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+<textarea id="typingInput" class="tt-input" placeholder="Click here and start typing — timer starts automatically on your first keystroke..." spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
 
-<div class="tt-bar">
+<div class="tt-action-row no-print">
 
-<div class="tt-stats"><span class="tt-timer" id="timerDisplay">10:00</span><span id="liveWpm">WPM: 0</span><span id="liveAcc">Acc: 100%</span><span id="liveKeys">Keys: 0</span><span id="liveBack">BS: 0</span></div>
+<div class="tt-btns">
 
-<div class="tt-btns"><button type="button" class="btn-pri" id="btnStart">Start</button><button type="button" class="btn-sec" id="btnRestart">Restart</button><button type="button" class="btn-pri" id="btnSubmit">Submit</button><button type="button" class="btn-sec" id="btnFullscreen">Fullscreen</button></div>
+<button type="button" class="btn-pri" id="btnStart">Start</button>
+
+<button type="button" class="btn-pri" id="btnSubmit">Submit & View Report</button>
+
+<button type="button" class="btn-sec" id="btnRestart">Restart</button>
+
+</div>
+
+<span id="persistStatus" class="muted"></span>
 
 </div>
 
 <div id="kbContainer"></div>
 
-<div id="persistStatus" class="tt-status"></div>
+<div class="tt-disc" id="presetDisc">Practice estimate. Check the latest official notification.</div>
 
 <div id="reportContainer"></div>
 
@@ -354,7 +484,7 @@
 
 <div id="tabLearn" class="tt-panel" role="tabpanel">
 
-<div class="tt-grid">
+<div class="tt-grid" style="margin-bottom:12px">
 
 <div class="tt-field"><label for="learnLayout">Lesson Layout</label><select id="learnLayout"><option value="qwerty">English QWERTY</option><option value="inscript">Hindi Mangal InScript</option></select></div>
 
@@ -374,57 +504,57 @@
 
 <div id="progKpis" class="kpi-grid"></div>
 
-<div class="tt-card-box"><h4>Adaptive Levels</h4><div id="progLevels"></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Adaptive Levels</div><div id="progLevels"></div></div>
 
-<div class="tt-card-box"><h4>Weak Keys Analysis (20+ attempts)</h4><div id="progWeakKeys"></div><div id="progHeatKb" style="margin-top:10px"></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Weak Keys Analysis (20+ attempts)</div><div id="progWeakKeys"></div><div id="progHeatKb" style="margin-top:10px"></div></div>
 
-<div class="tt-card-box"><h4>Saved Test History</h4><div style="overflow-x:auto"><table class="tt-tbl"><thead><tr><th>Date</th><th>Exam</th><th>Lang</th><th>Level</th><th>Net WPM</th><th>Accuracy</th><th>Result</th><th>Action</th></tr></thead><tbody id="histBody"></tbody></table></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Saved Test History</div><div style="overflow-x:auto"><table class="tt-tbl"><thead><tr><th>Date</th><th>Exam</th><th>Lang</th><th>Level</th><th>Net WPM</th><th>Accuracy</th><th>Result</th><th>Action</th></tr></thead><tbody id="histBody"></tbody></table></div></div>
 
 </div>
 
 <div id="tabPassages" class="tt-panel" role="tabpanel">
 
-<div class="tt-card-box"><h4>Add Custom Passage</h4><div class="tt-grid"><div class="tt-field"><label for="cpLang">Language</label><select id="cpLang"><option value="en">English</option><option value="hi">Hindi</option></select></div><div class="tt-field"><label for="cpLevel">Difficulty</label><select id="cpLevel"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option></select></div><div class="tt-field"><label for="cpTopic">Topic</label><input type="text" id="cpTopic" maxlength="40" placeholder="e.g. SSC Notice"></div></div><div class="tt-field"><label for="cpText">Passage Text</label><textarea id="cpText" rows="4" placeholder="Paste or write your custom typing passage..."></textarea></div><div class="tt-row-flex" style="margin-top:8px"><button type="button" class="btn-pri" id="btnSaveCp">Save Custom Passage</button><span id="cpMsg" class="tt-status"></span></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Add Custom Passage</div><div class="tt-grid"><div class="tt-field"><label for="cpLang">Language</label><select id="cpLang"><option value="en">English</option><option value="hi">Hindi</option></select></div><div class="tt-field"><label for="cpLevel">Difficulty</label><select id="cpLevel"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option></select></div><div class="tt-field"><label for="cpTopic">Topic</label><input type="text" id="cpTopic" maxlength="40" placeholder="e.g. SSC Notice"></div></div><div class="tt-field" style="margin-top:10px"><label for="cpText">Passage Text</label><textarea id="cpText" rows="4" placeholder="Paste or write your custom typing passage..."></textarea></div><div class="tt-row-flex" style="margin-top:10px"><button type="button" class="btn-pri" id="btnSaveCp">Save Custom Passage</button><span id="cpMsg" class="tt-status"></span></div></div>
 
-<div class="tt-card-box"><h4>Browse Passage Bank (60 Built-in + Custom)</h4><div class="tt-grid"><div class="tt-field"><label for="flLang">Filter Language</label><select id="flLang"><option value="en">English</option><option value="hi">Hindi</option></select></div><div class="tt-field"><label for="flLevel">Difficulty</label><select id="flLevel"><option value="all">All</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div></div><div id="passageList"></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Browse Passage Bank (60 Built-in + Custom)</div><div class="tt-grid" style="margin-bottom:12px"><div class="tt-field"><label for="flLang">Filter Language</label><select id="flLang"><option value="en">English</option><option value="hi">Hindi</option></select></div><div class="tt-field"><label for="flLevel">Difficulty</label><select id="flLevel"><option value="all">All</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div></div><div id="passageList"></div></div>
 
 </div>
 
 <div id="tabSettings" class="tt-panel" role="tabpanel">
 
-<div class="tt-card-box"><h4>Display & Typing Preferences</h4><div class="tt-grid"><div class="tt-field"><label for="setFont">Font Size (px)</label><input type="number" id="setFont" min="14" max="28" value="18"></div><div class="tt-field"><label for="setLine">Line Spacing</label><input type="number" id="setLine" min="1.3" max="2.5" step="0.1" value="1.8"></div><div class="tt-field"><label for="setTheme">Theme</label><select id="setTheme"><option value="light">Light</option><option value="dark">Dark</option></select></div><div class="tt-field"><label for="setSound">Key Click Sound</label><select id="setSound"><option value="0">Off</option><option value="1">On</option></select></div><div class="tt-field"><label for="setHigh">Live Word Highlight</label><select id="setHigh"><option value="1">On (Practice Mode)</option><option value="0">Off</option></select></div><div class="tt-field"><label for="setShift">Shift Keystroke Count</label><select id="setShift"><option value="1">1 Keystroke (Default)</option><option value="2">2 Keystrokes</option></select></div></div><button type="button" class="btn-pri" id="btnSaveSet">Save Settings</button> <span id="setMsg" class="tt-status"></span></div>
+<div class="tt-card-box"><div class="tt-card-h">Display & Typing Preferences</div><div class="tt-grid"><div class="tt-field"><label for="setFont">Font Size (px)</label><input type="number" id="setFont" min="14" max="28" value="18"></div><div class="tt-field"><label for="setLine">Line Spacing</label><input type="number" id="setLine" min="1.3" max="2.5" step="0.1" value="1.8"></div><div class="tt-field"><label for="setTheme">Theme</label><select id="setTheme"><option value="light">Light</option><option value="dark">Dark</option></select></div><div class="tt-field"><label for="setSound">Key Click Sound</label><select id="setSound"><option value="0">Off</option><option value="1">On</option></select></div><div class="tt-field"><label for="setHigh">Live Word Highlight</label><select id="setHigh"><option value="1">On (Practice Mode)</option><option value="0">Off</option></select></div><div class="tt-field"><label for="setShift">Shift Keystroke Count</label><select id="setShift"><option value="1">1 Keystroke (Default)</option><option value="2">2 Keystrokes</option></select></div></div><div class="tt-row-flex" style="margin-top:12px"><button type="button" class="btn-pri" id="btnSaveSet">Save Settings</button><span id="setMsg" class="tt-status"></span></div></div>
 
-<div class="tt-card-box"><h4>Backup, Export & Import (Browser Storage)</h4><p class="muted">Clearing browser data removes your history. Export a backup regularly. Safari may clear inactive site storage after 7 days.</p><div id="storagePersistInfo" class="tt-status"></div><div class="tt-row-flex"><button type="button" class="btn-pri" id="btnExportJson">Export Backup (JSON)</button><button type="button" class="btn-sec" id="btnSetCsv">Export History (CSV)</button><button type="button" class="btn-sec" id="btnReqPersist">Request Persistent Storage</button></div><div class="tt-field" style="margin-top:10px"><label for="inpImportFile">Import JSON Backup File</label><input type="file" id="inpImportFile" accept=".json,application/json"></div><div id="importPreview" class="tt-disc" style="display:none;margin-top:8px"></div><div id="importBtns" class="tt-row-flex" style="display:none"><button type="button" class="btn-pri" id="btnImpMerge">Merge Backup (Recommended)</button><button type="button" class="btn-dng" id="btnImpReplace">Replace All Data</button></div><div id="impMsg" class="tt-status"></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Backup, Export & Import (Browser Storage)</div><p class="muted">Clearing browser data removes your history. Export a backup regularly. Safari may clear inactive site storage after 7 days.</p><div id="storagePersistInfo" class="tt-status"></div><div class="tt-row-flex"><button type="button" class="btn-pri" id="btnExportJson">Export Backup (JSON)</button><button type="button" class="btn-sec" id="btnSetCsv">Export History (CSV)</button><button type="button" class="btn-sec" id="btnReqPersist">Request Persistent Storage</button></div><div class="tt-field" style="margin-top:10px"><label for="inpImportFile">Import JSON Backup File</label><input type="file" id="inpImportFile" accept=".json,application/json"></div><div id="importPreview" class="tt-disc" style="display:none;margin-top:8px"></div><div id="importBtns" class="tt-row-flex" style="display:none;margin-top:8px"><button type="button" class="btn-pri" id="btnImpMerge">Merge Backup (Recommended)</button><button type="button" class="btn-dng" id="btnImpReplace">Replace All Data</button></div><div id="impMsg" class="tt-status"></div></div>
 
-<div class="tt-card-box" style="border-color:#fca5a5"><h4>Clear All Local Data</h4><p class="muted">Export a backup before deleting. Type <strong>DELETE</strong> below to permanently erase all tests, levels, key stats, and custom passages from this browser.</p><div class="tt-row-flex"><button type="button" class="btn-sec" id="btnPreClearExport">Export Backup First</button><input type="text" id="inpClearConfirm" placeholder="Type DELETE to confirm" style="padding:8px 10px;border:1px solid var(--tt-border);border-radius:8px"><button type="button" class="btn-dng" id="btnClearAll">Clear All Data</button></div><div id="clearMsg" class="tt-status"></div></div>
+<div class="tt-card-box" style="border-color:#fca5a5"><div class="tt-card-h">Clear All Local Data</div><p class="muted">Export a backup before deleting. Type <strong>DELETE</strong> below to permanently erase all tests, levels, key stats, and custom passages from this browser.</p><div class="tt-row-flex"><button type="button" class="btn-sec" id="btnPreClearExport">Export Backup First</button><input type="text" id="inpClearConfirm" placeholder="Type DELETE to confirm" style="padding:8px 10px;border:1px solid var(--tt-border);border-radius:8px"><button type="button" class="btn-dng" id="btnClearAll">Clear All Data</button></div><div id="clearMsg" class="tt-status"></div></div>
 
 </div>
 
-</section>
+</div>
 
 <div class="ad-manager-placeholder ad-rectangle"></div>
 
-<section class="tt-guide">
+<div class="tt-guide">
 
 <h2>इस Typing Skill Test टूल की पूरी गाइड</h2>
 
-<p>यह टूल विशेष रूप से भारत की सरकारी नौकरी की टाइपिंग परीक्षाओं (SSC CGL DEST, SSC CHSL LDC/DEO, RRB NTPC CBTST, UPSSSC Junior Assistant, Allahabad High Court JA, UPPSC RO/ARO, UP Police, CAPF, Delhi Police HCM, MP CPCT, Rajasthan LDC और DSSSB) की सटीक तैयारी के लिए बनाया गया है। आपका पूरा डेटा और प्रगति सीधे आपके ब्राउज़र में सुरक्षित रहती है।</p>
+<p>यह टूल भारत की सरकारी नौकरी की टाइपिंग परीक्षाओं (SSC CGL DEST, SSC CHSL LDC/DEO, RRB NTPC CBTST, UPSSSC Junior Assistant, Allahabad High Court JA, UPPSC RO/ARO, UP Police, CAPF, Delhi Police HCM, MP CPCT, Rajasthan LDC और DSSSB) की सटीक तैयारी के लिए बनाया गया है। आपका पूरा डेटा और प्रगति सीधे आपके ब्राउज़र में सुरक्षित रहती है।</p>
 
 <h3>टूल के मुख्य फीचर्स</h3>
 
 <ul>
 
-<li><strong>14 सरकारी परीक्षाओं के Preset:</strong> हर परीक्षा के समय, स्पीड टारगेट (WPM / Key Depressions / KDPH), Backspace नियम (चालू, बंद, मौजूदा शब्द या 2 शब्द), Error Limit और अंक तालिका पहले से सेट हैं। आप <em>Customize Exam Rules</em> से किसी भी नियम को बदलकर भी अभ्यास कर सकते हैं।</li>
+<li><strong>14 सरकारी परीक्षाओं के Preset:</strong> हर परीक्षा के समय, स्पीड टारगेट (WPM / Key Depressions / KDPH), Backspace नियम, Error Limit और अंक तालिका पहले से सेट हैं। जरूरत होने पर <em>Options</em> बटन से किसी भी नियम को बदल सकते हैं।</li>
 
-<li><strong>English QWERTY और Hindi Mangal InScript (Built-in + Device Keyboard):</strong> कंप्यूटर की भाषा बदले बिना सीधे हिंदी मंगल इनस्क्रिप्ट टाइप करें। यदि आपके सिस्टम में पहले से IME या कोई अन्य कीबोर्ड लगा है, तो <em>Device Keyboard</em> विकल्प चुनें।</li>
+<li><strong>English QWERTY और Hindi Mangal InScript:</strong> कंप्यूटर की भाषा बदले बिना सीधे हिंदी मंगल इनस्क्रिप्ट टाइप करें, या पहले से इंस्टॉल IME के लिए <em>Device Keyboard</em> चुनें।</li>
 
-<li><strong>1 से 10 तक अपने आप कठिन होने वाला Adaptive Level सिस्टम:</strong> लगातार 3 टेस्ट में लक्ष्य गति और 95% या अधिक Accuracy लाने पर अगला लेवल खुलता है। Accuracy 85% से कम रहने पर टूल पिछले लेवल पर अभ्यास की सलाह देता है।</li>
+<li><strong>1 से 10 तक अपने आप कठिन होने वाला Adaptive Level:</strong> लगातार 3 टेस्ट में लक्ष्य गति और 95% या अधिक Accuracy लाने पर अगला लेवल खुलता है।</li>
 
-<li><strong>Weak Key Drill और Heatmap:</strong> जिन अक्षरों या मात्राओं में आपकी गलती अधिक या रफ्तार धीमी है (कम से कम 20 प्रयास के बाद), टूल उन्हें पहचानकर उन्हीं से बना विशेष अभ्यास पैसेज तैयार करता है।</li>
+<li><strong>Weak Key Drill और फुल कीबोर्ड:</strong> जिन अक्षरों या मात्राओं में आपकी गलती अधिक या रफ्तार धीमी है (20+ प्रयास के बाद), टूल उन्हीं से विशेष अभ्यास पैसेज तैयार करता है।</li>
 
-<li><strong>पूरी रिपोर्ट और PDF डाउनलोड:</strong> हर टेस्ट के बाद Gross/Net WPM, KDPH, Accuracy %, Full व Half Mistake का अलग ब्योरा, रंग व अंडरलाइन वाला Word Diff, प्रति-मिनट स्पीड ग्राफ और हिंदी मात्राओं सहित साफ PDF डाउनलोड या Print Report की सुविधा मिलती है।</li>
+<li><strong>पूरी रिपोर्ट और PDF डाउनलोड:</strong> Gross/Net WPM, KDPH, Accuracy %, Full व Half Mistake का अलग ब्योरा, Word Diff, प्रति-मिनट स्पीड ग्राफ और हिंदी मात्राओं सहित साफ PDF डाउनलोड या Print Report की सुविधा मिलती है।</li>
 
-<li><strong>JSON Backup Export / Import और CSV:</strong> ब्राउज़र बदलने या डेटा साफ करने से पहले <em>Settings</em> से एक क्लिक में JSON बैकअप डाउनलोड करें। बाद में <em>Merge</em> या <em>Replace</em> से उसे वापस इम्पोर्ट करके ठीक वहीं से आगे बढ़ें जहाँ आपने छोड़ा था।</li>
+<li><strong>JSON Backup Export / Import और CSV:</strong> ब्राउज़र बदलने या डेटा साफ करने से पहले <em>Settings & Backup</em> से JSON बैकअप सेव करें और बाद में <em>Merge</em> या <em>Replace</em> से वहीं से आगे बढ़ें।</li>
 
 </ul>
 
@@ -432,19 +562,19 @@
 
 <ol>
 
-<li><strong>परीक्षा और भाषा चुनें:</strong> <em>Test</em> टैब में अपनी परीक्षा (जैसे SSC CHSL, RRB NTPC या UPSSSC), अपनी Category, भाषा (English या Hindi) और Keyboard Layout चुनें।</li>
+<li><strong>परीक्षा और भाषा चुनें:</strong> सबसे ऊपर दिए <em>Exam</em> और <em>Language & Keyboard</em> से अपनी परीक्षा व भाषा चुनें।</li>
 
-<li><strong>मोड तय करें:</strong> शुरुआत के लिए <em>Practice</em> मोड (लाइव स्पीड और शब्द हाइलाइट के साथ), असली परीक्षा के अभ्यास के लिए <em>Exam</em> मोड (लाइव हिंट व कॉपी-पेस्ट बंद) या कागज़ से देखकर टाइप करने के लिए <em>Paper to Screen</em> मोड चुनें।</li>
+<li><strong>मोड चुनें:</strong> शुरुआती अभ्यास के लिए <em>Practice</em>, असली परीक्षा जैसे माहौल के लिए <em>Exam (Strict)</em> या कागज़ से देखकर टाइप करने के लिए <em>Paper to Screen</em> चुनें।</li>
 
-<li><strong>टाइपिंग शुरू करें:</strong> जैसे ही आप पहली कुंजी दबाएँगे, टाइमर अपने आप शुरू हो जाएगा। समय पूरा होते ही टेस्ट स्वतः जमा हो जाएगा और पूरी रिपोर्ट खुल जाएगी।</li>
+<li><strong>सीधे टाइपिंग शुरू करें:</strong> टाइपिंग बॉक्स में पहली कुंजी दबाते ही टाइमर अपने आप शुरू हो जाएगा। समय पूरा होते ही टेस्ट स्वतः जमा होकर पूरी रिपोर्ट दिख जाएगी।</li>
 
-<li><strong>शुरुआती अभ्यास (Learn Tab):</strong> यदि आप अभी English QWERTY या Hindi Mangal InScript सीख रहे हैं, तो <em>Learn</em> टैब में जाकर Home Row से लेकर संयुक्त अक्षरों तक उँगली गाइड और ऑन-स्क्रीन कीबोर्ड के साथ अभ्यास करें।</li>
+<li><strong>शुरुआती अभ्यास (Learn Keys):</strong> अगर आप QWERTY या Mangal InScript सीख रहे हैं, तो <em>Learn Keys</em> टैब में उँगली गाइड और पूरे ऑन-स्क्रीन कीबोर्ड के साथ अभ्यास करें।</li>
 
-<li><strong>प्रगति देखें और बैकअप रखें:</strong> <em>Progress</em> टैब में अपना पूरा इतिहास, Weak Keys और Summary PDF देखें। हर 7 दिन या 10 टेस्ट के बाद <em>Settings</em> टैब से अपना JSON बैकअप सेव करके रखें।</li>
+<li><strong>प्रगति और बैकअप:</strong> <em>Progress</em> टैब में पूरा इतिहास व Summary PDF देखें और <em>Settings & Backup</em> से नियमित JSON बैकअप डाउनलोड करें।</li>
 
 </ol>
 
-</section>
+</div>
 
 </main>
 
@@ -486,6 +616,12 @@ let settings=S.getSettings();
 
 let currentPreset=P.getPreset(settings.examId||"ssc_chsl_ldc");
 
+let curLang=settings.lang||"en";
+
+let curLayout=settings.layout||"qwerty";
+
+let showKb=!isMobileTouch;
+
 let customPassages=[];
 
 let recentPassageIds=[];
@@ -494,11 +630,9 @@ let currentPassage=null;
 
 let currentLevel=1;
 
-let activeReport=null;
-
 let pendingImportRaw=null;
 
-let testState={running:false,warmup:false,startPerf:0,durationSec:600,timerId:null,draftId:null,keystrokes:0,backspaces:0,minuteMarks:[],keyDeltas:{},lastKeyTime:0,composing:false,lastWordStart:0};
+let testState={running:false,warmup:false,startPerf:0,durationSec:600,timerId:null,draftId:null,keystrokes:0,backspaces:0,minuteMarks:[],keyDeltas:{},lastKeyTime:0};
 
 let audioCtx=null;
 
@@ -506,31 +640,31 @@ function playClick(){if(!settings.sound)return;try{if(!audioCtx)audioCtx=new(win
 
 function applySettingsToUi(){const root=$("ttRoot");if(settings.theme==="dark")root.classList.add("tt-dark");else root.classList.remove("tt-dark");$("passageBox").style.fontSize=settings.fontSize+"px";$("passageBox").style.lineHeight=settings.lineHeight;$("typingInput").style.fontSize=settings.fontSize+"px";$("typingInput").style.lineHeight=settings.lineHeight;$("setFont").value=settings.fontSize;$("setLine").value=settings.lineHeight;$("setTheme").value=settings.theme;$("setSound").value=settings.sound?"1":"0";$("setHigh").value=settings.highlight?"1":"0";$("setShift").value=String(settings.shiftCountsKey||1)}
 
-function populateExamSelect(){const sel=$("selExam");sel.innerHTML="";P.getAllPresets().forEach(p=>{const opt=document.createElement("option");opt.value=p.id;opt.textContent=p.name+" ("+p.category+")";sel.appendChild(opt)});sel.value=currentPreset.id}
+function populateExamSelect(){const sel=$("selExam");sel.innerHTML="";P.getAllPresets().forEach(p=>{const opt=document.createElement("option");opt.value=p.id;opt.textContent=p.name;sel.appendChild(opt)});sel.value=currentPreset.id}
 
 function populateLevelSelect(){const sel=$("selLevel");sel.innerHTML="";P.getAllLevels().forEach(l=>{const opt=document.createElement("option");opt.value=String(l.level);opt.textContent="Level "+l.level+": "+l.name;sel.appendChild(opt)});sel.value=String(currentLevel)}
 
-function populateLayoutsForLang(lang){const sel=$("selLayout");const allowed=currentPreset.layouts&&currentPreset.layouts[lang]?currentPreset.layouts[lang]:null;const list=K.getLayoutsForLang(lang).filter(l=>!allowed||allowed.indexOf(l.id)!==-1||l.id==="device");sel.innerHTML="";list.forEach(l=>{const opt=document.createElement("option");opt.value=l.id;opt.textContent=l.name;sel.appendChild(opt)});if(isMobileTouch&&list.some(l=>l.id==="device"))sel.value="device";else if(list.some(l=>l.id===settings.layout))sel.value=settings.layout;else if(list.length)sel.value=list[0].id}
+function populateLangLaySelect(){const sel=$("selLangLay");sel.innerHTML="";const opts=[];currentPreset.languages.forEach(lg=>{const allowed=currentPreset.layouts&&currentPreset.layouts[lg]?currentPreset.layouts[lg]:null;K.getLayoutsForLang(lg).forEach(ly=>{if(!allowed||allowed.indexOf(ly.id)!==-1||ly.id==="device"){const label=(lg==="hi"?"Hindi - ":"English - ")+(ly.id==="qwerty"?"QWERTY (Built-in)":ly.id==="inscript"?"Mangal InScript (Built-in)":"Device Keyboard (OS)");opts.push({val:lg+"|"+ly.id,label:label})}})});opts.forEach(o=>{const el=document.createElement("option");el.value=o.val;el.textContent=o.label;sel.appendChild(el)});const pref=curLang+"|"+curLayout;if(isMobileTouch&&opts.some(o=>o.val===curLang+"|device"))sel.value=curLang+"|device";else if(opts.some(o=>o.val===pref))sel.value=pref;else if(opts.length)sel.value=opts[0].val;const parts=sel.value.split("|");curLang=parts[0]||"en";curLayout=parts[1]||"qwerty"}
 
 function getEffectivePreset(){const ov={minutes:Number($("inpDur").value)||currentPreset.minutes,backspace:$("ovBackspace").value,errorLimit:$("ovErrLim").value,targetWpm:$("ovTargetWpm").value,penaltyWords:Number($("ovPenalty").value)||0,freeErrors:Number($("ovFreeErr").value)||0,freePercent:Number($("ovFreePct").value)||0};return P.buildPresetWithOverrides(currentPreset.id,ov)}
 
-function syncPresetControls(){const langSel=$("selLang");if(currentPreset.languages.indexOf(langSel.value)===-1)langSel.value=currentPreset.languages[0];populateLayoutsForLang(langSel.value);$("inpDur").value=currentPreset.minutes;$("ovBackspace").value=currentPreset.backspace||"full";$("ovErrLim").value="";$("ovTargetWpm").value="";$("ovPenalty").value=currentPreset.penaltyWords||0;$("ovFreeErr").value=currentPreset.freeErrors||0;$("ovFreePct").value=currentPreset.freePercent||0;$("presetDisc").textContent=P.getDisclaimer()+(currentPreset.note?" | "+currentPreset.note:"");updateFontClass();loadLevelForCurrent().then(()=>{updateTargetChip();loadFreshPassage();renderOnScreenKb()})}
+function syncPresetControls(){populateLangLaySelect();$("inpDur").value=currentPreset.minutes;$("ovBackspace").value=currentPreset.backspace||"full";$("ovErrLim").value="";$("ovTargetWpm").value="";$("ovPenalty").value=currentPreset.penaltyWords||0;$("ovFreeErr").value=currentPreset.freeErrors||0;$("ovFreePct").value=currentPreset.freePercent||0;$("presetDisc").textContent=P.getDisclaimer()+(currentPreset.note?" | "+currentPreset.note:"");updateFontClass();loadLevelForCurrent().then(()=>{updateTargetChip();loadFreshPassage();renderOnScreenKb()})}
 
-function updateFontClass(){const hi=$("selLang").value==="hi";$("passageBox").classList.toggle("hi-font",hi);$("typingInput").classList.toggle("hi-font",hi)}
+function updateFontClass(){const hi=curLang==="hi";$("passageBox").classList.toggle("hi-font",hi);$("typingInput").classList.toggle("hi-font",hi)}
 
-function updateTargetChip(){const lang=$("selLang").value;const baseTarget=currentPreset.target&&typeof currentPreset.target==="object"?(currentPreset.target[lang]||30):(currentPreset.target||30);const baseWpm=currentPreset.targetType==="wpm"?baseTarget:30;const lvTarget=E.calcLevelTarget(baseWpm,currentLevel);$("levelTargetChip").textContent="Level "+currentLevel+" Goal: "+lvTarget+" Net WPM @ 95%+ Acc"}
+function updateTargetChip(){const baseTarget=currentPreset.target&&typeof currentPreset.target==="object"?(currentPreset.target[curLang]||30):(currentPreset.target||30);const baseWpm=currentPreset.targetType==="wpm"?baseTarget:30;const lvTarget=E.calcLevelTarget(baseWpm,currentLevel);$("levelTargetChip").textContent="L"+currentLevel+" Goal: "+lvTarget+" WPM"}
 
-function loadLevelForCurrent(){return S.getLevelState($("selLang").value,$("selLayout").value).then(st=>{currentLevel=st.level||1;$("selLevel").value=String(currentLevel);return st})}
+function loadLevelForCurrent(){return S.getLevelState(curLang,curLayout).then(st=>{currentLevel=st.level||1;$("selLevel").value=String(currentLevel);return st})}
 
 function renderPassageBox(){const box=$("passageBox");const mode=$("selMode").value;if(mode==="paper"){box.style.display="none";$("btnPrintPassage").style.display="inline-block";return}box.style.display="block";$("btnPrintPassage").style.display="none";if(!currentPassage){box.textContent="";return}const refWords=E.splitWords(currentPassage.text);const typedWords=E.splitWords($("typingInput").value);const showHints=mode==="practice"&&settings.highlight;box.innerHTML="";refWords.forEach((w,idx)=>{const sp=document.createElement("span");sp.className="tt-w";sp.textContent=w;if(showHints){if(idx<typedWords.length)sp.classList.add(typedWords[idx]===w?"tt-w-ok":"tt-w-err");else if(idx===typedWords.length)sp.classList.add("tt-w-cur")}box.appendChild(sp);box.appendChild(document.createTextNode(" "))});const curEl=box.querySelector(".tt-w-cur");if(curEl)curEl.scrollIntoView({block:"nearest"})}
 
-function loadFreshPassage(customText){const lang=$("selLang").value;const mins=Number($("inpDur").value)||10;const lvSpec=P.getLevelSpec(currentLevel);if(customText){currentPassage={id:"drill-"+Date.now(),lang:lang,level:lvSpec.passageLevel,topic:"Custom / Drill",text:customText,wordCount:B.countWords(customText)}}else{currentPassage=B.buildPassageForDuration(lang,lvSpec.passageLevel,mins,recentPassageIds,customPassages);if(currentPassage&&currentPassage.id){recentPassageIds.push(currentPassage.id);if(recentPassageIds.length>15)recentPassageIds=recentPassageIds.slice(-15)}}resetTestState();renderPassageBox()}
+function loadFreshPassage(customText){const mins=Number($("inpDur").value)||10;const lvSpec=P.getLevelSpec(currentLevel);if(customText){currentPassage={id:"drill-"+Date.now(),lang:curLang,level:lvSpec.passageLevel,topic:"Custom / Drill",text:customText,wordCount:B.countWords(customText)}}else{currentPassage=B.buildPassageForDuration(curLang,lvSpec.passageLevel,mins,recentPassageIds,customPassages);if(currentPassage&&currentPassage.id){recentPassageIds.push(currentPassage.id);if(recentPassageIds.length>15)recentPassageIds=recentPassageIds.slice(-15)}}resetTestState();renderPassageBox()}
 
 function fmtClock(sec){const s=Math.max(0,Math.ceil(sec));const m=Math.floor(s/60);const r=s%60;return String(m).padStart(2,"0")+":"+String(r).padStart(2,"0")}
 
-function resetTestState(){if(testState.timerId)clearInterval(testState.timerId);if(testState.draftId)clearInterval(testState.draftId);const mins=Math.max(1,Number($("inpDur").value)||10);testState={running:false,warmup:false,startPerf:0,durationSec:mins*60,timerId:null,draftId:null,keystrokes:0,backspaces:0,minuteMarks:[],keyDeltas:{},lastKeyTime:0,composing:false,lastWordStart:0};$("typingInput").value="";$("typingInput").disabled=false;$("timerDisplay").textContent=fmtClock(testState.durationSec);const isExam=$("selMode").value==="exam";$("liveWpm").style.display=isExam?"none":"inline";$("liveAcc").style.display=isExam?"none":"inline";$("liveWpm").textContent="WPM: 0";$("liveAcc").textContent="Acc: 100%";$("liveKeys").textContent="Keys: 0";$("liveBack").textContent="BS: 0"}
+function resetTestState(){if(testState.timerId)clearInterval(testState.timerId);if(testState.draftId)clearInterval(testState.draftId);const mins=Math.max(1,Number($("inpDur").value)||10);testState={running:false,warmup:false,startPerf:0,durationSec:mins*60,timerId:null,draftId:null,keystrokes:0,backspaces:0,minuteMarks:[],keyDeltas:{},lastKeyTime:0};$("typingInput").value="";$("typingInput").disabled=false;$("timerDisplay").textContent=fmtClock(testState.durationSec);const isExam=$("selMode").value==="exam";$("liveWpm").style.display=isExam?"none":"inline-block";$("liveAcc").style.display=isExam?"none":"inline-block";$("liveWpm").textContent="WPM: 0";$("liveAcc").textContent="Acc: 100%";$("liveKeys").textContent="Keys: 0";$("liveBack").textContent="BS: 0"}
 
-function startTestTimer(){if(testState.running)return;const warmMin=Number($("selWarmup").value)||0;if(warmMin>0&&!testState.warmup){testState.warmup=true;testState.running=true;testState.durationSec=warmMin*60;testState.startPerf=performance.now();testState.timerId=setInterval(tickTimer,250);return}testState.running=true;testState.durationSec=Math.max(1,Number($("inpDur").value)||10)*60;testState.startPerf=performance.now();testState.lastKeyTime=testState.startPerf;testState.timerId=setInterval(tickTimer,250);testState.draftId=setInterval(()=>{if(testState.running&&!testState.warmup){S.saveDraft({examId:currentPreset.id,lang:$("selLang").value,layout:$("selLayout").value,mode:$("selMode").value,passage:currentPassage?currentPassage.text:"",typed:$("typingInput").value,keystrokes:testState.keystrokes,backspaces:testState.backspaces})}},5000)}
+function startTestTimer(){if(testState.running)return;const warmMin=Number($("selWarmup").value)||0;if(warmMin>0&&!testState.warmup){testState.warmup=true;testState.running=true;testState.durationSec=warmMin*60;testState.startPerf=performance.now();testState.timerId=setInterval(tickTimer,250);return}testState.running=true;testState.durationSec=Math.max(1,Number($("inpDur").value)||10)*60;testState.startPerf=performance.now();testState.lastKeyTime=testState.startPerf;testState.timerId=setInterval(tickTimer,250);testState.draftId=setInterval(()=>{if(testState.running&&!testState.warmup){S.saveDraft({examId:currentPreset.id,lang:curLang,layout:curLayout,mode:$("selMode").value,passage:currentPassage?currentPassage.text:"",typed:$("typingInput").value,keystrokes:testState.keystrokes,backspaces:testState.backspaces})}},5000)}
 
 function tickTimer(){const elapsed=(performance.now()-testState.startPerf)/1000;const rem=testState.durationSec-elapsed;if(testState.warmup){$("timerDisplay").textContent="W "+fmtClock(rem);if(rem<=0){clearInterval(testState.timerId);testState.warmup=false;testState.running=false;$("selWarmup").value="0";resetTestState();alert("Warm-up complete. Press any key to start the main test.")}return}$("timerDisplay").textContent=fmtClock(rem);const minIdx=Math.floor(elapsed/60);if(minIdx>testState.minuteMarks.length&&elapsed>=60){const curWpm=Math.round((testState.keystrokes/5)/(elapsed/60));testState.minuteMarks.push({min:testState.minuteMarks.length+1,wpm:curWpm})}if($("selMode").value!=="exam"&&elapsed>1){const gw=Math.round((testState.keystrokes/5)/(elapsed/60));$("liveWpm").textContent="WPM: "+gw;const refW=E.splitWords(currentPassage?currentPassage.text:"");const typW=E.splitWords($("typingInput").value);let ok=0;for(let i=0;i<typW.length;i++){if(typW[i]===refW[i])ok++}const acc=typW.length?Math.round((ok/typW.length)*100):100;$("liveAcc").textContent="Acc: "+acc+"%"}if(rem<=0)submitTest(true)}
 
@@ -540,15 +674,15 @@ function canUseBackspace(val,pos){const rule=$("ovBackspace").value;if(rule==="o
 
 function insertAtCursor(el,str){const s=el.selectionStart;const e=el.selectionEnd;const v=el.value;el.value=v.slice(0,s)+str+v.slice(e);const np=s+str.length;el.selectionStart=el.selectionEnd=np}
 
-function handleTypingKeydown(ev){if($("selMode").value==="exam"&&(ev.ctrlKey||ev.metaKey)&&["c","v","x","a"].indexOf(ev.key.toLowerCase())!==-1){ev.preventDefault();return}if(ev.key==="Backspace"){const el=$("typingInput");if(!canUseBackspace(el.value,el.selectionStart)){ev.preventDefault();return}testState.backspaces++;$("liveBack").textContent="BS: "+testState.backspaces;return}if(ev.ctrlKey||ev.metaKey||ev.altKey)return;const layout=$("selLayout").value;if(layout==="device"||isMobileTouch)return;const mapped=K.mapKeyEvent(layout,ev.code,ev.shiftKey);if(mapped===null)return;ev.preventDefault();if(!testState.running)startTestTimer();insertAtCursor($("typingInput"),mapped);const inc=ev.shiftKey&&Number(settings.shiftCountsKey)===2?2:1;testState.keystrokes+=inc;$("liveKeys").textContent="Keys: "+testState.keystrokes;playClick();const refTxt=currentPassage?currentPassage.text:"";const idx=$("typingInput").value.length-1;const expected=refTxt[idx]||"";recordKeySample(mapped,expected&&mapped!==expected);renderPassageBox();renderOnScreenKb(ev.code)}
+function handleTypingKeydown(ev){if($("selMode").value==="exam"&&(ev.ctrlKey||ev.metaKey)&&["c","v","x","a"].indexOf(ev.key.toLowerCase())!==-1){ev.preventDefault();return}if(ev.key==="Backspace"){const el=$("typingInput");if(!canUseBackspace(el.value,el.selectionStart)){ev.preventDefault();return}testState.backspaces++;$("liveBack").textContent="BS: "+testState.backspaces;renderOnScreenKb("Backspace");return}if(ev.ctrlKey||ev.metaKey||ev.altKey)return;if(curLayout==="device"||isMobileTouch)return;const mapped=K.mapKeyEvent(curLayout,ev.code,ev.shiftKey);if(mapped===null)return;ev.preventDefault();if(!testState.running)startTestTimer();insertAtCursor($("typingInput"),mapped);const inc=ev.shiftKey&&Number(settings.shiftCountsKey)===2?2:1;testState.keystrokes+=inc;$("liveKeys").textContent="Keys: "+testState.keystrokes;playClick();const refTxt=currentPassage?currentPassage.text:"";const idx=$("typingInput").value.length-1;const expected=refTxt[idx]||"";recordKeySample(mapped,expected&&mapped!==expected);renderPassageBox();renderOnScreenKb(ev.code)}
 
-function handleTypingInput(){if(!testState.running&&$("typingInput").value.length>0)startTestTimer();const layout=$("selLayout").value;if(layout==="device"||isMobileTouch){testState.keystrokes=Math.max(testState.keystrokes,$("typingInput").value.length);$("liveKeys").textContent="Keys: "+testState.keystrokes}renderPassageBox()}
+function handleTypingInput(){if(!testState.running&&$("typingInput").value.length>0)startTestTimer();if(curLayout==="device"||isMobileTouch){testState.keystrokes=Math.max(testState.keystrokes,$("typingInput").value.length);$("liveKeys").textContent="Keys: "+testState.keystrokes}renderPassageBox()}
 
-function submitTest(auto){if(!currentPassage)return;const typed=$("typingInput").value;if(!typed.trim()&&!auto){alert("Type at least one word before submitting.");return}if(testState.timerId)clearInterval(testState.timerId);if(testState.draftId)clearInterval(testState.draftId);const elapsedSec=testState.startPerf?Math.max(1,(performance.now()-testState.startPerf)/1000):60;const finalSec=auto?testState.durationSec:Math.min(testState.durationSec,elapsedSec);testState.running=false;$("typingInput").disabled=true;S.clearDraft();const effPreset=getEffectivePreset();const lang=$("selLang").value;const layout=$("selLayout").value;const mode=$("selMode").value;const cat=$("selCat").value;const res=E.evaluateTest({passage:currentPassage.text,typed:typed,durationSec:finalSec,keystrokes:Math.max(testState.keystrokes,typed.length),backspaces:testState.backspaces,lang:lang,category:cat,preset:effPreset});const deltasArr=Object.values(testState.keyDeltas);const record=Object.assign({},res,{examId:effPreset.id,examName:effPreset.name,category:cat,layout:layout,mode:mode,level:currentLevel,minuteWpm:testState.minuteMarks.length?testState.minuteMarks:[{min:1,wpm:Math.round(res.netWpm)}],keyDeltas:deltasArr});Promise.all([S.getAllTests(),S.saveTest(record),S.recordKeyStats(lang,layout,deltasArr),S.getLevelState(lang,layout)]).then(arr=>{const oldTests=arr[0];const saved=arr[1];const lvState=arr[3];activeReport=saved;const prevSame=oldTests.find(t=>t.lang===lang&&t.layout===layout)||null;const newHist=(lvState.history||[]).concat([{level:currentLevel,netWpm:saved.netWpm,accuracy:saved.accuracy,at:saved.createdAt}]).slice(-30);const baseWpm=effPreset.targetType==="wpm"&&effPreset.target?(effPreset.target[lang]||30):30;const prog=E.evaluateLevelProgress(newHist,currentLevel,baseWpm);const nextLvState={lang:lang,layout:layout,level:prog.action==="up"?prog.nextLevel:currentLevel,history:newHist};S.saveLevelState(nextLvState).then(()=>{if(prog.action==="up"){currentLevel=prog.nextLevel;$("selLevel").value=String(currentLevel);$("levelBannerTxt").textContent="Level Up! Unlocked Level "+currentLevel+" ("+P.getLevelSpec(currentLevel).name+").";$("levelBanner").classList.add("show")}else if(prog.action==="suggest_down"){$("levelBannerTxt").textContent="Accuracy below 85% in last 3 tests. Consider practicing Level "+prog.suggestedLevel+" for steady control.";$("levelBanner").classList.add("show")}updateTargetChip()});S.getKeyStats(lang,layout).then(ks=>{const weak=E.scoreWeakKeys(ks);$("reportContainer").innerHTML=R.renderReportHtml(saved,{prevTest:prevSame,weakKeys:weak});bindReportActions(saved,weak,prevSame);$("reportContainer").scrollIntoView({behavior:"smooth"})});if(oldTests.length===0){S.requestPersistence().then(st=>{$("persistStatus").textContent=st.persisted?"Browser persistent storage granted. Your history is protected from automatic eviction.":"Standard browser storage active. Export a JSON backup regularly."})}checkBackupReminder();refreshProgressTab()})}
+function submitTest(auto){if(!currentPassage)return;const typed=$("typingInput").value;if(!typed.trim()&&!auto){alert("Type at least one word before submitting.");return}if(testState.timerId)clearInterval(testState.timerId);if(testState.draftId)clearInterval(testState.draftId);const elapsedSec=testState.startPerf?Math.max(1,(performance.now()-testState.startPerf)/1000):60;const finalSec=auto?testState.durationSec:Math.min(testState.durationSec,elapsedSec);testState.running=false;$("typingInput").disabled=true;S.clearDraft();const effPreset=getEffectivePreset();const mode=$("selMode").value;const cat=$("selCat").value;const res=E.evaluateTest({passage:currentPassage.text,typed:typed,durationSec:finalSec,keystrokes:Math.max(testState.keystrokes,typed.length),backspaces:testState.backspaces,lang:curLang,category:cat,preset:effPreset});const deltasArr=Object.values(testState.keyDeltas);const record=Object.assign({},res,{examId:effPreset.id,examName:effPreset.name,category:cat,layout:curLayout,mode:mode,level:currentLevel,minuteWpm:testState.minuteMarks.length?testState.minuteMarks:[{min:1,wpm:Math.round(res.netWpm)}],keyDeltas:deltasArr});Promise.all([S.getAllTests(),S.saveTest(record),S.recordKeyStats(curLang,curLayout,deltasArr),S.getLevelState(curLang,curLayout)]).then(arr=>{const oldTests=arr[0];const saved=arr[1];const lvState=arr[3];const prevSame=oldTests.find(t=>t.lang===curLang&&t.layout===curLayout)||null;const newHist=(lvState.history||[]).concat([{level:currentLevel,netWpm:saved.netWpm,accuracy:saved.accuracy,at:saved.createdAt}]).slice(-30);const baseWpm=effPreset.targetType==="wpm"&&effPreset.target?(effPreset.target[curLang]||30):30;const prog=E.evaluateLevelProgress(newHist,currentLevel,baseWpm);const nextLvState={lang:curLang,layout:curLayout,level:prog.action==="up"?prog.nextLevel:currentLevel,history:newHist};S.saveLevelState(nextLvState).then(()=>{if(prog.action==="up"){currentLevel=prog.nextLevel;$("selLevel").value=String(currentLevel);$("levelBannerTxt").textContent="Level Up! Unlocked Level "+currentLevel+" ("+P.getLevelSpec(currentLevel).name+").";$("levelBanner").classList.add("show")}else if(prog.action==="suggest_down"){$("levelBannerTxt").textContent="Accuracy below 85% in last 3 tests. Consider practicing Level "+prog.suggestedLevel+" for steady control.";$("levelBanner").classList.add("show")}updateTargetChip()});S.getKeyStats(curLang,curLayout).then(ks=>{const weak=E.scoreWeakKeys(ks);$("reportContainer").innerHTML=R.renderReportHtml(saved,{prevTest:prevSame,weakKeys:weak});bindReportActions(saved,weak,prevSame);$("reportContainer").scrollIntoView({behavior:"smooth"})});if(oldTests.length===0){S.requestPersistence().then(st=>{$("persistStatus").textContent=st.persisted?"Persistent storage active.":"Export a JSON backup regularly."})}checkBackupReminder();refreshProgressTab()})}
 
 function bindReportActions(rep,weak,prev){const pdfBtn=$("reportContainer").querySelector('[data-act="pdf-test"]');const prBtn=$("reportContainer").querySelector('[data-act="print-rep"]');if(pdfBtn)pdfBtn.addEventListener("click",()=>{pdfBtn.disabled=true;pdfBtn.textContent="Generating PDF...";R.downloadTestPdf(rep,weak,prev).catch(err=>alert(err.message)).finally(()=>{pdfBtn.disabled=false;pdfBtn.textContent="Download PDF"})});if(prBtn)prBtn.addEventListener("click",R.printReport)}
 
-function renderOnScreenKb(activeCode){const box=$("kbContainer");const mode=$("selMode").value;const layout=$("selLayout").value;if(mode==="exam"||layout==="device"||isMobileTouch){box.innerHTML="";return}box.innerHTML=K.renderKeyboardHtml(layout,{activeCode:activeCode||""})}
+function renderOnScreenKb(activeCode){const box=$("kbContainer");const mode=$("selMode").value;const btn=$("btnToggleKb");if(mode==="exam"||curLayout==="device"||isMobileTouch||!showKb){box.innerHTML="";btn.textContent="Show Keyboard";return}btn.textContent="Hide Keyboard";box.innerHTML=K.renderKeyboardHtml(curLayout,{activeCode:activeCode||""})}
 
 function initLearnTab(){const lay=$("learnLayout").value;const lessons=K.getLearnLessons(lay);const sel=$("learnLesson");sel.innerHTML="";lessons.forEach(l=>{const opt=document.createElement("option");opt.value=l.id;opt.textContent=l.title;sel.appendChild(opt)});loadLearnLesson()}
 
@@ -558,9 +692,9 @@ function updateLearnVisual(target,typed,lay){const box=$("learnTarget");box.inne
 
 function handleLearnKeydown(ev){if(ev.key==="Backspace"||ev.ctrlKey||ev.metaKey||ev.altKey)return;const lay=$("learnLayout").value;if(isMobileTouch)return;const mapped=K.mapKeyEvent(lay,ev.code,ev.shiftKey);if(mapped===null)return;ev.preventDefault();insertAtCursor($("learnInput"),mapped);playClick();const lessons=K.getLearnLessons(lay);const les=lessons.find(l=>l.id===$("learnLesson").value)||lessons[0];updateLearnVisual(les.text,$("learnInput").value,lay)}
 
-function refreshProgressTab(){Promise.all([S.getAllTests(),S.getKeyStats($("selLang").value,$("selLayout").value),S.getLevelState("en","qwerty"),S.getLevelState("hi","inscript")]).then(res=>{const tests=res[0];const ks=res[1];const lvEn=res[2];const lvHi=res[3];const avgWpm=tests.length?Math.round(tests.reduce((s,t)=>s+(t.netWpm||0),0)/tests.length*100)/100:0;const bestWpm=tests.length?Math.max.apply(null,tests.map(t=>t.netWpm||0)):0;const avgAcc=tests.length?Math.round(tests.reduce((s,t)=>s+(t.accuracy||0),0)/tests.length*100)/100:0;$("progKpis").innerHTML='<div class="kpi-card"><span>Total Tests</span><strong>'+tests.length+'</strong></div><div class="kpi-card"><span>Avg Net WPM</span><strong>'+avgWpm+'</strong></div><div class="kpi-card"><span>Best Net WPM</span><strong>'+bestWpm+'</strong></div><div class="kpi-card"><span>Avg Accuracy</span><strong>'+avgAcc+'%</strong></div>';$("progLevels").textContent="English (QWERTY): Level "+lvEn.level+" / 10   |   Hindi (InScript): Level "+lvHi.level+" / 10";const weak=E.scoreWeakKeys(ks);const wkBox=$("progWeakKeys");wkBox.innerHTML="";if(!weak.length){wkBox.textContent="Complete more tests (20+ attempts per key) to see your weak keys heatmap."}else{const wrap=document.createElement("div");wrap.className="wk-chips";weak.slice(0,10).forEach(k=>{const sp=document.createElement("span");sp.className="wk-chip";sp.textContent=k.key+" ("+k.errorPct+"% err, "+k.avgMs+"ms)";wrap.appendChild(sp)});wkBox.appendChild(wrap);const hMap={};weak.forEach(k=>{hMap[k.key]=k.score});$("progHeatKb").innerHTML=$("selLayout").value!=="device"?K.renderKeyboardHtml($("selLayout").value,{heatMap:hMap}):""}const tb=$("histBody");tb.innerHTML="";if(!tests.length){const tr=document.createElement("tr");const td=document.createElement("td");td.colSpan=8;td.textContent="No tests saved yet.";tr.appendChild(td);tb.appendChild(tr);return}tests.slice(0,50).forEach(t=>{const tr=document.createElement("tr");const cells=[R.fmtDate(t.createdAt),t.examName||t.examId||"Practice",String(t.lang||"en").toUpperCase(),"L"+(t.level||1),String(t.netWpm||0),(t.accuracy||0)+"%",t.qualified===true?"Qualified":t.qualified===false?"Not Qualified":"Practice"];cells.forEach(c=>{const td=document.createElement("td");td.textContent=c;tr.appendChild(td)});const actTd=document.createElement("td");const vBtn=document.createElement("button");vBtn.type="button";vBtn.className="btn-sec";vBtn.textContent="View";vBtn.addEventListener("click",()=>{switchTab("tabTest");$("reportContainer").innerHTML=R.renderReportHtml(t,{weakKeys:weak});bindReportActions(t,weak,null);$("reportContainer").scrollIntoView({behavior:"smooth"})});const dBtn=document.createElement("button");dBtn.type="button";dBtn.className="btn-dng";dBtn.style.marginLeft="6px";dBtn.textContent="Del";dBtn.addEventListener("click",()=>{if(confirm("Delete this test record?"))S.deleteTest(t.id).then(refreshProgressTab)});actTd.appendChild(vBtn);actTd.appendChild(dBtn);tr.appendChild(actTd);tb.appendChild(tr)})})}
+function refreshProgressTab(){Promise.all([S.getAllTests(),S.getKeyStats(curLang,curLayout),S.getLevelState("en","qwerty"),S.getLevelState("hi","inscript")]).then(res=>{const tests=res[0];const ks=res[1];const lvEn=res[2];const lvHi=res[3];const avgWpm=tests.length?Math.round(tests.reduce((s,t)=>s+(t.netWpm||0),0)/tests.length*100)/100:0;const bestWpm=tests.length?Math.max.apply(null,tests.map(t=>t.netWpm||0)):0;const avgAcc=tests.length?Math.round(tests.reduce((s,t)=>s+(t.accuracy||0),0)/tests.length*100)/100:0;$("progKpis").innerHTML='<div class="kpi-card"><span>Total Tests</span><strong>'+tests.length+'</strong></div><div class="kpi-card"><span>Avg Net WPM</span><strong>'+avgWpm+'</strong></div><div class="kpi-card"><span>Best Net WPM</span><strong>'+bestWpm+'</strong></div><div class="kpi-card"><span>Avg Accuracy</span><strong>'+avgAcc+'%</strong></div>';$("progLevels").textContent="English (QWERTY): Level "+lvEn.level+" / 10   |   Hindi (InScript): Level "+lvHi.level+" / 10";const weak=E.scoreWeakKeys(ks);const wkBox=$("progWeakKeys");wkBox.innerHTML="";if(!weak.length){wkBox.textContent="Complete more tests (20+ attempts per key) to see your weak keys heatmap.";$("progHeatKb").innerHTML=""}else{const wrap=document.createElement("div");wrap.className="wk-chips";weak.slice(0,10).forEach(k=>{const sp=document.createElement("span");sp.className="wk-chip";sp.textContent=k.key+" ("+k.errorPct+"% err, "+k.avgMs+"ms)";wrap.appendChild(sp)});wkBox.appendChild(wrap);const hMap={};weak.forEach(k=>{hMap[k.key]=k.score});$("progHeatKb").innerHTML=curLayout!=="device"?K.renderKeyboardHtml(curLayout,{heatMap:hMap}):""}const tb=$("histBody");tb.innerHTML="";if(!tests.length){const tr=document.createElement("tr");const td=document.createElement("td");td.colSpan=8;td.textContent="No tests saved yet.";tr.appendChild(td);tb.appendChild(tr);return}tests.slice(0,50).forEach(t=>{const tr=document.createElement("tr");const cells=[R.fmtDate(t.createdAt),t.examName||t.examId||"Practice",String(t.lang||"en").toUpperCase(),"L"+(t.level||1),String(t.netWpm||0),(t.accuracy||0)+"%",t.qualified===true?"Qualified":t.qualified===false?"Not Qualified":"Practice"];cells.forEach(c=>{const td=document.createElement("td");td.textContent=c;tr.appendChild(td)});const actTd=document.createElement("td");const vBtn=document.createElement("button");vBtn.type="button";vBtn.className="btn-sm";vBtn.textContent="View";vBtn.addEventListener("click",()=>{switchTab("tabTest");$("reportContainer").innerHTML=R.renderReportHtml(t,{weakKeys:weak});bindReportActions(t,weak,null);$("reportContainer").scrollIntoView({behavior:"smooth"})});const dBtn=document.createElement("button");dBtn.type="button";dBtn.className="btn-dng";dBtn.style.marginLeft="6px";dBtn.style.padding="6px 10px";dBtn.textContent="Del";dBtn.addEventListener("click",()=>{if(confirm("Delete this test record?"))S.deleteTest(t.id).then(refreshProgressTab)});actTd.appendChild(vBtn);actTd.appendChild(dBtn);tr.appendChild(actTd);tb.appendChild(tr)})})}
 
-function renderPassageBank(){S.getCustomPassages().then(cp=>{customPassages=cp;const lang=$("flLang").value;const lv=$("flLevel").value;let list=B.getAllPassages(lang,cp);if(lv!=="all")list=list.filter(p=>p.level===lv);const box=$("passageList");box.innerHTML="";list.forEach(p=>{const card=document.createElement("div");card.className="tt-card-box";const head=document.createElement("div");head.className="tt-row-flex";const title=document.createElement("strong");title.textContent=(p.custom?"[Custom] ":"")+p.topic+" ("+p.level+", "+B.countWords(p.text)+" words)";const useBtn=document.createElement("button");useBtn.type="button";useBtn.className="btn-pri";useBtn.textContent="Practice This";useBtn.addEventListener("click",()=>{$("selLang").value=p.lang;populateLayoutsForLang(p.lang);updateFontClass();switchTab("tabTest");loadFreshPassage(p.text)});head.appendChild(title);head.appendChild(useBtn);if(p.custom){const delBtn=document.createElement("button");delBtn.type="button";delBtn.className="btn-dng";delBtn.textContent="Delete";delBtn.addEventListener("click",()=>{S.deleteCustomPassage(p.id).then(renderPassageBank)});head.appendChild(delBtn)}const preview=document.createElement("p");preview.className="muted";preview.textContent=p.text.slice(0,180)+(p.text.length>180?"...":"");card.appendChild(head);card.appendChild(preview);box.appendChild(card)})})}
+function renderPassageBank(){S.getCustomPassages().then(cp=>{customPassages=cp;const lang=$("flLang").value;const lv=$("flLevel").value;let list=B.getAllPassages(lang,cp);if(lv!=="all")list=list.filter(p=>p.level===lv);const box=$("passageList");box.innerHTML="";list.forEach(p=>{const card=document.createElement("div");card.className="tt-card-box";const head=document.createElement("div");head.className="tt-row-flex";const title=document.createElement("strong");title.textContent=(p.custom?"[Custom] ":"")+p.topic+" ("+p.level+", "+B.countWords(p.text)+" words)";const useBtn=document.createElement("button");useBtn.type="button";useBtn.className="btn-pri";useBtn.textContent="Practice This";useBtn.addEventListener("click",()=>{curLang=p.lang;curLayout=p.lang==="hi"?"inscript":"qwerty";populateLangLaySelect();updateFontClass();switchTab("tabTest");loadFreshPassage(p.text)});head.appendChild(title);head.appendChild(useBtn);if(p.custom){const delBtn=document.createElement("button");delBtn.type="button";delBtn.className="btn-dng";delBtn.textContent="Delete";delBtn.addEventListener("click",()=>{S.deleteCustomPassage(p.id).then(renderPassageBank)});head.appendChild(delBtn)}const preview=document.createElement("p");preview.className="muted";preview.textContent=p.text.slice(0,180)+(p.text.length>180?"...":"");card.appendChild(head);card.appendChild(preview);box.appendChild(card)})})}
 
 function triggerDownload(filename,content,mime){const blob=new Blob([content],{type:mime});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=filename;document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(()=>URL.revokeObjectURL(url),1000)}
 
@@ -568,7 +702,7 @@ function doExportJson(){S.exportBackup().then(payload=>{triggerDownload(S.getBac
 
 function doExportCsv(){S.getAllTests().then(tests=>{if(!tests.length){alert("No test records to export.");return}triggerDownload("typing-history-"+new Date().toISOString().slice(0,10)+".csv",S.exportCsv(tests),"text/csv;charset=utf-8")})}
 
-function startWeakKeyDrill(){const lang=$("selLang").value;const layout=$("selLayout").value;S.getKeyStats(lang,layout).then(ks=>{const weak=E.scoreWeakKeys(ks);if(!weak.length){alert("Type at least 20 attempts per key to generate an automatic Weak Key Drill.");return}const pool=B.getWordPool(lang,customPassages);const drill=E.buildWeakKeyDrill(weak,pool,60);if(!drill){alert("Not enough matching words for current weak keys.");return}switchTab("tabTest");loadFreshPassage(drill)})}
+function startWeakKeyDrill(){S.getKeyStats(curLang,curLayout).then(ks=>{const weak=E.scoreWeakKeys(ks);if(!weak.length){alert("Type at least 20 attempts per key to generate an automatic Weak Key Drill.");return}const pool=B.getWordPool(curLang,customPassages);const drill=E.buildWeakKeyDrill(weak,pool,60);if(!drill){alert("Not enough matching words for current weak keys.");return}switchTab("tabTest");loadFreshPassage(drill)})}
 
 function checkBackupReminder(){S.shouldRemindBackup().then(r=>{if(r.remind){$("backupBannerTxt").textContent="Backup Reminder: "+r.reason+" Export a JSON backup to protect your progress.";$("backupBanner").classList.add("show")}else{$("backupBanner").classList.remove("show")}})}
 
@@ -576,11 +710,13 @@ function switchTab(id){document.querySelectorAll(".tt-tab").forEach(b=>{const on
 
 document.querySelectorAll(".tt-tab").forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.tab)));
 
+$("btnToggleAdv").addEventListener("click",()=>{const open=$("advBox").classList.toggle("open");$("btnToggleAdv").setAttribute("aria-expanded",open?"true":"false");$("btnToggleAdv").textContent=open?"Options \u25B4":"Options \u25BE"});
+
+$("btnToggleKb").addEventListener("click",()=>{showKb=!showKb;renderOnScreenKb()});
+
 $("selExam").addEventListener("change",()=>{currentPreset=P.getPreset($("selExam").value);S.saveSettings({examId:currentPreset.id});syncPresetControls()});
 
-$("selLang").addEventListener("change",()=>{populateLayoutsForLang($("selLang").value);S.saveSettings({lang:$("selLang").value,layout:$("selLayout").value});updateFontClass();loadLevelForCurrent().then(()=>{updateTargetChip();loadFreshPassage();renderOnScreenKb()})});
-
-$("selLayout").addEventListener("change",()=>{S.saveSettings({layout:$("selLayout").value});loadLevelForCurrent().then(()=>{updateTargetChip();renderOnScreenKb()})});
+$("selLangLay").addEventListener("change",()=>{const parts=$("selLangLay").value.split("|");curLang=parts[0]||"en";curLayout=parts[1]||"qwerty";S.saveSettings({lang:curLang,layout:curLayout});updateFontClass();loadLevelForCurrent().then(()=>{updateTargetChip();loadFreshPassage();renderOnScreenKb()})});
 
 $("selMode").addEventListener("change",()=>{S.saveSettings({mode:$("selMode").value});resetTestState();renderPassageBox();renderOnScreenKb()});
 
@@ -654,7 +790,7 @@ $("flLevel").addEventListener("change",renderPassageBank);
 
 $("btnDismissLevel").addEventListener("click",()=>$("levelBanner").classList.remove("show"));
 
-$("btnRestoreDraft").addEventListener("click",()=>{const dr=S.loadDraft();if(dr){if(dr.examId){currentPreset=P.getPreset(dr.examId);$("selExam").value=currentPreset.id}if(dr.lang)$("selLang").value=dr.lang;populateLayoutsForLang($("selLang").value);if(dr.layout)$("selLayout").value=dr.layout;if(dr.passage)loadFreshPassage(dr.passage);$("typingInput").value=dr.typed||"";testState.keystrokes=dr.keystrokes||0;testState.backspaces=dr.backspaces||0;renderPassageBox()}$("draftBanner").classList.remove("show")});
+$("btnRestoreDraft").addEventListener("click",()=>{const dr=S.loadDraft();if(dr){if(dr.examId){currentPreset=P.getPreset(dr.examId);$("selExam").value=currentPreset.id}if(dr.lang)curLang=dr.lang;if(dr.layout)curLayout=dr.layout;populateLangLaySelect();if(dr.passage)loadFreshPassage(dr.passage);$("typingInput").value=dr.typed||"";testState.keystrokes=dr.keystrokes||0;testState.backspaces=dr.backspaces||0;renderPassageBox()}$("draftBanner").classList.remove("show")});
 
 $("btnDiscardDraft").addEventListener("click",()=>{S.clearDraft();$("draftBanner").classList.remove("show")});
 
@@ -669,8 +805,6 @@ populateExamSelect();
 populateLevelSelect();
 
 $("selCat").value=settings.category||"UR";
-
-$("selLang").value=settings.lang||"en";
 
 $("selMode").value=settings.mode||"practice";
 
