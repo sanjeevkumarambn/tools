@@ -397,21 +397,15 @@ body{background:#f8f9fa;}
 
 <div id="tab-text" class="tab-content active">
 
-<label class="lbl" for="dateMode">Print on Photo</label>
+<label class="lbl" for="printSel">Print on Photo</label><select id="printSel" class="text-input"><option value="ndp">Name + DOB + Date</option><option value="n">Name Only</option><option value="d">DOB Only</option><option value="p">Date Only</option><option value="nd">Name + DOB</option><option value="np">Name + Date</option><option value="dp">DOB + Date</option></select><div class="g2" id="nameRow"><div><label class="lbl" for="nameIn">Full Name</label><input type="text" id="nameIn" class="text-input" placeholder="e.g. SANJEEV KUMAR" maxlength="60" autocomplete="off"></div><div><label class="lbl">&nbsp;</label><div class="check-list"><label><input type="checkbox" id="autoCaps" checked><span>Auto UPPERCASE</span></label></div></div></div>
 
-<select id="dateMode" class="text-input"><option value="all">Name + DOB + Date</option><option value="name_dob">Name + DOB</option><option value="name_date">Name + Date</option><option value="dob_date">DOB + Date</option><option value="name">Name Only</option><option value="dob">DOB Only</option><option value="date">Date Only</option></select>
+<div class="g3" id="dateRow"><div id="dobBox"><label class="lbl" for="dobIn">Date of Birth</label><input type="date" id="dobIn" class="text-input"></div><div id="photoBox"><label class="lbl" for="photoIn">Photo Date</label><input type="date" id="photoIn" class="text-input"></div><div id="todayBox"><label class="lbl">&nbsp;</label><button type="button" class="mini-btn" id="todayBtn">Today</button></div></div>
 
-<div id="nameRow" class="g2"><div><label class="lbl" for="nameIn">Full Name</label><input type="text" id="nameIn" class="text-input" placeholder="e.g. ROHIT SHARMA" maxlength="60" autocomplete="off"></div><div><label class="lbl">&nbsp;</label><div class="check-list"><label><input type="checkbox" id="autoCaps" checked><span>Auto UPPERCASE</span></label></div></div></div>
+<div class="g2" id="fmtRow"><div><label class="lbl" for="dateFmt">Date Format</label><select id="dateFmt" class="text-input"><option value="dmy/">31/01/2000</option><option value="dmy-">31-01-2000</option><option value="dmy.">31.01.2000</option><option value="dmony">31 Jan 2000</option><option value="ymd">2000-01-31</option></select></div></div>
 
-<div id="datesRow" class="g3"><div id="dobWrap"><label class="lbl" for="dobIn">Date of Birth</label><input type="date" id="dobIn" class="text-input"></div><div id="photoDateWrap"><label class="lbl" for="photoIn">Photo Date</label><input type="date" id="photoIn" class="text-input"></div><div id="todayWrap"><label class="lbl">&nbsp;</label><button type="button" class="mini-btn" id="todayBtn">Today</button></div></div>
+<div class="g2"><div><label class="lbl" for="labelStyle">Date Label</label><select id="labelStyle" class="text-input"><option value="a">DOB: &amp; Date:</option><option value="b">D.O.B: &amp; Date of Photo:</option><option value="c">Date of Birth: &amp; Photo Date:</option><option value="n">No Label</option></select></div><div><label class="lbl" for="font">Font</label><select id="font" class="text-input"><option value="arial">Arial</option><option value="times">Times New Roman</option><option value="verdana">Verdana</option><option value="tahoma">Tahoma</option><option value="georgia">Georgia</option><option value="courier">Courier New</option></select></div></div>
 
-<div id="dateOptRow" class="g2"><div><label class="lbl" for="dateFmt">Date Format</label><select id="dateFmt" class="text-input"><option value="dmy/">31/01/2000</option><option value="dmy-">31-01-2000</option><option value="dmy.">31.01.2000</option><option value="dmony">31 Jan 2000</option><option value="ymd">2000-01-31</option></select></div><div><label class="lbl" for="labelStyle">Date Label</label><select id="labelStyle" class="text-input"><option value="a">DOB: &amp; Date:</option><option value="b">D.O.B: &amp; Date of Photo:</option><option value="c">Date of Birth: &amp; Photo Date:</option><option value="n">No Label</option></select></div></div>
-
-<div id="sameLineWrap" class="check-list"><label><input type="checkbox" id="sameLine"><span>DOB and Date in One Line</span></label></div>
-
-<div class="g2"><div><label class="lbl" for="font">Font</label><select id="font" class="text-input"><option value="arial">Arial</option><option value="times">Times New Roman</option><option value="verdana">Verdana</option><option value="tahoma">Tahoma</option><option value="georgia">Georgia</option><option value="courier">Courier New</option></select></div><div><label class="lbl" for="align">Alignment</label><select id="align" class="text-input"><option value="center">Center</option><option value="left">Left</option><option value="right">Right</option></select></div></div>
-
-<div class="g2"><div class="check-list"><label><input type="checkbox" id="boldChk" checked><span>Bold Text</span></label></div><div class="check-list"><label><input type="checkbox" id="equalW" checked><span>Equal Width Lines</span></label></div></div>
+<div class="g2"><div><label class="lbl" for="align">Alignment</label><select id="align" class="text-input"><option value="center">Center</option><option value="left">Left</option><option value="right">Right</option></select></div><div><div class="check-list" id="sameRow"><label><input type="checkbox" id="sameLine"><span>DOB and Date in One Line</span></label></div><div class="check-list"><label><input type="checkbox" id="boldChk" checked><span>Bold Text</span></label></div></div></div>
 
 <div class="g2"><div><div class="slider-section"><label for="textSize">Text Size <span id="textSizeV">100%</span></label><input type="range" id="textSize" min="50" max="120" step="1" value="100"></div></div><div><label class="lbl">Text Color</label><div class="swatch-row"><button type="button" class="color-swatch" data-g="text" data-c="#000000" style="background:#000000" aria-label="Black" title="Black"></button><button type="button" class="color-swatch" data-g="text" data-c="#ffffff" style="background:#ffffff" aria-label="White" title="White"></button><button type="button" class="color-swatch" data-g="text" data-c="#00079e" style="background:#00079e" aria-label="Blue" title="Blue"></button><button type="button" class="color-swatch" data-g="text" data-c="#b71c1c" style="background:#b71c1c" aria-label="Red" title="Red"></button><input type="color" id="textColor" class="color-in" value="#000000" style="width:44px;height:30px;margin:0px" aria-label="Custom Text Color"></div></div></div>
 
@@ -427,7 +421,7 @@ body{background:#f8f9fa;}
 
 <label class="lbl">Strip Color</label><div class="swatch-row"><button type="button" class="color-swatch" data-g="strip" data-c="#ffffff" style="background:#ffffff" aria-label="White" title="White"></button><button type="button" class="color-swatch" data-g="strip" data-c="#000000" style="background:#000000" aria-label="Black" title="Black"></button><button type="button" class="color-swatch" data-g="strip" data-c="#ffe97a" style="background:#ffe97a" aria-label="Yellow" title="Yellow"></button><button type="button" class="color-swatch" data-g="strip" data-c="#cfe2f7" style="background:#cfe2f7" aria-label="Light Blue" title="Light Blue"></button><input type="color" id="stripColor" class="color-in" value="#ffffff" style="width:44px;height:30px;margin:0px" aria-label="Custom Strip Color"></div>
 
-<div class="g2"><div><div class="check-list"><label><input type="checkbox" id="borderOn" checked><span>Outer Border</span></label></div></div><div><div class="check-list"><label><input type="checkbox" id="divider" checked><span>Divider Line</span></label></div></div></div>
+<div class="g2"><div><div class="check-list"><label><input type="checkbox" id="borderOn" checked><span>Outer Border</span></label></div></div><div><div class="check-list"><label><input type="checkbox" id="divider"><span>Divider Line</span></label></div></div></div>
 
 <div id="bwRow" class="g2c"><div class="slider-section"><label for="bw">Border Width <span id="bwV">3</span></label><input type="range" id="bw" min="1" max="10" step="1" value="3"></div><div><label class="lbl" for="borderColor">Border Color</label><input type="color" id="borderColor" class="color-in" value="#000000" style="width:100%;height:30px;margin:0px"></div></div>
 
@@ -451,8 +445,7 @@ body{background:#f8f9fa;}
 
 <div class="size-info" id="sizeCalc"></div>
 
-<div class="warn-box hidden" id="sigWarn">Text may not be readable at this small size (e.g. Signature size). Use a larger photo size.</div>
-
+<div class="warn-box hidden" id="sigWarn">Signature size is very small, so the text on it will not be readable.</div>
 <div class="warn-box hidden" id="bigWarn">Output size exceeds browser limit. Reduce dimensions.</div>
 
 </div>
@@ -513,7 +506,7 @@ body{background:#f8f9fa;}
 
 <div class="how-card"><span class="how-num">01</span><div class="how-icon"><i class="fas fa-upload"></i></div><div class="how-step">स्टेप 1</div><div class="how-desc">"Select Photo" से फ़ोटो चुनें</div></div>
 
-<div class="how-card"><span class="how-num">02</span><div class="how-icon"><i class="fas fa-keyboard"></i></div><div class="how-step">स्टेप 2</div><div class="how-desc">"Print on Photo" चुनकर विवरण भरें</div></div>
+<div class="how-card"><span class="how-num">02</span><div class="how-icon"><i class="fas fa-keyboard"></i></div><div class="how-step">स्टेप 2</div><div class="how-desc">"Text" टैब में नाम और तारीख़ भरें</div></div>
 
 <div class="how-card"><span class="how-num">03</span><div class="how-icon"><i class="fas fa-ruler-combined"></i></div><div class="how-step">स्टेप 3</div><div class="how-desc">"Strip" और "Size" से पट्टी व DPI तय करें</div></div>
 
@@ -549,7 +542,7 @@ body{background:#f8f9fa;}
 
 <div class="rs-feature-grid">
 
-<div class="rs-feature-item"><div class="rs-feature-head"><div class="rs-feature-icon"><i class="fas fa-font"></i></div><h3>7 Print विकल्प और बराबर चौड़ाई</h3></div><p>"Text" टैब में "Print on Photo" से आप Name Only, DOB Only, Date Only, Name + DOB, Name + Date, DOB + Date या Name + DOB + Date चुन सकते हैं। टूल केवल ज़रूरी बॉक्स दिखाता है। "Equal Width Lines" चालू होने पर सभी लाइनें पट्टी की पूरी चौड़ाई और बराबर ऊँचाई में साफ़ छपती हैं।</p></div>
+<div class="rs-feature-item"><div class="rs-feature-head"><div class="rs-feature-icon"><i class="fas fa-font"></i></div><h3>नाम और तारीख़ लिखना</h3></div><p>फ़ोटो चुनकर "Text" टैब में "Full Name" भरें। "Date of Birth" और "Photo Date" चुनें। "Date Format", "Date Label", "Font", "Text Color" और "Alignment" अपनी पसंद से बदलें। हर बदलाव फ़ोटो पर उसी समय दिखता है।</p></div>
 
 <div class="rs-feature-item"><div class="rs-feature-head"><div class="rs-feature-icon"><i class="fas fa-minus"></i></div><h3>पट्टी का कंट्रोल</h3></div><p>"Strip" टैब से पट्टी नीचे या ऊपर लगा सकते हैं। "Bottom, Inside Size" या "Top, Inside Size" चुनने पर कुल नाप वही रहता है, जो फॉर्म माँगता है। "Bottom, Outside (Expands)" में फ़ोटो पूरी रहती है और पट्टी उसके नीचे जुड़ती है। ऊँचाई % या px में रख सकते हैं।</p></div>
 
@@ -557,7 +550,7 @@ body{background:#f8f9fa;}
 
 <div class="rs-feature-item"><div class="rs-feature-head"><div class="rs-feature-icon"><i class="fas fa-crop-alt"></i></div><h3>Crop और फ़ोटो सुधार</h3></div><p>"Fit Mode" में "Crop (Fill)" चुनकर फ़ोटो को खींचकर चेहरा सही जगह रखें और "Zoom" से पास लाएँ। "Bright", "Contrast" और "B&amp;W" का विकल्प भी है।</p></div>
 
-<div class="rs-feature-item rs-feature-wide"><div class="rs-feature-head"><div class="rs-feature-icon"><i class="fas fa-exclamation-triangle"></i></div><h3>सीमाएँ</h3></div><p>हर भर्ती का नाप और पट्टी का नियम अलग होता है। नोटिफिकेशन में लिखी शर्त से मिलाकर ही फ़ोटो भरें। बहुत छोटे Signature साइज़ पर अक्षर साफ़ नहीं पढ़े जा सकते। PNG में KB की सीमा नहीं लगती और WebP में DPI नहीं लिखी जाती।</p></div>
+<div class="rs-feature-item rs-feature-wide"><div class="rs-feature-head"><div class="rs-feature-icon"><i class="fas fa-exclamation-triangle"></i></div><h3>सीमाएँ</h3></div><p>हर भर्ती का नाप और पट्टी का नियम अलग होता है। नोटिफिकेशन में लिखी शर्त से मिलाकर ही फ़ोटो भरें। PNG में KB की सीमा नहीं लगती और WebP में DPI नहीं लिखी जाती।</p></div>
 
 </div>
 
@@ -581,17 +574,17 @@ body{background:#f8f9fa;}
 
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Full Name और Auto UPPERCASE</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>नाम वैसा लिखें, जैसा फॉर्म और पहचान पत्र में है। "Auto UPPERCASE" चालू रहे, तो फ़ोटो पर नाम बड़े अक्षरों में छपता है। बंद करने पर नाम वैसा ही छपता है, जैसा आपने लिखा।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Date of Birth और Photo Date</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Date of Birth" आपकी जन्म तारीख़ है। "Photo Date" वह दिन है, जिस दिन फ़ोटो खिंची। "Today" बटन "Photo Date" में आज का दिन भर देता है। आगे की तारीख़, 1900 से पहले का साल या DOB से पहले की Photo Date भरने पर टूल Error दिखाता है।</p></div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Date of Birth और Photo Date</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Date of Birth" आपकी जन्म तारीख़ है। "Photo Date" वह दिन है, जिस दिन फ़ोटो खिंची। "Today" बटन "Photo Date" में आज का दिन भर देता है। कई फॉर्म कहते हैं कि फ़ोटो पिछले 3 से 6 महीने के अंदर की हो, इसलिए नोटिफिकेशन में लिखी शर्त देखकर तारीख़ भरें।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Print on Photo (7 विकल्प)</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>इस लिस्ट में 7 विकल्प हैं: "Name Only", "DOB Only", "Date Only", "Name + DOB", "Name + Date", "DOB + Date" और "Name + DOB + Date"। टूल केवल चुने हुए विकल्प के बॉक्स दिखाता है। दोनों तारीख़ें चुनी हों, तो "DOB and Date in One Line" से दोनों तारीख़ें एक ही लाइन में छापी जा सकती हैं।</p></div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Print on Photo</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>इस लिस्ट से आप चुनें कि फ़ोटो पर क्या छपे: "Name Only", "DOB Only", "Date Only", "Name + DOB", "Name + Date", "DOB + Date" या "Name + DOB + Date"। टूल सिर्फ़ चुनी हुई चीज़ों के बॉक्स दिखाता है। कोई चुना हुआ बॉक्स खाली रहे, तो टूल फ़ोटो नहीं बनाता और मैसेज दिखाता है।</p></div></div>
 
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Date Format</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>31/01/2000, 31-01-2000, 31.01.2000, 31 Jan 2000 और 2000-01-31 में से चुनें। फॉर्म या नोटिफिकेशन जैसा फॉर्मेट माँगे, वही रखें।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Date Label</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"DOB: &amp; Date:" सबसे आम तरीका है। "D.O.B: &amp; Date of Photo:" और "Date of Birth: &amp; Photo Date:" भी चुन सकते हैं। "No Label" चुनने पर सिर्फ़ तारीख़ें छपती हैं।</p></div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Date Label</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"DOB: &amp; Date:" सबसे आम तरीका है। "Date of Birth: &amp; Photo Date:" पूरे शब्द लिखता है। "No Label" चुनने पर सिर्फ़ तारीख़ें छपती हैं।</p></div></div>
 
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Font, Bold Text और Text Color</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Arial, Times New Roman, Verdana, Tahoma, Georgia और Courier New में से फ़ॉन्ट चुनें। साफ़ पढ़ने के लिए Arial और "Bold Text" सबसे ठीक रहते हैं। "Text Color" पट्टी के रंग से अलग रखें, वरना लिखावट दिखेगी नहीं। पट्टी का रंग बदलने पर टूल अक्षर का रंग काला या सफ़ेद कर देता है।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Equal Width Lines, Text Size और Alignment</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Equal Width Lines" चालू होने पर सभी लाइनें पट्टी की पूरी चौड़ाई और बराबर ऊँचाई में छपती हैं। लंबा नाम होने पर सिर्फ़ उस लाइन के अक्षर थोड़े पतले होते हैं, बाकी लाइनें छोटी नहीं पड़तीं। बहुत छोटा नाम (जैसे RAM) ज़्यादा नहीं फैलता और बीच में रहता है।</p></div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Text Size और Alignment</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>टूल अक्षर का साइज़ पट्टी और चौड़ाई के हिसाब से अपने आप बैठाता है। "Text Size" स्लाइडर उसी साइज़ को घटाता या बढ़ाता है। टूल हर लाइन के अक्षर एक जैसी ऊँचाई के रखता है और लाइनों की चौड़ाई बराबर बनाता है। बहुत छोटी लाइन को टूल एक सीमा तक ही फैलाता है। लंबी लाइन के अक्षर टूल पतले करता है। "Alignment" से लिखावट Center, Left या Right रख सकते हैं। "DOB and Date in One Line" चुनने पर दोनों तारीख़ें एक लाइन में छपती हैं, इसलिए पट्टी कम ऊँची चाहिए।</p></div></div>
 
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Strip Position: नीचे या ऊपर</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>पट्टी वह जगह है, जिस पर नाम और तारीख़ छपती है। ज़्यादातर फॉर्म नीचे की पट्टी माँगते हैं, इसलिए "Bottom, Inside Size" पहले से चुना है। ज़रूरत हो, तो ऊपर वाला विकल्प चुनें।</p></div></div>
 
@@ -605,7 +598,7 @@ body{background:#f8f9fa;}
 
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Outer Border, Border Color और Divider Line</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Outer Border" पूरी फ़ोटो के चारों तरफ़ लाइन बनाती है। "Border Width" स्लाइडर से मोटाई घटाएँ या बढ़ाएँ और "Border Color" से कोई भी रंग लगाएँ। पहले से काला रंग चुना रहता है। "Divider Line" फ़ोटो और पट्टी को एक पतली लाइन से अलग दिखाती है, जो बॉर्डर के रंग की ही बनती है। फॉर्म बॉर्डर न चाहे, तो उसे बंद करें।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Size Preset</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>पासपोर्ट, UPSC, SSC, Bank, Railway, Stamp, Signature, WhatsApp, Instagram और A4 जैसे नाप टूल एक क्लिक में भर देता है। "NTA (NEET, JEE, CUET)" चुनने पर टूल 3.5 × 4.5 cm, 100 DPI और 10 से 200 KB भर देता है। "TNPSC" चुनने पर 130 × 170 px और नीचे 55 px की पट्टी लगती है। छोटे Signature साइज़ पर टूल Warning दिखाता है।</p></div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Size Preset</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>पासपोर्ट, UPSC, SSC, Bank, Railway, Stamp, Signature, WhatsApp, Instagram और A4 जैसे नाप टूल एक क्लिक में भर देता है। "NTA (NEET, JEE, CUET)" चुनने पर टूल 3.5 × 4.5 cm, 100 DPI और 10 से 200 KB भर देता है। "TNPSC" चुनने पर 130 × 170 px और नीचे 55 px की पट्टी लगती है। नोटिफिकेशन बदल सकता है, इसलिए नाप आख़िरी बार फॉर्म की शर्त से मिलाएँ।</p></div></div>
 
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Original Size और Custom Size</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Original Size" में फ़ाइनल फ़ोटो उतनी ही पिक्सल की बनती है, जितनी आपकी फ़ोटो। "Custom Size" में "Width" और "Height" को px, mm, cm या inch में लिखें। mm, cm या inch लिखने पर DPI से px बनते हैं। जैसे 35 × 45 mm पर 300 DPI में 413 × 531 px बनते हैं।</p></div></div>
 
@@ -629,7 +622,7 @@ body{background:#f8f9fa;}
 
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Remember Settings</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>इसे चुनने पर पट्टी, फ़ॉन्ट, नाप, DPI और KB की सेटिंग सिर्फ़ आपके ब्राउज़र में सेव होती है। अगली बार वही सेटिंग भरी मिलती है। नाम और तारीख़ सेव नहीं होतीं। चुनाव हटाने पर टूल सेव सेटिंग मिटा देता है।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Rotate, Flip, New Photo और Download</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>घुमाने वाले बटन फ़ोटो को 90 डिग्री घुमाते हैं। "Flip Horizontal" बायाँ-दायाँ पलट देता है। "New Photo" दबाने पर पुराना Name, DOB और Date साफ़ हो जाता है ताकि दूसरे उम्मीदवार की फ़ोटो पर गलती न हो। "Create Photo" दबाने के बाद नीचे "Download" बटन दिखता है।</p></div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Rotate, Flip और Download</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>घुमाने वाले बटन फ़ोटो को 90 डिग्री घुमाते हैं। "Flip Horizontal" बटन बायाँ-दायाँ पलट देता है। "Create Photo" दबाने पर नीचे फ़ाइनल नाप, mm में नाप, KB और फॉर्मेट दिखता है। उसी के आगे "Download" बटन है।</p></div></div>
 
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>निजता</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>फ़ोटो कहीं अपलोड नहीं होती। टूल फ़ाइल को दोबारा बनाता है, इसलिए EXIF और GPS लोकेशन फ़ाइल में नहीं जाते।</p></div></div>
 
@@ -683,4 +676,236 @@ function safeName(n){return n.replace(/[\\/:*?"<>|#&']/g," ").replace(/\s+/g," "
 
 function mk(w,h){const c=document.createElement("canvas");c.width=w;c.height=h;return c;}
 
-function loadScript(key){if(!loaded[key]){loaded[key]=new Promise((res,
+function loadScript(key){if(!loaded[key]){loaded[key]=new Promise((res,rej)=>{const s=document.createElement("script");s.src=LIBS[key];s.onload=res;s.onerror=()=>{loaded[key]=null;rej(new Error("lib"));};document.head.appendChild(s);});}return loaded[key];}
+
+function canvasBlob(c,type,q){return new Promise(res=>c.toBlob(res,type,q));}
+
+async function sniff(file){const b=new Uint8Array(await file.slice(0,64).arrayBuffer());const is=(a,o)=>a.every((v,i)=>b[(o||0)+i]===v);if(is([255,216,255]))return"jpeg";if(is([137,80,78,71]))return"png";if(is([71,73,70,56]))return"gif";if(is([82,73,70,70])&&is([87,69,66,80],8))return"webp";if(is([66,77]))return"bmp";if(is([73,73,42,0])||is([77,77,0,42]))return"tiff";if(is([0,0,1,0]))return"ico";if(is([102,116,121,112],4)){const brand=String.fromCharCode.apply(null,Array.from(b.slice(8,12)));return/avif|avis/.test(brand)?"avif":"heic";}const t=(new TextDecoder).decode(b).toLowerCase();if(t.indexOf("<svg")>=0||t.indexOf("<?xml")>=0)return"svg";const n=file.name.toLowerCase();if(/\.svg$/.test(n))return"svg";if(/\.(heic|heif)$/.test(n))return"heic";if(/\.(tif|tiff)$/.test(n))return"tiff";if(file.type.indexOf("image/")===0)return"other";return"";}
+
+async function decode(blob){try{return await createImageBitmap(blob);}catch(e){return await new Promise((res,rej)=>{const u=URL.createObjectURL(blob);const im=new Image;im.onload=()=>{const w=im.naturalWidth||1200;const h=im.naturalHeight||900;const c=mk(w,h);c.getContext("2d").drawImage(im,0,0,w,h);URL.revokeObjectURL(u);res(c);};im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error("decode"));};im.src=u;});}}
+
+async function svgToPng(file){const text=await file.text();const u=URL.createObjectURL(new Blob([text],{type:"image/svg+xml"}));const im=await new Promise((res,rej)=>{const i=new Image;i.onload=()=>res(i);i.onerror=()=>rej(new Error("svg"));i.src=u;});let w=im.naturalWidth||1000;let h=im.naturalHeight||1000;const k=Math.max(1,Math.min(4,1600/Math.max(w,h)));w=Math.round(w*k);h=Math.round(h*k);const c=mk(w,h);c.getContext("2d").drawImage(im,0,0,w,h);URL.revokeObjectURL(u);return canvasBlob(c,"image/png");}
+
+async function tiffToPngs(file){await loadScript("tiff");const buf=await file.arrayBuffer();const ifds=UTIF.decode(buf);const out=[];for(let i=0;i<ifds.length;i++){UTIF.decodeImage(buf,ifds[i]);const ifd=ifds[i];if(!ifd.width||!ifd.height)continue;const rgba=UTIF.toRGBA8(ifd);const c=mk(ifd.width,ifd.height);c.getContext("2d").putImageData(new ImageData(new Uint8ClampedArray(rgba.buffer,rgba.byteOffset,rgba.length),ifd.width,ifd.height),0,0);out.push(await canvasBlob(c,"image/png"));}return out;}
+
+async function heicToJpegs(file){await loadScript("heic");const r=await heic2any({blob:file,toType:"image/jpeg",quality:.95});return Array.isArray(r)?r:[r];}
+
+function crc32(u8){let c=4294967295;for(let i=0;i<u8.length;i++)c=CRC[(c^u8[i])&255]^c>>>8;return(c^4294967295)>>>0;}
+
+function setDpiPng(u8,dpi){const ppu=Math.round(dpi/.0254);const chunk=new Uint8Array(21);const dv=new DataView(chunk.buffer);dv.setUint32(0,9);chunk.set([112,72,89,115],4);dv.setUint32(8,ppu);dv.setUint32(12,ppu);chunk[16]=1;dv.setUint32(17,crc32(chunk.subarray(4,17)));const out=new Uint8Array(u8.length+21);out.set(u8.subarray(0,33),0);out.set(chunk,33);out.set(u8.subarray(33),54);return out;}
+
+function setDpiJpeg(u8,dpi){const d=Math.min(65535,Math.max(1,Math.round(dpi)));if(u8[2]===255&&u8[3]===224&&u8[6]===74&&u8[7]===70){const o=u8.slice();o[13]=1;o[14]=d>>8;o[15]=d&255;o[16]=d>>8;o[17]=d&255;return o;}const seg=new Uint8Array([255,224,0,16,74,70,73,70,0,1,1,1,d>>8,d&255,d>>8,d&255,0,0]);const o=new Uint8Array(u8.length+18);o[0]=255;o[1]=216;o.set(seg,2);o.set(u8.subarray(2),20);return o;}
+
+async function encodeBlob(c,fmt,q,dpi){const type=fmt==="jpeg"?"image/jpeg":fmt==="webp"?"image/webp":"image/png";const b=await canvasBlob(c,type,q);if(!b)throw new Error("enc");if(fmt==="webp"||!dpi)return b;const u8=new Uint8Array(await b.arrayBuffer());const o=fmt==="png"?setDpiPng(u8,dpi):setDpiJpeg(u8,dpi);return new Blob([o],{type:type});}
+
+function resample(src,sx,sy,sw,sh,dw,dh){let c=mk(Math.max(1,Math.round(sw)),Math.max(1,Math.round(sh)));let x=c.getContext("2d");x.imageSmoothingQuality="high";x.drawImage(src,sx,sy,sw,sh,0,0,c.width,c.height);while(c.width/2>dw&&c.height/2>dh){const n=mk(Math.max(1,Math.floor(c.width/2)),Math.max(1,Math.floor(c.height/2)));const nx=n.getContext("2d");nx.imageSmoothingQuality="high";nx.drawImage(c,0,0,n.width,n.height);c=n;}const out=mk(dw,dh);const ox=out.getContext("2d");ox.imageSmoothingQuality="high";ox.drawImage(c,0,0,dw,dh);return out;}
+
+function padJpeg(u8,need){let off=2;if(u8[2]===255&&u8[3]===224)off=4+(u8[4]<<8|u8[5]);const parts=[];let rem=need;while(rem>0){const tot=Math.max(4,Math.min(rem,65537));const seg=new Uint8Array(tot);seg[0]=255;seg[1]=254;seg[2]=tot-2>>8;seg[3]=tot-2&255;seg.fill(32,4);parts.push(seg);rem-=tot;}const add=parts.reduce((a,p)=>a+p.length,0);const o=new Uint8Array(u8.length+add);o.set(u8.subarray(0,off),0);let p=off;parts.forEach(s=>{o.set(s,p);p+=s.length;});o.set(u8.subarray(off),p);return o;}
+
+function padPng(u8,need){const len=Math.max(0,need-12-8);const data=new Uint8Array(8+len);data.set([67,111,109,109,101,110,116,0],0);data.fill(32,8);const chunk=new Uint8Array(12+data.length);const dv=new DataView(chunk.buffer);dv.setUint32(0,data.length);chunk.set([116,69,88,116],4);chunk.set(data,8);dv.setUint32(8+data.length,crc32(chunk.subarray(4,8+data.length)));const o=new Uint8Array(u8.length+chunk.length);o.set(u8.subarray(0,33),0);o.set(chunk,33);o.set(u8.subarray(33),33+chunk.length);return o;}
+
+async function padBlob(blob,fmt,need){const u8=new Uint8Array(await blob.arrayBuffer());const o=fmt==="png"?padPng(u8,need):padJpeg(u8,need);return new Blob([o],{type:blob.type});}
+
+async function encodeRange(c,fmt,dpi,o){const type=fmt==="jpeg"?"image/jpeg":fmt==="webp"?"image/webp":"image/png";const enc=async q=>{const b=await encodeBlob(c,fmt,q,dpi);if(b.type!==type)throw new Error("fmt");return b;};let blob;let q=o.q;let fail=false;let note="";if(fmt==="png"){blob=await enc();q=null;if(o.max&&blob.size>o.max){fail=true;note="PNG quality cannot be reduced to meet Max Size. Choose JPG or enable Auto-Shrink px.";}}else if(o.max){let lo=.05;let hi=.98;const top=await enc(hi);if(top.size<=o.max){blob=top;q=hi;}else{const bot=await enc(lo);if(bot.size>o.max){blob=bot;q=lo;fail=true;note="Could not reach Max Size. Lowest quality size is "+fmtSize(bot.size)+". Enable Auto-Shrink px or reduce dimensions.";}else{blob=bot;q=lo;for(let i=0;i<9;i++){const mid=(lo+hi)/2;const b=await enc(mid);if(b.size<=o.max){blob=b;q=mid;lo=mid;}else hi=mid;}}}}else{blob=await enc(q);if(o.min&&blob.size<o.min){const b=await enc(.98);if(b.size>blob.size){blob=b;q=.98;}}}if(!fail&&o.min&&blob.size<o.min){if(o.pad&&fmt!=="webp"){const padded=await padBlob(blob,fmt,o.min-blob.size);if(o.max&&padded.size>o.max){fail=true;note="Padding bytes to reach Min Size ("+fmtSize(o.min)+") would exceed Max Size ("+fmtSize(o.max)+").";}else{blob=padded;note="Added empty comment bytes to reach Min Size. Image quality is unchanged.";}}else{fail=true;note="File stayed below Min Size ("+fmtSize(o.min)+")."+(fmt==="webp"?" WebP does not support comment padding. Choose JPG.":" Enable Pad Comment Bytes or increase size.");}}if(!fail&&((o.max&&blob.size>o.max)||(o.min&&blob.size<o.min))){fail=true;note="Final file size ("+fmtSize(blob.size)+") is outside the requested range.";}return{blob:blob,q:q,fail:fail,note:note};}
+
+function kbBase(){return+$("kbBase").value;}
+
+function kbBytes(id){const v=parseFloat($(id).value);if(!Number.isFinite(v)||v<=0)return 0;return Math.round(v*($("kbUnit").value==="MB"?kbBase()*kbBase():kbBase()));}
+
+function limits(){const max=kbBytes("maxVal");const min=kbBytes("minVal");let eff=max;if(max&&$("margin").checked){const m=Math.floor(max*.98);if(!min||min<=m)eff=m;}return{max:eff,rawMax:max,min:min};}
+
+function saveBlob(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);}
+
+const MAXSRC=8e7;
+
+const MAXOUT=1e4;
+
+const MAXOUTPX=6e7;
+
+const LIBS={tiff:"https://cdn.jsdelivr.net/npm/utif@3.1.0/UTIF.js",heic:"https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"};
+
+const PRESETS={p413:[413,531,"px",300,"","",""],p3545:[35,45,"mm",300,"","",""],p200:[200,230,"px",0,"","",""],p400:[400,500,"px",0,"","",""],p200s:[200,200,"px",0,"","",""],nta:[35,45,"mm",100,200,10,""],tn:[130,170,"px",0,"","",55],s140:[140,60,"px",0,"","",""],s200:[200,80,"px",0,"","",""],wa:[800,800,"px",0,"","",""],ig:[1080,1080,"px",0,"","",""],r4:[1200,1800,"px",0,"","",""],a4:[210,297,"mm",300,"","",""]};
+
+const FONTS={arial:"Arial, Helvetica, sans-serif",times:'"Times New Roman", Times, serif',courier:'"Courier New", Courier, monospace',verdana:"Verdana, Geneva, sans-serif",georgia:"Georgia, serif",tahoma:"Tahoma, Geneva, sans-serif"};
+
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+const REM=["autoCaps","printSel","dateFmt","labelStyle","sameLine","font","align","textColor","boldChk","textSize","placement","stripPct","stripPx","opacity","stripColor","borderOn","bw","borderColor","divider","preset","outW","outH","unit","dpi","fitMode","fillColor","bright","contrast","gray","maxVal","minVal","kbUnit","kbBase","margin","padB","shrinkPx","fmt","qual","suffix"];
+
+const loaded={};
+
+let srcFull=null;
+
+let srcPrev=null;
+
+let srcName="photo";
+
+let srcBytes=0;
+
+let pos={x:.5,y:.5};
+
+let drag=null;
+
+let rafId=0;
+
+let outRes=null;
+
+let busy=false;
+
+let lastP="orig";
+
+const view=$("view");
+
+function toPx(v,unit,dpi){if(unit==="mm")return v*dpi/25.4;if(unit==="cm")return v*dpi/2.54;if(unit==="inch")return v*dpi;return v;}
+
+function dpiVal(){return+$("dpi").value;}
+
+function isOrig(){return $("preset").value==="orig";}
+
+function baseDims(){if(!srcFull)return{w:0,h:0,ok:false};if(isOrig())return{w:srcFull.width,h:srcFull.height,ok:true};const dpi=dpiVal()||300;const u=$("unit").value;const rw=parseFloat($("outW").value);const rh=parseFloat($("outH").value);if(!Number.isFinite(rw)||rw<=0||!Number.isFinite(rh)||rh<=0)return{w:srcFull.width,h:srcFull.height,ok:false};const w=Math.round(toPx(rw,u,dpi));const h=Math.round(toPx(rh,u,dpi));if(w<1||h<1)return{w:srcFull.width,h:srcFull.height,ok:false};return{w:w,h:h,ok:true};}
+
+function pl(){return $("placement").value;}
+
+function geom(W,H,k){const p=Math.max(.03,+$("stripPct").value/100);const rawPx=parseFloat($("stripPx").value);const px=(Number.isFinite(rawPx)&&rawPx>0?rawPx:0)*k;const m=pl();const top=m==="tin"||m==="tout";let tw=W;let th=H;let sh;let ph;let ay=0;let over=false;if(m==="bin"||m==="tin"){sh=px?Math.min(Math.round(px),Math.round(H*.7)):Math.round(H*p/(1+p));sh=Math.max(1,sh);ph=Math.max(1,H-sh);ay=top?sh:0;}else if(m==="bout"||m==="tout"){sh=Math.max(1,px?Math.round(px):Math.round(H*p));ph=H;th=H+sh;ay=top?sh:0;}else{over=true;sh=Math.max(1,Math.min(H,px?Math.round(px):Math.round(H*p)));ph=H;}const sy=over?H-sh:top?0:ph;return{tw:tw,th:th,ax:0,ay:ay,aw:W,ah:ph,sx:0,sy:sy,sw:W,sh:sh,over:over,top:top};}
+
+function fmtD(iso,f){if(!iso)return"";const a=iso.split("-");if(a.length!==3)return"";const y=a[0];const m=a[1];const d=a[2];if(f==="dmy-")return d+"-"+m+"-"+y;if(f==="dmy.")return d+"."+m+"."+y;if(f==="dmony")return d+" "+MON[+m-1]+" "+y;if(f==="ymd")return y+"-"+m+"-"+d;return d+"/"+m+"/"+y;}
+
+function textLines(ph){const out=[];const w=printParts();if(w.n){let nm=$("nameIn").value.trim();if($("autoCaps").checked)nm=nm.toUpperCase();if(!nm&&ph)nm="YOUR NAME";if(nm)out.push(nm);}const f=$("dateFmt").value;const L={a:["DOB: ","Date: "],b:["D.O.B: ","Date of Photo: "],c:["Date of Birth: ","Photo Date: "],n:["",""]}[$("labelStyle").value];const hint={"dmy/":"DD/MM/YYYY","dmy-":"DD-MM-YYYY","dmy.":"DD.MM.YYYY",dmony:"DD Mon YYYY",ymd:"YYYY-MM-DD"}[f];const dl=[];[["d","dobIn",L[0]],["p","photoIn",L[1]]].forEach(a=>{if(!w[a[0]])return;const v=fmtD($(a[1]).value,f)||(ph?hint:"");if(v)dl.push(a[2]+v);});if(dl.length===2&&$("sameLine").checked)dl.splice(0,2,dl[0]+"    "+dl[1]);return out.concat(dl);}
+
+function printParts(){const v=$("printSel").value;return{n:v.indexOf("n")>=0,d:v.indexOf("d")>=0,p:v.indexOf("p")>=0};}
+
+function drawText(x,r,k,ph){const lines=textLines(ph);if(!lines.length)return;const fam=FONTS[$("font").value]||FONTS.arial;const bold=$("boldChk").checked?"bold ":"";const padX=r.sw*.03;const avail=r.sw-padX*2;const size=r.sh*.84/(lines.length*1.28)*(+$("textSize").value/100);x.font=bold+size+"px "+fam;const nat=lines.map(t=>x.measureText(t).width||1);const maxS=1.6;const minS=.65;let goal=lines.length>1?Math.min(avail,maxS*Math.max(...nat)):avail;const w=printParts();if(lines.length===2&&w.n&&w.d&&w.p&&$("sameLine").checked)goal=Math.min(goal,Math.max(maxS*nat[0],nat[1]*minS));const rows=lines.map((t,i)=>{let sx=Math.min(lines.length>1?maxS:1,goal/nat[i]);let fs=size;if(sx<minS){fs=size*sx/minS;sx=minS;}return{t:t,sx:sx,fs:fs};});const lh=size*1.28;let y=r.sy+(r.sh-lh*rows.length)/2;const al=$("align").value;x.fillStyle=$("textColor").value;x.textBaseline="middle";x.textAlign=al==="left"?"left":al==="right"?"right":"center";const tx=al==="left"?r.sx+padX:al==="right"?r.sx+r.sw-padX:r.sx+r.sw/2;rows.forEach(o=>{x.save();x.translate(tx,y+lh/2);x.scale(o.sx,1);x.font=bold+o.fs+"px "+fam;x.fillText(o.t,0,0);x.restore();y+=lh;});}
+
+function tune(c){const br=+$("bright").value;const ct=+$("contrast").value;const gr=$("gray").checked;if(!br&&!ct&&!gr)return;const x=c.getContext("2d");const d=x.getImageData(0,0,c.width,c.height);const a=d.data;const f=1+ct/100;const lut=new Uint8ClampedArray(256);for(let i=0;i<256;i++)lut[i]=(i-128)*f+128+br*2.55;for(let i=0;i<a.length;i+=4){let r=lut[a[i]];let g=lut[a[i+1]];let b=lut[a[i+2]];if(gr){const v=.299*r+.587*g+.114*b;r=v;g=v;b=v;}a[i]=r;a[i+1]=g;a[i+2]=b;}x.putImageData(d,0,0);}
+
+function render(src,W,H,k,ph){const g=geom(Math.max(1,Math.round(W*k)),Math.max(1,Math.round(H*k)),k);const c=mk(g.tw,g.th);const x=c.getContext("2d");x.fillStyle=$("fillColor").value;x.fillRect(0,0,c.width,c.height);const fm=$("fitMode").value;const Sw=src.width;const Sh=src.height;let pc;if(fm==="fit"){const s=Math.min(g.aw/Sw,g.ah/Sh);const dw=Math.max(1,Math.round(Sw*s));const dh=Math.max(1,Math.round(Sh*s));pc=mk(g.aw,g.ah);const px=pc.getContext("2d");px.fillStyle=$("fillColor").value;px.fillRect(0,0,g.aw,g.ah);const part=resample(src,0,0,Sw,Sh,dw,dh);tune(part);px.drawImage(part,Math.round((g.aw-dw)/2),Math.round((g.ah-dh)/2));}else if(fm==="crop"){const z=Math.max(1,+$("fZoom").value/100);const s=Math.max(g.aw/Sw,g.ah/Sh)*z;const vw=Math.min(Sw,g.aw/s);const vh=Math.min(Sh,g.ah/s);pc=resample(src,(Sw-vw)*pos.x,(Sh-vh)*pos.y,vw,vh,g.aw,g.ah);tune(pc);}else{pc=resample(src,0,0,Sw,Sh,g.aw,g.ah);tune(pc);}x.drawImage(pc,g.ax,g.ay);x.save();x.globalAlpha=g.over?+$("opacity").value/100:1;x.fillStyle=$("stripColor").value;x.fillRect(g.sx,g.sy,g.sw,g.sh);x.restore();if($("divider").checked&&!g.over){const lw=Math.max(1,Math.round(g.tw*.004));x.fillStyle=$("borderColor").value;x.fillRect(0,g.top?g.sh-lw/2:g.sy-lw/2,g.tw,lw);}drawText(x,g,k,ph);if($("borderOn").checked){const lw=Math.max(1,Math.round(g.tw*+$("bw").value/500));x.strokeStyle=$("borderColor").value;x.lineWidth=lw;x.strokeRect(lw/2,lw/2,g.tw-lw,g.th-lw);}return c;}
+
+function showError(msg){const e=$("errorNote");e.textContent=msg;e.classList.toggle("hidden",!msg);}
+
+function showWarn(msg){const e=$("loadNote");e.textContent=msg;e.classList.toggle("hidden",!msg);}
+
+function mmText(w,h){const d=dpiVal();if(!d)return"";return" ("+(w*25.4/d).toFixed(1)+" × "+(h*25.4/d).toFixed(1)+" mm, "+d+" DPI)";}
+
+function syncUi(){const orig=isOrig();$("sizeFields").classList.toggle("hidden",orig);const un=$("unit").value;$("dpiNeed").classList.toggle("hidden",orig||un==="px"||dpiVal()>0);const m=pl();$("opRow").classList.toggle("hidden",m!=="over");$("cropRow").classList.toggle("hidden",$("fitMode").value!=="crop");const o=$("fmt").value;$("pngNote").classList.toggle("hidden",o!=="png");$("webpNote").classList.toggle("hidden",o!=="webp");$("qualRow").classList.toggle("hidden",o==="png");$("bwRow").classList.toggle("hidden",!$("borderOn").checked);const w=printParts();const dated=w.d||w.p;$("nameRow").classList.toggle("hidden",!w.n);$("dateRow").classList.toggle("hidden",!dated);$("dobBox").classList.toggle("hidden",!w.d);$("photoBox").classList.toggle("hidden",!w.p);$("todayBox").classList.toggle("hidden",!w.p);$("fmtRow").classList.toggle("hidden",!dated);$("sameRow").classList.toggle("hidden",!(w.d&&w.p));$("sigWarn").classList.toggle("hidden",!/^s(140|200)$/.test($("preset").value));$("sizeCalc").textContent="";$("bigWarn").classList.add("hidden");if(!srcFull)return;const b=baseDims();const g=geom(b.w,b.h,1);let tx="Final Size: "+g.tw+" × "+g.th+" px"+mmText(g.tw,g.th)+" | Photo: "+g.aw+" × "+g.ah+" px | Strip: "+g.sh+" px";if(!b.ok)tx="Enter valid Width and Height. Showing original size for now. "+tx;$("sizeCalc").textContent=tx;$("bigWarn").classList.toggle("hidden",!(g.tw>MAXOUT||g.th>MAXOUT||g.tw*g.th>MAXOUTPX));}
+
+function drawView(){rafId=0;if(!srcPrev)return;const b=baseDims();const k=Math.min(1,720/Math.max(b.w,b.h*1.2));const c=render(srcPrev,b.w,b.h,k,true);view.width=c.width;view.height=c.height;view.getContext("2d").drawImage(c,0,0);view.style.cursor=$("fitMode").value==="crop"?"grab":"default";}
+
+function schedule(){outRes=null;$("resBox").classList.add("hidden");syncUi();if(!rafId)rafId=requestAnimationFrame(drawView);}
+
+function ptr(e){const r=view.getBoundingClientRect();return{x:(e.clientX-r.left)*view.width/r.width,y:(e.clientY-r.top)*view.height/r.height};}
+
+function cropRange(){const b=baseDims();const k=view.width/geom(b.w,b.h,1).tw;const g=geom(Math.max(1,Math.round(b.w*k)),Math.max(1,Math.round(b.h*k)),k);const z=Math.max(1,+$("fZoom").value/100);const s=Math.max(g.aw/srcPrev.width,g.ah/srcPrev.height)*z;return{dx:Math.max(0,srcPrev.width-g.aw/s)*s,dy:Math.max(0,srcPrev.height-g.ah/s)*s};}
+
+view.addEventListener("pointerdown",e=>{if(!srcPrev||$("fitMode").value!=="crop")return;const p=ptr(e);drag={x:p.x,y:p.y,px:pos.x,py:pos.y,r:cropRange()};view.setPointerCapture(e.pointerId);view.style.cursor="grabbing";});
+
+view.addEventListener("pointermove",e=>{if(!drag)return;const p=ptr(e);if(drag.r.dx>0)pos.x=Math.min(1,Math.max(0,drag.px-(p.x-drag.x)/drag.r.dx));if(drag.r.dy>0)pos.y=Math.min(1,Math.max(0,drag.py-(p.y-drag.y)/drag.r.dy));schedule();});
+
+const endDrag=()=>{drag=null;if(view)view.style.cursor=$("fitMode").value==="crop"?"grab":"default";};
+
+view.addEventListener("pointerup",endDrag);
+
+view.addEventListener("pointercancel",endDrag);
+
+async function loadFile(f){showError("");showWarn("");$("processingOverlay").classList.add("active");$("processingTitle").textContent="Opening Photo...";$("processingText").textContent="Please wait a moment.";try{const kind=await sniff(f);if(!kind)throw new Error("kind");let blob=f;if(kind==="svg")blob=await svgToPng(f);else if(kind==="tiff")blob=(await tiffToPngs(f))[0];else if(kind==="heic")blob=(await heicToJpegs(f))[0];const bmp=await decode(blob);if(!bmp.width||!bmp.height)throw new Error("decode");let k=1;if(bmp.width*bmp.height>MAXSRC)k=Math.sqrt(MAXSRC/(bmp.width*bmp.height));const full=mk(Math.max(1,Math.round(bmp.width*k)),Math.max(1,Math.round(bmp.height*k)));const fx=full.getContext("2d");fx.imageSmoothingQuality="high";fx.drawImage(bmp,0,0,full.width,full.height);if(bmp.close)bmp.close();const kp=Math.min(1,1600/Math.max(full.width,full.height));srcFull=full;srcPrev=kp<1?resample(full,0,0,full.width,full.height,Math.max(1,Math.round(full.width*kp)),Math.max(1,Math.round(full.height*kp))):full;srcName=baseName(f.name)||"photo";srcBytes=f.size;pos={x:.5,y:.5};$("uploadArea").classList.add("hidden");$("workspace").classList.add("active");$("summary").textContent=srcName+" | "+full.width+" × "+full.height+" px | "+fmtSize(f.size);schedule();}catch(e){showError("Could not open this file as an image. Choose JPG, PNG, or WebP.");}$("processingOverlay").classList.remove("active");}
+
+function doOp(op){if(!srcFull)return;srcFull=applyOp(srcFull,op);srcPrev=applyOp(srcPrev,op);pos={x:.5,y:.5};$("summary").textContent=srcName+" | "+srcFull.width+" × "+srcFull.height+" px | "+fmtSize(srcBytes);schedule();}
+
+function applyOp(src,op){const w=src.width;const h=src.height;if(op==="flip"){const c=mk(w,h);const x=c.getContext("2d");x.translate(w,0);x.scale(-1,1);x.drawImage(src,0,0);return c;}const c=mk(h,w);const x=c.getContext("2d");if(op==="cw"){x.translate(h,0);x.rotate(Math.PI/2);}else{x.translate(0,w);x.rotate(-Math.PI/2);}x.drawImage(src,0,0);return c;}
+
+function todayIso(){const d=new Date;return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+
+function dateError(){const w=printParts();const now=todayIso();const dob=$("dobIn").value;const pd=$("photoIn").value;if(w.d&&!dob)return"Select Date of Birth (DOB).";if(w.p&&!pd)return"Select Photo Date.";if(w.d&&dob<"1900-01-01")return"Enter a valid Date of Birth (year 1900 or later).";if(w.d&&dob>now)return"Date of Birth cannot be a future date.";if(w.p&&pd<"1900-01-01")return"Enter a valid Photo Date (year 1900 or later).";if(w.p&&pd>now)return"Photo Date cannot be a future date.";if(w.d&&w.p&&pd<dob)return"Photo Date cannot be before Date of Birth.";return"";}
+
+function resetAll(){srcFull=null;srcPrev=null;outRes=null;$("resBox").classList.add("hidden");$("workspace").classList.remove("active");$("uploadArea").classList.remove("hidden");$("nameIn").value="";$("dobIn").value="";$("photoIn").value=todayIso();showError("");showWarn("");}
+
+function checkInput(){if(printParts().n&&!$("nameIn").value.trim())return"Enter Full Name.";const de=dateError();if(de)return de;const spRaw=$("stripPx").value.trim();if(spRaw!==""){const sp=parseFloat(spRaw);if(!Number.isFinite(sp)||sp<0)return"Enter a valid Strip Height (px).";}const b=baseDims();if(!isOrig()&&!b.ok)return"Enter valid Width and Height greater than 0.";const g=geom(b.w,b.h,1);if(g.tw>MAXOUT||g.th>MAXOUT||g.tw*g.th>MAXOUTPX)return"Output size exceeds browser limit. Reduce dimensions.";const mxRaw=$("maxVal").value.trim();const mnRaw=$("minVal").value.trim();if(mxRaw!==""&&(!Number.isFinite(parseFloat(mxRaw))||parseFloat(mxRaw)<0))return"Enter a valid Max Size.";if(mnRaw!==""&&(!Number.isFinite(parseFloat(mnRaw))||parseFloat(mnRaw)<0))return"Enter a valid Min Size.";const mx=kbBytes("maxVal");const mn=kbBytes("minVal");if(mx&&mn&&mn>mx)return"Min Size cannot be greater than Max Size.";return"";}
+
+function extFor(){const f=$("fmt").value;return f==="jpeg"?"jpg":f;}
+
+function fileName(){const rawSuf=$("suffix").value.trim();const suf=rawSuf&&rawSuf.replace(/[\\/:*?"<>|#&'\s]+/g,"")?safeName(rawSuf):"";return safeName(srcName)+(suf?"-"+suf:"")+"."+extFor();}
+
+async function exportPhoto(){const fmt=$("fmt").value;const dpi=dpiVal();const L=limits();const b=baseDims();let scale=1;let shrinkNote="";for(let t=0;t<14;t++){const c=render(srcFull,b.w,b.h,scale,false);const r=await encodeRange(c,fmt,dpi,{q:+$("qual").value/100,max:fmt==="png"&&!L.max?0:L.max,min:L.min,pad:$("padB").checked});if(r.fail&&$("shrinkPx").checked&&L.max&&r.blob.size>L.max){scale*=.88;shrinkNote="Dimensions reduced to "+Math.round(scale*100)+"% to meet Max Size.";continue;}return{blob:r.blob,w:c.width,h:c.height,q:r.q,note:[shrinkNote,r.note].filter(Boolean).join(" "),fail:r.fail};}const c=render(srcFull,b.w,b.h,scale,false);const r=await encodeRange(c,fmt,dpi,{q:.05,max:L.max,min:0,pad:false});return{blob:r.blob,w:c.width,h:c.height,q:r.q,note:"Could not reach the target KB limit.",fail:true};}
+
+async function runGo(){if(busy||!srcFull)return;const err=checkInput();showError(err);if(err)return;busy=true;$("processingOverlay").classList.add("active");$("processingTitle").textContent="Creating Photo...";$("processingText").textContent="Please do not close the browser.";await new Promise(r=>setTimeout(r,60));try{const r=await exportPhoto();outRes=r;const url=URL.createObjectURL(r.blob);if($("resImg").dataset.u)URL.revokeObjectURL($("resImg").dataset.u);$("resImg").src=url;$("resImg").dataset.u=url;$("resBox").classList.toggle("bad",r.fail);$("resInfo").textContent="Ready: "+r.w+" × "+r.h+" px"+mmText(r.w,r.h)+" | "+fmtSize(r.blob.size)+" | "+extFor().toUpperCase();$("resNote").textContent=r.note;$("resNote").classList.toggle("hidden",!r.note);$("resBox").classList.remove("hidden");}catch(e){showError("Could not create photo. Try another image or smaller size.");}$("processingOverlay").classList.remove("active");busy=false;}
+
+function saveSet(){if(!$("remSet").checked){try{localStorage.removeItem("rs-namedob");}catch(e){}return;}const o={};REM.forEach(id=>{const el=$(id);o[id]=el.type==="checkbox"?el.checked:el.value;});try{localStorage.setItem("rs-namedob",JSON.stringify(o));}catch(e){}}
+
+function loadSet(){let o=null;try{o=JSON.parse(localStorage.getItem("rs-namedob")||"null");}catch(e){}if(!o)return;REM.forEach(id=>{if(!(id in o))return;const el=$(id);if(el.type==="checkbox")el.checked=!!o[id];else el.value=o[id];const tag=$(id+"V");if(el.type==="range"&&tag)tag.textContent=el.value+(id==="bw"||id==="bright"||id==="contrast"?"":"%");});}
+
+function applyPreset(v){const p=PRESETS[v];if(!p)return;$("outW").value=p[0];$("outH").value=p[1];$("unit").value=p[2];$("dpi").value=String(p[3]);$("maxVal").value=p[4];$("minVal").value=p[5];$("kbUnit").value="KB";$("stripPx").value=p[6];if(p[6])$("placement").value="bin";}
+
+function pickTab(name){document.querySelectorAll(".tab-btn").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);b.setAttribute("aria-selected",on?"true":"false");});document.querySelectorAll(".tab-content").forEach(p=>p.classList.toggle("active",p.id==="tab-"+name));}
+
+function bindRange(id,vid,suffix){const el=$(id);const upd=()=>{$(vid).textContent=el.value+(suffix||"");};el.addEventListener("input",upd);upd();}
+
+function setSwatch(group,val){document.querySelectorAll('.color-swatch[data-g="'+group+'"]').forEach(s=>s.classList.toggle("active",s.dataset.c.toLowerCase()===val.toLowerCase()));}
+
+function brightOf(hex){const n=parseInt(hex.slice(1),16);return.299*(n>>16)+.587*(n>>8&255)+.114*(n&255);}
+
+document.querySelectorAll(".tab-btn").forEach(b=>b.addEventListener("click",()=>pickTab(b.dataset.tab)));
+
+[["textSize","textSizeV","%"],["stripPct","stripPctV","%"],["opacity","opacityV","%"],["bw","bwV",""],["fZoom","fZoomV","%"],["qual","qualV","%"],["bright","brightV",""],["contrast","contrastV",""]].forEach(a=>bindRange(a[0],a[1],a[2]));
+
+REM.concat(["nameIn","dobIn","photoIn","fZoom"]).forEach(id=>{$(id).addEventListener("input",()=>{if(id==="preset"||id==="outW"||id==="outH"||id==="unit")pos={x:.5,y:.5};if(id==="fitMode")pos={x:.5,y:.5};schedule();saveSet();});});
+
+$("preset").addEventListener("change",()=>{const v=$("preset").value;if(lastP==="tn"&&v!=="tn"&&!PRESETS[v])$("stripPx").value="";lastP=v;if(PRESETS[v])applyPreset(v);else if(v==="custom"&&!$("outW").value){$("outW").value=srcFull?srcFull.width:"";$("outH").value=srcFull?srcFull.height:"";$("unit").value="px";}pos={x:.5,y:.5};schedule();saveSet();});
+
+["outW","outH","unit","dpi"].forEach(id=>$(id).addEventListener("input",()=>{if(PRESETS[$("preset").value])$("preset").value="custom";schedule();}));
+
+$("remSet").addEventListener("change",saveSet);
+
+document.querySelectorAll(".color-swatch[data-g]").forEach(s=>s.addEventListener("click",()=>{const g=s.dataset.g;if(g==="strip"){$("stripColor").value=s.dataset.c;if(brightOf(s.dataset.c)<110)$("textColor").value="#ffffff";else if(brightOf($("textColor").value)>200)$("textColor").value="#000000";}else $("textColor").value=s.dataset.c;setSwatch("strip",$("stripColor").value);setSwatch("text",$("textColor").value);schedule();saveSet();}));
+
+$("stripColor").addEventListener("input",()=>setSwatch("strip",$("stripColor").value));
+
+$("textColor").addEventListener("input",()=>setSwatch("text",$("textColor").value));
+
+document.querySelectorAll(".chip[data-v]").forEach(c=>c.addEventListener("click",()=>{$("maxVal").value=c.dataset.v;$("kbUnit").value="KB";schedule();saveSet();}));
+
+$("todayBtn").addEventListener("click",()=>{const d=new Date;$("photoIn").value=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");schedule();});
+
+$("centerBtn").addEventListener("click",()=>{pos={x:.5,y:.5};$("fZoom").value=100;$("fZoomV").textContent="100%";schedule();});
+
+$("rotL").addEventListener("click",()=>doOp("ccw"));
+
+$("rotR").addEventListener("click",()=>doOp("cw"));
+
+$("flipH").addEventListener("click",()=>doOp("flip"));
+
+$("goBtn").addEventListener("click",runGo);
+
+$("dlBtn").addEventListener("click",()=>outRes&&saveBlob(outRes.blob,fileName()));
+
+$("newBtn").addEventListener("click",resetAll);
+
+$("uploadArea").addEventListener("click",()=>$("fileInput").click());
+
+$("uploadArea").addEventListener("dragover",e=>{e.preventDefault();$("uploadArea").classList.add("dragover");});
+
+$("uploadArea").addEventListener("dragleave",()=>$("uploadArea").classList.remove("dragover"));
+
+$("uploadArea").addEventListener("drop",e=>{e.preventDefault();$("uploadArea").classList.remove("dragover");if(e.dataTransfer.files.length)loadFile(e.dataTransfer.files[0]);});
+
+$("fileInput").addEventListener("change",e=>{if(e.target.files.length)loadFile(e.target.files[0]);e.target.value="";});
+
+window.addEventListener("resize",schedule);
+
+loadSet();
+
+(()=>{const d=new Date;$("photoIn").value=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");})();
+
+setSwatch("strip",$("stripColor").value);
+
+setSwatch("text",$("textColor").value);
+
+syncUi();
+
+</script>
+
+<script src="/js/ad-manager.js" defer></script>
+
+<script src="/js/main.js" defer></script>
+
+</body>
+
+</html>
