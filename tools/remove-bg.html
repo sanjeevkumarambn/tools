@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Remove Background Free – फोटो का BG हटाएँ, Crop व KB</title>
+<title>Remove Background Free: फोटो का BG हटाएँ, Crop व KB</title>
 <meta name="description" content="फ्री Remove Background टूल से फोटो का BG हटाएँ, Crop करें, नया रंग या फोटो लगाएँ और साइज़, DPI व KB सेट करें। बिना अपलोड किए सुरक्षित डाउनलोड।">
 <meta name="keywords" content="Remove Background, Background Remover, फ़ोटो का Background हटाएँ, Crop Photo After Remove BG, Passport Photo Background, Photo Size KB, Photo Resize">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
@@ -11,7 +11,7 @@
 <meta property="og:locale" content="hi_IN">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tools.rojgarsangam.in/tools/remove-bg">
-<meta property="og:title" content="Remove Background Free – फोटो का BG हटाएँ, Crop व KB">
+<meta property="og:title" content="Remove Background Free: फोटो का BG हटाएँ, Crop व KB">
 <meta property="og:description" content="फ्री Remove Background टूल से फोटो का BG हटाएँ, Crop करें, नया रंग या फोटो लगाएँ और साइज़, DPI व KB सेट करें। बिना अपलोड किए सुरक्षित डाउनलोड।">
 <meta property="og:image" content="https://tools.rojgarsangam.in/images/og/remove-background-online-free-rojgar-sangam.webp">
 <meta property="og:image:secure_url" content="https://tools.rojgarsangam.in/images/og/remove-background-online-free-rojgar-sangam.webp">
@@ -22,7 +22,7 @@
 <meta property="og:site_name" content="Rojgar Sangam Tools">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://tools.rojgarsangam.in/tools/remove-bg">
-<meta name="twitter:title" content="Remove Background Free – फोटो का BG हटाएँ, Crop व KB">
+<meta name="twitter:title" content="Remove Background Free: फोटो का BG हटाएँ, Crop व KB">
 <meta name="twitter:description" content="फ्री Remove Background टूल से फोटो का BG हटाएँ, Crop करें, नया रंग या फोटो लगाएँ और साइज़, DPI व KB सेट करें। बिना अपलोड किए सुरक्षित डाउनलोड।">
 <meta name="twitter:image" content="https://tools.rojgarsangam.in/images/og/remove-background-online-free-rojgar-sangam.webp">
 <meta name="twitter:image:alt" content="Remove Background - Rojgar Sangam Tools">
@@ -409,6 +409,13 @@ input[type="range"]{width:100%;accent-color:#00079e;cursor:pointer;}
 </div>
 <div id="bg-blur" class="hidden"><div class="slider-section"><label for="bgBlur">Blur Strength <span id="bgBlurV">10</span></label><input type="range" id="bgBlur" min="1" max="30" step="1" value="10"></div></div>
 <p class="hint">Transparent stays transparent in PNG and WebP. JPG fills with white.</p>
+<h3 class="sec">Border</h3>
+<div class="check-list"><label><input type="checkbox" id="bOn"><span>Add Border</span></label></div>
+<div id="bOpts" class="hidden">
+<label class="lbl" for="bType">Border Type</label><select id="bType" class="text-input"><option value="photo">Photo Border</option><option value="outline">Subject Outline</option></select>
+<label class="lbl" for="bColor">Border Color</label><input type="color" id="bColor" class="color-in" value="#000000">
+<div class="slider-section"><label for="bWidth">Border Width <span id="bWidthV">6 px</span></label><input type="range" id="bWidth" min="1" max="60" step="1" value="6"></div>
+</div>
 </div>
 <div id="tab-brush" class="tab-content">
 <div class="tool-mode-wrap">
@@ -525,6 +532,7 @@ input[type="range"]{width:100%;accent-color:#00079e;cursor:pointer;}
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Background: Transparent, Color और Custom Color</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Transparent" पीछे कुछ नहीं रखता और PNG या WebP में पारदर्शी ही सेव होता है। रंग वाले गोले पर दबाने से सफ़ेद, नीला, लाल जैसा रंग लग जाता है। "Custom Color" से कोई भी रंग चुन सकते हैं। फॉर्म सफ़ेद या हल्का नीला Background माँगे, तो वही चुनें।</p></div></div>
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Background: Gradient</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Color 1", "Color 2" और "Direction" चुनें। Background एक रंग से दूसरे रंग में धीरे-धीरे बदलता है। प्रोफ़ाइल फ़ोटो या पोस्टर के लिए यह अच्छा लगता है।</p></div></div>
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Background: Photo</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Select BG Photo" से अपनी कोई भी इमेज Background में लगा सकते हैं। फ़ोटो खिंचती नहीं है। वह पूरे पेज को भरती है और ज़रूरत पर किनारे से कटती है।</p></div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Border: Photo Border और Subject Outline</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Background" टैब में "Add Border" पर निशान लगाएँ। "Photo Border" फ़ोटो के चारों किनारों पर पट्टी बनाता है और फ़ोटो का नाप नहीं बदलता। "Subject Outline" व्यक्ति या सामान के आकार के साथ रेखा बनाता है। "Border Color" से रंग और "Border Width" से मोटाई तय करें।</p></div></div>
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Background: Blur BG</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Subject के पीछे आपकी असली फ़ोटो ही लगती है, पर धुंधली होकर। "Blur Strength" स्लाइडर जितना बढ़ाएँगे, धुंधलापन उतना ज़्यादा होगा।</p></div></div>
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Brush: Erase, Restore और Pan</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Erase" ब्रश जहाँ चलता है वहाँ का हिस्सा हटा देता है। "Restore" हटा हुआ हिस्सा असली फ़ोटो से लौटा देता है। "Pan" चुनकर बड़ी इमेज को उँगली या माउस से घुमा सकते हैं। ब्रश चलाने से पहले इमेज को Zoom करें।</p></div></div>
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Brush Size और Hardness</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>"Brush Size" स्क्रीन पर ब्रश का गोला तय करता है। बाल और कान जैसी बारीक जगह पर छोटा ब्रश लें। "Hardness" 100% पर साफ़ कटाई करता है। कम करने पर ब्रश का किनारा नरम हो जाता है।</p></div></div>
@@ -539,7 +547,7 @@ input[type="range"]{width:100%;accent-color:#00079e;cursor:pointer;}
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Allow px shrink</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>सबसे कम क्वालिटी पर भी फ़ाइल सीमा से बड़ी रहे, तो यह विकल्प इमेज का नाप थोड़ा-थोड़ा घटाता है। पेज साफ़ बताता है कि नाप कितना घटा। फॉर्म में नाप भी तय हो, तो इसे बंद रखें।</p></div></div>
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Filename Suffix</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>डाउनलोड होने वाली फ़ाइल का नाम असली नाम और "Filename Suffix" जोड़कर बनता है। जैसे photo.jpg से photo-no-bg.jpg बनती है। खाली छोड़ने पर असली नाम ही रहता है।</p></div></div>
 <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>कई इमेज और ZIP</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>कई इमेज चुनने पर ऊपर छोटे चित्र की पट्टी दिखती है। किसी पर दबाकर उसे ठीक करें और ✕ से हटाएँ। रंग, साइज़ और फॉर्मेट सब इमेज पर लागू होते हैं, पर हर इमेज का Crop अलग रहता है। "Download ZIP" सबको एक ZIP में देता है।</p></div></div>
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>ऊपर के बटन</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Undo और Redo बटन ब्रश का आख़िरी बदलाव लौटाते हैं (Ctrl+Z और Ctrl+Y भी चलते हैं)। +, &minus; और Fit इमेज का Zoom बदलते हैं। Rotate और Flip बटन इमेज घुमाते हैं। "Crop" से Background हटने के बाद इमेज काट सकते हैं। "Original" असली इमेज दिखाता है। "Add" नई इमेज जोड़ता है और "Reset" शुरू से लाता है।</p></div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>ऊपर के बटन</span><i class="faq-icon">+</i></div><div class="faq-answer"><p>Undo और Redo बटन ब्रश और Crop का आख़िरी बदलाव लौटाते हैं (Ctrl+Z और Ctrl+Y भी चलते हैं)। +, &minus; और Fit इमेज का Zoom बदलते हैं। Rotate और Flip बटन इमेज घुमाते हैं। "Crop" से Background हटने के बाद इमेज काट सकते हैं। "Original" असली इमेज दिखाता है। "Add" नई इमेज जोड़ता है और "Reset" शुरू से लाता है।</p></div></div>
 </div>
 </div>
 </div>
@@ -684,9 +692,27 @@ function paintBg(x,it,b){const w=it.w;const h=it.h;if(b.type==="color"){x.fillSt
 
 function shadowState(){return{on:$("shOn").checked,op:+$("shOp").value/100,blur:+$("shBlur").value,dy:+$("shDy").value};}
 
-function compKey(it){const b=bgState();const s=shadowState();return it.id+"|"+it.ver+"|"+$("smooth").value+"|"+$("shift").value+"|"+$("hard").value+"|"+$("feather").value+"|"+JSON.stringify(b)+(b.type==="photo"?"|"+(bgPhoto?bgPhoto.width:0):"")+"|"+JSON.stringify(s);}
+function borderState(){return{on:$("bOn").checked,type:$("bType").value,color:$("bColor").value,width:+$("bWidth").value};}
 
-function getComposite(it){const key=compKey(it);if(comp.key===key&&comp.canvas)return comp.canvas;const c=mk(it.w,it.h);const x=c.getContext("2d");paintBg(x,it,bgState());const subj=getSubject(it);const s=shadowState();if(s.on){x.save();const k=it.w/600;x.shadowColor="rgba(0,0,0,"+s.op+")";x.shadowBlur=s.blur*k;x.shadowOffsetY=s.dy*k;x.drawImage(subj,0,0);x.restore();}else x.drawImage(subj,0,0);comp.key=key;comp.canvas=c;return c;}
+function outlineRadius(it){const b=borderState();return b.on&&b.type==="outline"?Math.max(1,Math.round(b.width*it.w/600)):0;}
+
+function outlineSubject(it,subj){const r=outlineRadius(it);if(!r)return subj;const a=getAlpha(it);const tint=mk(it.w,it.h);const tx=tint.getContext("2d");const id=tx.createImageData(it.w,it.h);for(let i=0;i<a.length;i++)id.data[4*i+3]=Math.min(255,Math.max(0,(a[i]-96)*4));tx.putImageData(id,0,0);tx.globalCompositeOperation="source-in";tx.fillStyle=borderState().color;tx.fillRect(0,0,it.w,it.h);const c=mk(it.w,it.h);const x=c.getContext("2d");const n=Math.min(120,Math.max(24,r*2));for(let i=0;i<n;i++)x.drawImage(tint,Math.cos(2*Math.PI*i/n)*r,Math.sin(2*Math.PI*i/n)*r);x.drawImage(subj,0,0);return c;}
+
+function frameRect(x,X,Y,W,H,w,color){w=Math.min(w,Math.min(W,H)/2);x.save();x.fillStyle=color;x.fillRect(X,Y,W,w);x.fillRect(X,Y+H-w,W,w);x.fillRect(X,Y,w,H);x.fillRect(X+W-w,Y,w,H);x.restore();}
+
+function photoBorder(c,scale){const b=borderState();if(!b.on||b.type!=="photo")return c;frameRect(c.getContext("2d"),0,0,c.width,c.height,Math.max(1,Math.round(b.width*(scale&&scale<1?scale:1))),b.color);return c;}
+
+function previewBorder(it,X,Y,W,H){const b=borderState();if(!b.on||b.type!=="photo")return;const o=outSize(it);const mode=o.orig?"orig":$("fitMode").value;const k=mode==="fit"?Math.min(o.w/it.w,o.h/it.h):o.w/W;frameRect(vctx,X,Y,W,H,b.width/k,b.color);}
+
+function cropPad(it){return Math.round(Math.min(it.w,it.h)*0.02)+outlineRadius(it);}
+
+function snapCrop(it){return{src:it.src,od:it.od,mask:it.mask,ai:it.ai,w:it.w,h:it.h,ow:it.ow,oh:it.oh,thumb:it.thumb};}
+
+function swapState(from,to){const e=cur[from].pop();if(e.src){cur[to].push(snapCrop(cur));exitCropMode();Object.assign(cur,e);cur.frame=null;cur.manual=false;cur.alpha=null;cur.subj=null;}else{cur[to].push(cur.mask.slice());cur.mask=e;}cur.ver++;comp.key="";if(e.src){renderThumbs();updateSummary();syncSize();fitView();}updateHistoryBtns();schedule();}
+
+function compKey(it){const b=bgState();const s=shadowState();return it.id+"|"+it.ver+"|"+$("smooth").value+"|"+$("shift").value+"|"+$("hard").value+"|"+$("feather").value+"|"+JSON.stringify(b)+(b.type==="photo"?"|"+(bgPhoto?bgPhoto.width:0):"")+"|"+JSON.stringify(s)+(outlineRadius(it)?"|"+outlineRadius(it)+$("bColor").value:"");}
+
+function getComposite(it){const key=compKey(it);if(comp.key===key&&comp.canvas)return comp.canvas;const c=mk(it.w,it.h);const x=c.getContext("2d");paintBg(x,it,bgState());const subj=outlineSubject(it,getSubject(it));const s=shadowState();if(s.on){x.save();const k=it.w/600;x.shadowColor="rgba(0,0,0,"+s.op+")";x.shadowBlur=s.blur*k;x.shadowOffsetY=s.dy*k;x.drawImage(subj,0,0);x.restore();}else x.drawImage(subj,0,0);comp.key=key;comp.canvas=c;return c;}
 
 function unitPx(v,unit,dpi){if(unit==="mm")return v*dpi/25.4;if(unit==="cm")return v*dpi/2.54;if(unit==="inch")return v*dpi;return v;}
 
@@ -708,21 +734,21 @@ function syncSize(){if(!cur)return;const p=$("preset").value;const o=outSize(cur
 
 function updateCropInfo(){if(!cropRect)return;$("cropInfo").textContent="Crop: "+Math.round(cropRect.w)+" × "+Math.round(cropRect.h)+" px";}
 
-function enterCropMode(){if(!cur||cur.status==="wait")return;showOrig=false;$("cmpBtn").classList.remove("on");$("cmpBtn").textContent="Original";cropMode=true;const bx=subjectBox(cur);if(bx){const pad=Math.round(Math.min(cur.w,cur.h)*0.02);const x0=Math.max(0,bx.x0-pad);const y0=Math.max(0,bx.y0-pad);const x1=Math.min(cur.w,bx.x1+pad);const y1=Math.min(cur.h,bx.y1+pad);cropRect={x:x0,y:y0,w:Math.max(10,x1-x0),h:Math.max(10,y1-y0)};}else{const m=Math.round(Math.min(cur.w,cur.h)*0.05);cropRect={x:m,y:m,w:Math.max(10,cur.w-2*m),h:Math.max(10,cur.h-2*m)};}$("cropBar").classList.remove("hidden");$("cropBtn").classList.add("on");$("cursorCircle").style.display="none";view.style.cursor="crosshair";view.style.touchAction="none";updateCropInfo();fitView();schedule();}
+function enterCropMode(){if(!cur||cur.status==="wait")return;showOrig=false;$("cmpBtn").classList.remove("on");$("cmpBtn").textContent="Original";cropMode=true;const bx=subjectBox(cur);if(bx){const pad=cropPad(cur);const x0=Math.max(0,bx.x0-pad);const y0=Math.max(0,bx.y0-pad);const x1=Math.min(cur.w,bx.x1+pad);const y1=Math.min(cur.h,bx.y1+pad);cropRect={x:x0,y:y0,w:Math.max(10,x1-x0),h:Math.max(10,y1-y0)};}else{const m=Math.round(Math.min(cur.w,cur.h)*0.05);cropRect={x:m,y:m,w:Math.max(10,cur.w-2*m),h:Math.max(10,cur.h-2*m)};}$("cropBar").classList.remove("hidden");$("cropBtn").classList.add("on");$("cursorCircle").style.display="none";view.style.cursor="crosshair";view.style.touchAction="none";updateCropInfo();fitView();schedule();}
 
 function exitCropMode(){cropMode=false;cropRect=null;cropDrag=null;$("cropBar").classList.add("hidden");$("cropBtn").classList.remove("on");view.style.touchAction=activeTab()==="brush"&&tool!=="pan"?"none":activeTab()==="size"&&$("fitMode").value==="crop"&&$("preset").value!=="orig"?"none":"auto";view.style.cursor=activeTab()==="brush"?tool==="pan"?"grab":"none":activeTab()==="size"?"move":"default";schedule();}
 
-function trimEmptyCrop(){if(!cur)return;const bx=subjectBox(cur);if(!bx){showError("No visible subject found to trim.");return;}showError("");const pad=Math.round(Math.min(cur.w,cur.h)*0.02);const x0=Math.max(0,bx.x0-pad);const y0=Math.max(0,bx.y0-pad);const x1=Math.min(cur.w,bx.x1+pad);const y1=Math.min(cur.h,bx.y1+pad);cropRect={x:x0,y:y0,w:Math.max(1,x1-x0),h:Math.max(1,y1-y0)};updateCropInfo();schedule();}
+function trimEmptyCrop(){if(!cur)return;const bx=subjectBox(cur);if(!bx){showError("No visible subject found to trim.");return;}showError("");const pad=cropPad(cur);const x0=Math.max(0,bx.x0-pad);const y0=Math.max(0,bx.y0-pad);const x1=Math.min(cur.w,bx.x1+pad);const y1=Math.min(cur.h,bx.y1+pad);cropRect={x:x0,y:y0,w:Math.max(1,x1-x0),h:Math.max(1,y1-y0)};updateCropInfo();schedule();}
 
 function sliceU8(src,w,x0,y0,nw,nh){const dst=new Uint8Array(nw*nh);for(let y=0;y<nh;y++){const so=(y0+y)*w+x0;dst.set(src.subarray(so,so+nw),y*nw);}return dst;}
 
-function applyFreeCrop(){if(!cur||!cropRect)return;const it=cur;const x0=Math.max(0,Math.min(it.w-1,Math.round(cropRect.x)));const y0=Math.max(0,Math.min(it.h-1,Math.round(cropRect.y)));const nw=Math.max(1,Math.min(it.w-x0,Math.round(cropRect.w)));const nh=Math.max(1,Math.min(it.h-y0,Math.round(cropRect.h)));if(nw===it.w&&nh===it.h&&x0===0&&y0===0){exitCropMode();return;}const s=mk(nw,nh);const sx=s.getContext("2d",{willReadFrequently:true});sx.drawImage(it.src,x0,y0,nw,nh,0,0,nw,nh);const od=sx.getImageData(0,0,nw,nh);it.mask=sliceU8(it.mask,it.w,x0,y0,nw,nh);if(it.ai)it.ai=sliceU8(it.ai,it.w,x0,y0,nw,nh);it.ow=Math.max(1,Math.round(it.ow*(nw/it.w)));it.oh=Math.max(1,Math.round(it.oh*(nh/it.h)));it.w=nw;it.h=nh;it.src=s;it.od=od;const t=mk(64,64);const k=Math.max(64/nw,64/nh);t.getContext("2d").drawImage(s,(64-nw*k)/2,(64-nh*k)/2,nw*k,nh*k);it.thumb=t;it.undo=[];it.redo=[];it.frame=null;it.manual=false;it.ver++;it.alpha=null;it.subj=null;comp.key="";exitCropMode();updateHistoryBtns();renderThumbs();updateSummary();syncSize();fitView();schedule();}
+function applyFreeCrop(){if(!cur||!cropRect)return;const it=cur;const x0=Math.max(0,Math.min(it.w-1,Math.round(cropRect.x)));const y0=Math.max(0,Math.min(it.h-1,Math.round(cropRect.y)));const nw=Math.max(1,Math.min(it.w-x0,Math.round(cropRect.w)));const nh=Math.max(1,Math.min(it.h-y0,Math.round(cropRect.h)));if(nw===it.w&&nh===it.h&&x0===0&&y0===0){exitCropMode();return;}if(it.undo.length>=15)it.undo.shift();it.undo.push(snapCrop(it));it.redo=[];const s=mk(nw,nh);const sx=s.getContext("2d",{willReadFrequently:true});sx.drawImage(it.src,x0,y0,nw,nh,0,0,nw,nh);const od=sx.getImageData(0,0,nw,nh);it.mask=sliceU8(it.mask,it.w,x0,y0,nw,nh);if(it.ai)it.ai=sliceU8(it.ai,it.w,x0,y0,nw,nh);it.ow=Math.max(1,Math.round(it.ow*(nw/it.w)));it.oh=Math.max(1,Math.round(it.oh*(nh/it.h)));it.w=nw;it.h=nh;it.src=s;it.od=od;const t=mk(64,64);const k=Math.max(64/nw,64/nh);t.getContext("2d").drawImage(s,(64-nw*k)/2,(64-nh*k)/2,nw*k,nh*k);it.thumb=t;it.frame=null;it.manual=false;it.ver++;it.alpha=null;it.subj=null;comp.key="";exitCropMode();updateHistoryBtns();renderThumbs();updateSummary();syncSize();fitView();schedule();}
 
 function cropHit(p){if(!cropRect)return"";const r=cropRect;const hr=Math.max(14,Math.max(cur.w,cur.h)*0.025);const near=(ax,ay)=>Math.hypot(p.x-ax,p.y-ay)<=hr;if(near(r.x,r.y))return"nw";if(near(r.x+r.w,r.y))return"ne";if(near(r.x,r.y+r.h))return"sw";if(near(r.x+r.w,r.y+r.h))return"se";if(p.x>=r.x&&p.x<=r.x+r.w&&p.y>=r.y&&p.y<=r.y+r.h)return"move";return"new";}
 
 function drawCropOverlay(it){const r=cropRect;if(!r)return;vctx.save();vctx.fillStyle="rgba(0,0,0,0.55)";vctx.beginPath();vctx.rect(0,0,it.w,it.h);vctx.rect(r.x,r.y,r.w,r.h);vctx.fill("evenodd");const lw=Math.max(2,Math.min(it.w,it.h)/280);vctx.strokeStyle="#ffffff";vctx.lineWidth=lw;vctx.strokeRect(r.x,r.y,r.w,r.h);vctx.strokeStyle="rgba(255,255,255,0.45)";vctx.lineWidth=Math.max(1,lw/2);vctx.beginPath();vctx.moveTo(r.x+r.w/3,r.y);vctx.lineTo(r.x+r.w/3,r.y+r.h);vctx.moveTo(r.x+r.w*2/3,r.y);vctx.lineTo(r.x+r.w*2/3,r.y+r.h);vctx.moveTo(r.x,r.y+r.h/3);vctx.lineTo(r.x+r.w,r.y+r.h/3);vctx.moveTo(r.x,r.y+r.h*2/3);vctx.lineTo(r.x+r.w,r.y+r.h*2/3);vctx.stroke();const hs=Math.max(8,lw*4);vctx.fillStyle="#00079e";vctx.strokeStyle="#ffffff";vctx.lineWidth=Math.max(1.5,lw*0.7);[[r.x,r.y],[r.x+r.w,r.y],[r.x,r.y+r.h],[r.x+r.w,r.y+r.h]].forEach(pt=>{vctx.fillRect(pt[0]-hs/2,pt[1]-hs/2,hs,hs);vctx.strokeRect(pt[0]-hs/2,pt[1]-hs/2,hs,hs);});vctx.restore();}
 
-function drawView(){rafId=0;if(!cur)return;const it=cur;if(view.width!==it.w||view.height!==it.h){view.width=it.w;view.height=it.h;fitView();}vctx.clearRect(0,0,it.w,it.h);if(showOrig||it.status==="wait"){vctx.drawImage(it.src,0,0);return;}vctx.drawImage(getComposite(it),0,0);if(cropMode&&cropRect){drawCropOverlay(it);}else if(activeTab()==="size"&&$("preset").value!=="orig"&&$("fitMode").value==="crop"){const f=getFrame(it);const L=frameLimits(it);const fw=f.h*L.A;const x0=f.cx-fw/2;const y0=f.cy-f.h/2;vctx.save();vctx.fillStyle="rgba(0,0,0,0.55)";vctx.beginPath();vctx.rect(0,0,it.w,it.h);vctx.rect(x0,y0,fw,f.h);vctx.fill("evenodd");vctx.lineWidth=Math.max(2,it.w/400);vctx.strokeStyle="#ffffff";vctx.strokeRect(x0,y0,fw,f.h);vctx.restore();}}
+function drawView(){rafId=0;if(!cur)return;const it=cur;if(view.width!==it.w||view.height!==it.h){view.width=it.w;view.height=it.h;fitView();}vctx.clearRect(0,0,it.w,it.h);if(showOrig||it.status==="wait"){vctx.drawImage(it.src,0,0);return;}vctx.drawImage(getComposite(it),0,0);if(cropMode&&cropRect){drawCropOverlay(it);return;}if(activeTab()==="size"&&$("preset").value!=="orig"&&$("fitMode").value==="crop"){const f=getFrame(it);const L=frameLimits(it);const fw=f.h*L.A;const x0=f.cx-fw/2;const y0=f.cy-f.h/2;vctx.save();vctx.fillStyle="rgba(0,0,0,0.55)";vctx.beginPath();vctx.rect(0,0,it.w,it.h);vctx.rect(x0,y0,fw,f.h);vctx.fill("evenodd");vctx.lineWidth=Math.max(2,it.w/400);vctx.strokeStyle="#ffffff";vctx.strokeRect(x0,y0,fw,f.h);vctx.restore();previewBorder(it,x0,y0,fw,f.h);}else previewBorder(it,0,0,it.w,it.h);}
 
 function schedule(){if(!rafId)rafId=requestAnimationFrame(drawView);}
 
@@ -738,9 +764,9 @@ function pt(e){const r=view.getBoundingClientRect();return{x:(e.clientX-r.left)*
 
 function saveState(){if(cur.undo.length>=15)cur.undo.shift();cur.undo.push(cur.mask.slice());cur.redo=[];updateHistoryBtns();}
 
-function undo(){if(!cur||!cur.undo.length)return;cur.redo.push(cur.mask.slice());cur.mask=cur.undo.pop();cur.ver++;updateHistoryBtns();schedule();}
+function undo(){if(!cur||!cur.undo.length)return;swapState("undo","redo");}
 
-function redo(){if(!cur||!cur.redo.length)return;cur.undo.push(cur.mask.slice());cur.mask=cur.redo.pop();cur.ver++;updateHistoryBtns();schedule();}
+function redo(){if(!cur||!cur.redo.length)return;swapState("redo","undo");}
 
 function updateHistoryBtns(){$("undoBtn").disabled=!cur||!cur.undo.length;$("redoBtn").disabled=!cur||!cur.redo.length;}
 
@@ -754,7 +780,7 @@ view.addEventListener("pointerdown",e=>{if(!cur||cur.status==="wait"||showOrig)r
 
 view.addEventListener("pointermove",e=>{moveCursor(e);if(cropMode&&cropDrag&&cur){const p=pt(e);const px=Math.max(0,Math.min(cur.w,p.x));const py=Math.max(0,Math.min(cur.h,p.y));const o=cropDrag.orig;const md=cropDrag.mode;const minS=10;if(md==="move"){cropRect.x=Math.max(0,Math.min(cur.w-o.w,o.x+(px-cropDrag.sx)));cropRect.y=Math.max(0,Math.min(cur.h-o.h,o.y+(py-cropDrag.sy)));}else if(md==="new"){const x0=Math.min(cropDrag.sx,px);const y0=Math.min(cropDrag.sy,py);cropRect={x:Math.max(0,x0),y:Math.max(0,y0),w:Math.max(minS,Math.abs(px-cropDrag.sx)),h:Math.max(minS,Math.abs(py-cropDrag.sy))};cropRect.w=Math.min(cropRect.w,cur.w-cropRect.x);cropRect.h=Math.min(cropRect.h,cur.h-cropRect.y);}else{let x0=o.x;let y0=o.y;let x1=o.x+o.w;let y1=o.y+o.h;if(md==="nw"||md==="sw")x0=Math.min(px,x1-minS);if(md==="ne"||md==="se")x1=Math.max(px,x0+minS);if(md==="nw"||md==="ne")y0=Math.min(py,y1-minS);if(md==="sw"||md==="se")y1=Math.max(py,y0+minS);cropRect={x:x0,y:y0,w:x1-x0,h:y1-y0};}updateCropInfo();schedule();return;}if(drawing&&cur){brushTo(pt(e));}else if(dragFrame&&cur){const p=pt(e);cur.frame.cx=p.x+dragFrame.dx;cur.frame.cy=p.y+dragFrame.dy;cur.manual=true;clampFrame(cur,cur.frame);schedule();}else if(panStart){const w=$("canvasWrapper");w.scrollLeft=panStart.l-(e.clientX-panStart.x);w.scrollTop=panStart.t-(e.clientY-panStart.y);}});
 
-const endPtr=()=>{drawing=false;dragFrame=null;panStart=null;cropDrag=null;lastPt=null;updateHistoryBtns();};
+const endPtr=()=>{if(cropDrag&&cropDrag.mode==="new"&&cur&&cropRect){const k=view.getBoundingClientRect().width/cur.w;if(cropRect.w*k<16||cropRect.h*k<16){cropRect=cropDrag.orig;updateCropInfo();schedule();}}drawing=false;dragFrame=null;panStart=null;cropDrag=null;lastPt=null;updateHistoryBtns();};
 
 view.addEventListener("pointerup",endPtr);
 
@@ -772,7 +798,7 @@ function curFmt(){return $("fmt").value;}
 
 function padColor(fmt){const b=bgState();if(b.type==="color")return b.color;return fmt==="png"?null:"#ffffff";}
 
-function renderOutput(it,scale){const o=outSize(it);const fmt=curFmt();const cp=getComposite(it);let W=o.w;let H=o.h;if(scale&&scale<1){W=Math.max(1,Math.round(W*scale));H=Math.max(1,Math.round(H*scale));}const out=mk(W,H);const x=out.getContext("2d");const pad=padColor(fmt);if(pad){x.fillStyle=pad;x.fillRect(0,0,W,H);}x.imageSmoothingQuality="high";const mode=o.orig?"orig":$("fitMode").value;if(mode==="orig"||mode==="stretch"){if(pad&&fmt!=="png"&&bgState().type==="none"){x.fillStyle="#ffffff";x.fillRect(0,0,W,H);}x.drawImage(resample(cp,0,0,it.w,it.h,W,H),0,0);}else if(mode==="fit"){const k=Math.min(W/it.w,H/it.h);const dw=Math.max(1,Math.round(it.w*k));const dh=Math.max(1,Math.round(it.h*k));x.drawImage(resample(cp,0,0,it.w,it.h,dw,dh),Math.round((W-dw)/2),Math.round((H-dh)/2));}else{const f=getFrame(it);const L=frameLimits(it);const fw=f.h*L.A;x.drawImage(resample(cp,f.cx-fw/2,f.cy-f.h/2,fw,f.h,W,H),0,0);}if(fmt!=="png"&&!pad){const t=mk(W,H);const tx=t.getContext("2d");tx.fillStyle="#ffffff";tx.fillRect(0,0,W,H);tx.drawImage(out,0,0);return t;}return out;}
+function renderOutput(it,scale){const o=outSize(it);const fmt=curFmt();const cp=getComposite(it);let W=o.w;let H=o.h;if(scale&&scale<1){W=Math.max(1,Math.round(W*scale));H=Math.max(1,Math.round(H*scale));}const out=mk(W,H);const x=out.getContext("2d");const pad=padColor(fmt);if(pad){x.fillStyle=pad;x.fillRect(0,0,W,H);}x.imageSmoothingQuality="high";const mode=o.orig?"orig":$("fitMode").value;if(mode==="orig"||mode==="stretch"){if(pad&&fmt!=="png"&&bgState().type==="none"){x.fillStyle="#ffffff";x.fillRect(0,0,W,H);}x.drawImage(resample(cp,0,0,it.w,it.h,W,H),0,0);}else if(mode==="fit"){const k=Math.min(W/it.w,H/it.h);const dw=Math.max(1,Math.round(it.w*k));const dh=Math.max(1,Math.round(it.h*k));x.drawImage(resample(cp,0,0,it.w,it.h,dw,dh),Math.round((W-dw)/2),Math.round((H-dh)/2));}else{const f=getFrame(it);const L=frameLimits(it);const fw=f.h*L.A;x.drawImage(resample(cp,f.cx-fw/2,f.cy-f.h/2,fw,f.h,W,H),0,0);}if(fmt!=="png"&&!pad){const t=mk(W,H);const tx=t.getContext("2d");tx.fillStyle="#ffffff";tx.fillRect(0,0,W,H);tx.drawImage(out,0,0);return photoBorder(t,scale);}return photoBorder(out,scale);}
 
 const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?3988292384^c>>>1:c>>>1;t[n]=c>>>0;}return t;})();
 
@@ -811,6 +837,14 @@ document.querySelectorAll(".tab-btn").forEach(b=>b.addEventListener("click",()=>
 [["smooth","smoothV"," px"],["shift","shiftV"," px"],["hard","hardV","%"],["feather","featherV"," px"],["shOp","shOpV","%"],["shBlur","shBlurV",""],["shDy","shDyV",""],["bgBlur","bgBlurV",""],["brushSize","brushSizeV"," px"],["brushHard","brushHardV","%"],["autoM","autoMV","%"],["qual","qualV","%"]].forEach(a=>bindRange(a[0],a[1],a[2]));
 
 $("shOn").addEventListener("change",schedule);
+
+bindRange("bWidth","bWidthV"," px");
+
+$("bOn").addEventListener("change",()=>{$("bOpts").classList.toggle("hidden",!$("bOn").checked);schedule();});
+
+$("bType").addEventListener("change",schedule);
+
+$("bColor").addEventListener("input",schedule);
 
 $("fZoom").addEventListener("input",()=>{if(!cur)return;const L=frameLimits(cur);const f=getFrame(cur);f.h=L.hmax/(+$("fZoom").value/100);cur.manual=true;clampFrame(cur,f);$("fZoomV").textContent=$("fZoom").value+"%";schedule();});
 
@@ -900,7 +934,7 @@ $("uploadArea").addEventListener("drop",e=>{e.preventDefault();$("uploadArea").c
 
 $("fileInput").addEventListener("change",e=>{if(e.target.files.length)addFiles(e.target.files);e.target.value="";});
 
-document.addEventListener("keydown",e=>{if(!cur||!$("workspace").classList.contains("active"))return;const tg=e.target.tagName;if(tg==="INPUT"||tg==="SELECT"||tg==="TEXTAREA")return;if(cropMode&&e.key==="Escape"){exitCropMode();return;}if(cropMode&&e.key==="Enter"){applyFreeCrop();return;}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"){e.preventDefault();undo();}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="y"){e.preventDefault();redo();}});
+document.addEventListener("keydown",e=>{if(!cur||!$("workspace").classList.contains("active"))return;const tg=e.target.tagName;if(tg==="INPUT"||tg==="SELECT"||tg==="TEXTAREA")return;if(cropMode&&e.key==="Escape"){exitCropMode();return;}if(cropMode&&e.key==="Enter"){if(tg==="BUTTON")return;applyFreeCrop();return;}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"){e.preventDefault();undo();}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="y"){e.preventDefault();redo();}});
 
 window.addEventListener("resize",()=>{if(cur)applyZoom();});
 
