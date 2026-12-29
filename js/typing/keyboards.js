@@ -1,21 +1,28 @@
 (function(global){
 
 const ROWS=[
-["Backquote","Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal"],
-["KeyQ","KeyW","KeyE","KeyR","KeyT","KeyY","KeyU","KeyI","KeyO","KeyP","BracketLeft","BracketRight","Backslash"],
-["KeyA","KeyS","KeyD","KeyF","KeyG","KeyH","KeyJ","KeyK","KeyL","Semicolon","Quote"],
-["KeyZ","KeyX","KeyC","KeyV","KeyB","KeyN","KeyM","Comma","Period","Slash"],
-["Space"]
+["Backquote","Digit1","Digit2","Digit3","Digit4","Digit5","Digit6","Digit7","Digit8","Digit9","Digit0","Minus","Equal","Backspace"],
+["Tab","KeyQ","KeyW","KeyE","KeyR","KeyT","KeyY","KeyU","KeyI","KeyO","KeyP","BracketLeft","BracketRight","Backslash"],
+["CapsLock","KeyA","KeyS","KeyD","KeyF","KeyG","KeyH","KeyJ","KeyK","KeyL","Semicolon","Quote","Enter"],
+["ShiftLeft","KeyZ","KeyX","KeyC","KeyV","KeyB","KeyN","KeyM","Comma","Period","Slash","ShiftRight"],
+["ControlLeft","MetaLeft","AltLeft","Space","AltRight","MetaRight","ControlRight"]
 ];
 
+const SPECIAL_LABELS={Backspace:"Backspace",Tab:"Tab",CapsLock:"Caps Lock",Enter:"Enter",ShiftLeft:"Shift",ShiftRight:"Shift",ControlLeft:"Ctrl",ControlRight:"Ctrl",MetaLeft:"Win",MetaRight:"Win",AltLeft:"Alt",AltRight:"Alt",Space:"Space"};
+
+const EN_HINT={Backquote:"`",Digit1:"1",Digit2:"2",Digit3:"3",Digit4:"4",Digit5:"5",Digit6:"6",Digit7:"7",Digit8:"8",Digit9:"9",Digit0:"0",Minus:"-",Equal:"=",KeyQ:"Q",KeyW:"W",KeyE:"E",KeyR:"R",KeyT:"T",KeyY:"Y",KeyU:"U",KeyI:"I",KeyO:"O",KeyP:"P",BracketLeft:"[",BracketRight:"]",Backslash:"\\",KeyA:"A",KeyS:"S",KeyD:"D",KeyF:"F",KeyG:"G",KeyH:"H",KeyJ:"J",KeyK:"K",KeyL:"L",Semicolon:";",Quote:"'",KeyZ:"Z",KeyX:"X",KeyC:"C",KeyV:"V",KeyB:"B",KeyN:"N",KeyM:"M",Comma:",",Period:".",Slash:"/"};
+
 const FINGERS={
-Backquote:"LP",Digit1:"LP",Digit2:"LR",Digit3:"LM",Digit4:"LI",Digit5:"LI",Digit6:"RI",Digit7:"RI",Digit8:"RM",Digit9:"RR",Digit0:"RP",Minus:"RP",Equal:"RP",
-KeyQ:"LP",KeyW:"LR",KeyE:"LM",KeyR:"LI",KeyT:"LI",KeyY:"RI",KeyU:"RI",KeyI:"RM",KeyO:"RR",KeyP:"RP",BracketLeft:"RP",BracketRight:"RP",Backslash:"RP",
-KeyA:"LP",KeyS:"LR",KeyD:"LM",KeyF:"LI",KeyG:"LI",KeyH:"RI",KeyJ:"RI",KeyK:"RM",KeyL:"RR",Semicolon:"RP",Quote:"RP",
-KeyZ:"LP",KeyX:"LR",KeyC:"LM",KeyV:"LI",KeyB:"LI",KeyN:"RI",KeyM:"RI",Comma:"RM",Period:"RR",Slash:"RP",Space:"TH"
+Backquote:"LP",Digit1:"LP",Digit2:"LR",Digit3:"LM",Digit4:"LI",Digit5:"LI",Digit6:"RI",Digit7:"RI",Digit8:"RM",Digit9:"RR",Digit0:"RP",Minus:"RP",Equal:"RP",Backspace:"RP",
+Tab:"LP",KeyQ:"LP",KeyW:"LR",KeyE:"LM",KeyR:"LI",KeyT:"LI",KeyY:"RI",KeyU:"RI",KeyI:"RM",KeyO:"RR",KeyP:"RP",BracketLeft:"RP",BracketRight:"RP",Backslash:"RP",
+CapsLock:"LP",KeyA:"LP",KeyS:"LR",KeyD:"LM",KeyF:"LI",KeyG:"LI",KeyH:"RI",KeyJ:"RI",KeyK:"RM",KeyL:"RR",Semicolon:"RP",Quote:"RP",Enter:"RP",
+ShiftLeft:"LP",KeyZ:"LP",KeyX:"LR",KeyC:"LM",KeyV:"LI",KeyB:"LI",KeyN:"RI",KeyM:"RI",Comma:"RM",Period:"RR",Slash:"RP",ShiftRight:"RP",
+ControlLeft:"LP",MetaLeft:"LP",AltLeft:"TH",Space:"TH",AltRight:"TH",MetaRight:"RP",ControlRight:"RP"
 };
 
-const FINGER_NAMES={LP:"Left Pinky",LR:"Left Ring",LM:"Left Middle",LI:"Left Index",RI:"Right Index",RM:"Right Middle",RR:"Right Ring",RP:"Right Pinky",TH:"Thumb"};
+const FINGER_CODES={LP:"L1",LR:"L2",LM:"L3",LI:"L4",RI:"R4",RM:"R3",RR:"R2",RP:"R1",TH:"T"};
+
+const FINGER_NAMES={LP:"Left Pinky (L1)",LR:"Left Ring (L2)",LM:"Left Middle (L3)",LI:"Left Index (L4)",RI:"Right Index (R4)",RM:"Right Middle (R3)",RR:"Right Ring (R2)",RP:"Right Pinky (R1)",TH:"Thumb (T)"};
 
 const LAYOUTS={
 qwerty:{
@@ -54,13 +61,15 @@ inscript:[
 ]
 };
 
+function fmtCap(ch){if(!ch)return "";return /^[\u0901-\u0903\u093C\u093E-\u094D]$/.test(ch)?"\u25CC"+ch:ch}
+
 function getLayout(id){return LAYOUTS[id]||LAYOUTS.qwerty}
 
 function getLayoutsForLang(lang){const out=[];Object.keys(LAYOUTS).forEach(k=>{const l=LAYOUTS[k];if(l.lang===lang||l.lang==="both")out.push({id:l.id,name:l.name,mode:l.mode,lang:l.lang})});return out}
 
 function mapKeyEvent(layoutId,code,shift){const l=LAYOUTS[layoutId];if(!l||l.mode!=="builtin")return null;const tbl=shift?l.shift:l.normal;return tbl[code]!==undefined?tbl[code]:null}
 
-function getKeyInfo(layoutId,code){const l=LAYOUTS[layoutId]||LAYOUTS.qwerty;const f=FINGERS[code]||"LI";return{code:code,normal:l.normal[code]||"",shift:l.shift[code]||"",finger:f,fingerName:FINGER_NAMES[f]||""}}
+function getKeyInfo(layoutId,code){const l=LAYOUTS[layoutId]||LAYOUTS.qwerty;const f=FINGERS[code]||"LI";const sp=SPECIAL_LABELS[code]||"";return{code:code,special:Boolean(sp),label:sp,enHint:EN_HINT[code]||"",normal:l.normal[code]||"",shift:l.shift[code]||"",finger:f,fingerCode:FINGER_CODES[f]||"",fingerName:FINGER_NAMES[f]||""}}
 
 function getRows(layoutId){const l=LAYOUTS[layoutId]||LAYOUTS.qwerty;return ROWS.map(row=>row.map(code=>getKeyInfo(l.id,code)))}
 
@@ -72,11 +81,11 @@ function isTextTypeable(layoutId,text){const l=LAYOUTS[layoutId];if(!l||l.mode!=
 
 function getLearnLessons(layoutId){return LEARN_LESSONS[layoutId]||LEARN_LESSONS.qwerty}
 
-function renderKeyboardHtml(layoutId,opts){const o=opts||{};const activeCode=o.activeCode||"";const needShift=Boolean(o.needShift);const heatMap=o.heatMap||{};const rows=getRows(layoutId);let html='<div class="kb-wrap" data-layout="'+layoutId+'">';rows.forEach((row,ri)=>{html+='<div class="kb-row kb-r'+ri+'">';row.forEach(k=>{const cls=["kb-key","kb-f-"+k.finger];if(k.code==="Space")cls.push("kb-space");if(k.code===activeCode)cls.push("kb-active");const score=heatMap[k.normal]||heatMap[k.shift]||0;if(score>=40)cls.push("kb-weak-hi");else if(score>=20)cls.push("kb-weak-md");const top=k.shift&&k.shift!==k.normal?'<span class="kb-s">'+esc(k.shift)+'</span>':"";const main=k.code==="Space"?"Space":esc(k.normal);html+='<div class="'+cls.join(" ")+'" data-code="'+k.code+'" title="'+esc(k.fingerName)+'">'+top+'<span class="kb-n">'+main+'</span></div>'});html+="</div>"});if(needShift)html+='<div class="kb-hint">Hold <strong>Shift</strong> + highlighted key</div>';html+="</div>";return html}
+function renderKeyboardHtml(layoutId,opts){const o=opts||{};const activeCode=o.activeCode||"";const needShift=Boolean(o.needShift);const heatMap=o.heatMap||{};const isHi=layoutId==="inscript";const rows=getRows(layoutId);let html='<div class="kb-wrap" data-layout="'+layoutId+'">';rows.forEach((row,ri)=>{html+='<div class="kb-row kb-r'+ri+'">';row.forEach(k=>{const cls=["kb-key","kb-f-"+k.finger];if(k.special)cls.push("kb-sp","kb-c-"+k.code.toLowerCase());if(k.code==="KeyF"||k.code==="KeyJ")cls.push("kb-home");if(k.code===activeCode||(needShift&&(k.code==="ShiftLeft"||k.code==="ShiftRight")))cls.push("kb-active");const score=!k.special?(heatMap[k.normal]||heatMap[k.shift]||0):0;if(score>=40)cls.push("kb-weak-hi");else if(score>=20)cls.push("kb-weak-md");let inner="";if(k.special){inner='<span class="kb-sp-lbl">'+esc(k.label)+'</span><span class="kb-fc">'+k.fingerCode+'</span>'}else if(isHi){inner='<span class="kb-en">'+esc(k.enHint)+'</span>'+(k.shift?'<span class="kb-s-r">'+esc(fmtCap(k.shift))+'</span>':"")+'<span class="kb-n">'+esc(fmtCap(k.normal))+'</span><span class="kb-fc">'+k.fingerCode+'</span>'}else{inner=(k.shift&&k.shift!==k.normal?'<span class="kb-s">'+esc(k.shift)+'</span>':"")+'<span class="kb-n">'+esc(k.normal)+'</span><span class="kb-fc">'+k.fingerCode+'</span>'}html+='<div class="'+cls.join(" ")+'" data-code="'+k.code+'" title="'+esc(k.fingerName)+'">'+inner+'</div>'});html+="</div>"});html+='<div class="kb-legend"><span class="kb-lg"><i class="lg-dot lg-p"></i>Pinky (L1/R1)</span><span class="kb-lg"><i class="lg-dot lg-r"></i>Ring (L2/R2)</span><span class="kb-lg"><i class="lg-dot lg-m"></i>Middle (L3/R3)</span><span class="kb-lg"><i class="lg-dot lg-i"></i>Index (L4/R4)</span><span class="kb-lg"><i class="lg-dot lg-t"></i>Thumb (T)</span>'+(needShift?'<span class="kb-hint-pill">Hold Shift + Key</span>':"")+'</div></div>';return html}
 
 function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 
-const api={ROWS:ROWS,FINGERS:FINGERS,FINGER_NAMES:FINGER_NAMES,LAYOUTS:LAYOUTS,getLayout:getLayout,getLayoutsForLang:getLayoutsForLang,mapKeyEvent:mapKeyEvent,getKeyInfo:getKeyInfo,getRows:getRows,findKeyForChar:findKeyForChar,getSupportedChars:getSupportedChars,isTextTypeable:isTextTypeable,getLearnLessons:getLearnLessons,renderKeyboardHtml:renderKeyboardHtml};
+const api={ROWS:ROWS,FINGERS:FINGERS,FINGER_CODES:FINGER_CODES,FINGER_NAMES:FINGER_NAMES,LAYOUTS:LAYOUTS,getLayout:getLayout,getLayoutsForLang:getLayoutsForLang,mapKeyEvent:mapKeyEvent,getKeyInfo:getKeyInfo,getRows:getRows,findKeyForChar:findKeyForChar,getSupportedChars:getSupportedChars,isTextTypeable:isTextTypeable,getLearnLessons:getLearnLessons,renderKeyboardHtml:renderKeyboardHtml};
 
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 
