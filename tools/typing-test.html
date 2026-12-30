@@ -728,7 +728,7 @@ function submitTest(auto){if(!currentPassage)return;const typed=$("typingInput")
 
 function bindReportActions(rep,weak,prev){const pdfBtn=$("reportContainer").querySelector('[data-act="pdf-test"]');const prBtn=$("reportContainer").querySelector('[data-act="print-rep"]');if(pdfBtn)pdfBtn.addEventListener("click",()=>{pdfBtn.disabled=true;pdfBtn.textContent="Generating PDF...";R.downloadTestPdf(rep,weak,prev).catch(err=>alert(err.message)).finally(()=>{pdfBtn.disabled=false;pdfBtn.textContent="Download PDF"})});if(prBtn)prBtn.addEventListener("click",R.printReport)}
 
-function renderOnScreenKb(activeCode){const box=$("kbContainer");const btn=$("btnToggleKb");if(!showKb){box.innerHTML="";btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Show Keyboard';return}btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Hide Keyboard';const kbLay=curLayout==="device"?(curLang==="hi"?"inscript":"qwerty"):curLayout;box.innerHTML=K.renderKeyboardHtml(kbLay,{activeCode:activeCode||""})}
+function renderOnScreenKb(activeCode){const box=$("kbContainer");const btn=$("btnToggleKb");if(curLayout==="device"){box.innerHTML="";btn.style.display="none";return}btn.style.display="inline-flex";if(!showKb){box.innerHTML="";btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Show Keyboard';return}btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Hide Keyboard';box.innerHTML=K.renderKeyboardHtml(curLayout,{activeCode:activeCode||""})}
 
 function initLearnTab(){const lay=$("learnLayout").value;const lessons=K.getLearnLessons(lay);const sel=$("learnLesson");sel.innerHTML="";lessons.forEach(l=>{const opt=document.createElement("option");opt.value=l.id;opt.textContent=l.title;sel.appendChild(opt)});loadLearnLesson()}
 
