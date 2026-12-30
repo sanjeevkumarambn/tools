@@ -690,7 +690,7 @@ function populateExamSelect(){const sel=$("selExam");sel.innerHTML="";P.getAllPr
 
 function populateLevelSelect(){const sel=$("selLevel");sel.innerHTML="";P.getAllLevels().forEach(l=>{const opt=document.createElement("option");opt.value=String(l.level);opt.textContent="Level "+l.level+": "+l.name;sel.appendChild(opt)});sel.value=String(currentLevel)}
 
-function populateLangLaySelect(){const sel=$("selLangLay");sel.innerHTML="";const opts=[];currentPreset.languages.forEach(lg=>{const allowed=currentPreset.layouts&&currentPreset.layouts[lg]?currentPreset.layouts[lg]:null;K.getLayoutsForLang(lg).forEach(ly=>{if(!allowed||allowed.indexOf(ly.id)!==-1||ly.id==="device"){const label=(lg==="hi"?"Hindi - ":"English - ")+(ly.id==="qwerty"?"QWERTY (Built-in)":ly.id==="inscript"?"Mangal InScript (Built-in)":"Device Keyboard (OS)");opts.push({val:lg+"|"+ly.id,label:label})}})});opts.forEach(o=>{const el=document.createElement("option");el.value=o.val;el.textContent=o.label;sel.appendChild(el)});const pref=curLang+"|"+curLayout;if(isMobileTouch&&opts.some(o=>o.val===curLang+"|device"))sel.value=curLang+"|device";else if(opts.some(o=>o.val===pref))sel.value=pref;else if(opts.length)sel.value=opts[0].val;const parts=sel.value.split("|");curLang=parts[0]||"en";curLayout=parts[1]||"qwerty"}
+function populateLangLaySelect(){const sel=$("selLangLay");sel.innerHTML="";const opts=[{val:"en|qwerty",label:"English - QWERTY (Built-in)"},{val:"hi|inscript",label:"Hindi - Mangal InScript (Built-in)"},{val:"en|device",label:"English - Device Keyboard (OS)"},{val:"hi|device",label:"Hindi - Device Keyboard (OS)"}];opts.forEach(o=>{const el=document.createElement("option");el.value=o.val;el.textContent=o.label;sel.appendChild(el)});const pref=curLang+"|"+curLayout;if(isMobileTouch&&opts.some(o=>o.val===curLang+"|device"))sel.value=curLang+"|device";else if(opts.some(o=>o.val===pref))sel.value=pref;else sel.value="en|qwerty";const parts=sel.value.split("|");curLang=parts[0]||"en";curLayout=parts[1]||"qwerty"}
 
 function getEffectivePreset(){const ov={minutes:Number($("inpDur").value)||currentPreset.minutes,backspace:$("ovBackspace").value,errorLimit:$("ovErrLim").value,targetWpm:$("ovTargetWpm").value,penaltyWords:Number($("ovPenalty").value)||0,freeErrors:Number($("ovFreeErr").value)||0,freePercent:Number($("ovFreePct").value)||0};return P.buildPresetWithOverrides(currentPreset.id,ov)}
 
@@ -728,7 +728,7 @@ function submitTest(auto){if(!currentPassage)return;const typed=$("typingInput")
 
 function bindReportActions(rep,weak,prev){const pdfBtn=$("reportContainer").querySelector('[data-act="pdf-test"]');const prBtn=$("reportContainer").querySelector('[data-act="print-rep"]');if(pdfBtn)pdfBtn.addEventListener("click",()=>{pdfBtn.disabled=true;pdfBtn.textContent="Generating PDF...";R.downloadTestPdf(rep,weak,prev).catch(err=>alert(err.message)).finally(()=>{pdfBtn.disabled=false;pdfBtn.textContent="Download PDF"})});if(prBtn)prBtn.addEventListener("click",R.printReport)}
 
-function renderOnScreenKb(activeCode){const box=$("kbContainer");const mode=$("selMode").value;const btn=$("btnToggleKb");if(mode==="exam"||curLayout==="device"||isMobileTouch||!showKb){box.innerHTML="";btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Show Keyboard';return}btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Hide Keyboard';box.innerHTML=K.renderKeyboardHtml(curLayout,{activeCode:activeCode||""})}
+function renderOnScreenKb(activeCode){const box=$("kbContainer");const btn=$("btnToggleKb");if(!showKb){box.innerHTML="";btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Show Keyboard';return}btn.innerHTML='<i class="fa-solid fa-keyboard"></i> Hide Keyboard';const kbLay=curLayout==="device"?(curLang==="hi"?"inscript":"qwerty"):curLayout;box.innerHTML=K.renderKeyboardHtml(kbLay,{activeCode:activeCode||""})}
 
 function initLearnTab(){const lay=$("learnLayout").value;const lessons=K.getLearnLessons(lay);const sel=$("learnLesson");sel.innerHTML="";lessons.forEach(l=>{const opt=document.createElement("option");opt.value=l.id;opt.textContent=l.title;sel.appendChild(opt)});loadLearnLesson()}
 
@@ -764,7 +764,7 @@ $("selExam").addEventListener("change",()=>{currentPreset=P.getPreset($("selExam
 
 $("selLangLay").addEventListener("change",()=>{const parts=$("selLangLay").value.split("|");curLang=parts[0]||"en";curLayout=parts[1]||"qwerty";S.saveSettings({lang:curLang,layout:curLayout});updateFontClass();loadLevelForCurrent().then(()=>{updateTargetChip();loadFreshPassage();renderOnScreenKb()})});
 
-$("selMode").addEventListener("change",()=>{S.saveSettings({mode:$("selMode").value});resetTestState();renderPassageBox();renderOnScreenKb()});
+$("selMode").addEventListener("change",()=>{const m=$("selMode").value;S.saveSettings({mode:m});showKb=m!=="exam"&&!isMobileTouch;resetTestState();renderPassageBox();renderOnScreenKb()});
 
 $("selLevel").addEventListener("change",()=>{currentLevel=Number($("selLevel").value)||1;updateTargetChip();loadFreshPassage()});
 
@@ -852,7 +852,7 @@ populateLevelSelect();
 
 $("selCat").value=settings.category||"UR";
 
-$("selMode").value=settings.mode||"practice";
+$("selMode").value=settings.mode||"practice";showKb=$("selMode").value!=="exam"&&!isMobileTouch;
 
 S.getCustomPassages().then(cp=>{customPassages=cp;syncPresetControls();checkBackupReminder();const dr=S.loadDraft();if(dr&&dr.typed&&dr.typed.trim())$("draftBanner").classList.add("show")});
 
