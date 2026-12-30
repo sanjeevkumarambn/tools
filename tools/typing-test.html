@@ -58,13 +58,15 @@
 
 <link rel="apple-touch-icon" href="/images/RGSG-Avtar.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" href="/fonts/lora-v37-latin-600.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="/fonts/noto-serif-devanagari-500.woff2" as="font" type="font/woff2" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" media="print" onload="this.media='all'">
+
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"></noscript>
 
 <link rel="stylesheet" href="/css/style.css">
 
@@ -76,87 +78,57 @@
 
 <style>
 
-:root{--tt-bg:#f8fafc;--tt-surf:#f1f5f9;--tt-card:#ffffff;--tt-text:#1e293b;--tt-muted:#475569;--tt-border:#cbd5e1;--tt-border-s:#64748b;--tt-pri:#000099;--tt-pri-h:#000077;--tt-ok:#15803d;--tt-err:#dc2626;--tt-warn:#d97706;--tt-soft:#f1f5f9;--tt-ui:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--tt-hi:Mangal,'Noto Serif Devanagari',serif}
+body{background:#f4f6fb}
 
-.tt-sepia{--tt-bg:#f7f1e3;--tt-surf:#efe6d5;--tt-card:#fdf9f0;--tt-text:#292524;--tt-muted:#57534e;--tt-border:#dfd2b8;--tt-border-s:#9a8c73;--tt-pri:#000080;--tt-pri-h:#000060;--tt-soft:#efe9d8}
+#header-placeholder{background-color:#ffffff!important;width:100%;display:block;position:relative;z-index:1000}
 
-.tt-dark{--tt-bg:#0b1120;--tt-surf:#0f172a;--tt-card:#1e293b;--tt-text:#f8fafc;--tt-muted:#94a3b8;--tt-border:#334155;--tt-border-s:#475569;--tt-pri:#60a5fa;--tt-pri-h:#3b82f6;--tt-soft:#172554}
+#footer-placeholder{border-top:1px solid rgba(0,0,0,0.06)!important;width:100%;display:block;position:relative}
 
-.tt-wrap{display:block!important;max-width:1160px;margin:0 auto;padding:14px 16px 40px;color:var(--tt-text)}
+:root{--tt-bg:#f8f8ff;--tt-surf:#eff6ef;--tt-card:#ffffff;--tt-text:#333333;--tt-muted:#4a5878;--tt-border:#d5dce8;--tt-border-s:#667799;--tt-pri:#00079e;--tt-pri-h:#00057a;--tt-ok:#15803d;--tt-err:#dc2626;--tt-warn:#d97706;--tt-soft:#eff6ef;--tt-hi-bg:#fdece5;--tt-ui:'Lora',serif;--tt-hi:Mangal,'Noto Serif Devanagari','Lora',serif}
 
-.tt-hero{display:block!important;text-align:center;margin:10px 0 24px 0;padding:0 8px}
-
-.tt-hero-badge{display:inline-flex;align-items:center;gap:7px;background:#ffffff;border:1px solid #64748b;color:#000099;padding:5px 15px;border-radius:99px;font-size:.8rem;font-weight:700;letter-spacing:.2px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.06)}
-
-.tt-dark .tt-hero-badge{background:#1e293b;border-color:#475569;color:#93c5fd}
-
-.tt-sepia .tt-hero-badge{background:#fdf9f0;border-color:#9a8c73;color:#000080}
-
-.tt-hero h1{font-size:34px;font-weight:900;color:#1e293b;margin:0 0 10px 0;line-height:1.28}
-
-.tt-dark .tt-hero h1,.tt-dark .tt-hero p{color:#f8fafc}
-
-.tt-hero p{font-size:15.5px;color:#475569;margin:0 auto;max-width:820px;line-height:1.65}
-
-.tt-app{display:block!important;background:var(--tt-card);border:1.5px solid #5c6f89;border-radius:18px;padding:20px 22px 22px;box-shadow:0 8px 24px rgba(15,23,42,.06);font-family:var(--tt-ui)!important;transition:background .2s ease,border-color .2s ease}
-
-.tt-dark .tt-app{border-color:#475569}
+.tt-app{display:block!important;background:#ffffff;border:2px solid #667799;border-radius:20px;padding:28px;width:100%;box-shadow:0 8px 28px rgba(0,7,158,.06);font-family:var(--tt-ui);text-align:left}
 
 .tt-app button,.tt-app select,.tt-app input,.tt-app textarea{font-family:var(--tt-ui)}
 
 [data-tip]{position:relative}
 
-[data-tip]::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(4px);background:#0f172a;color:#ffffff;font-size:.73rem;font-weight:700;line-height:1.25;padding:5px 10px;border-radius:7px;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:80;box-shadow:0 4px 12px rgba(15,23,42,.25);transition:opacity .15s ease,transform .15s ease}
+[data-tip]::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(4px);background:#333333;color:#ffffff;font-size:.73rem;font-weight:700;line-height:1.25;padding:5px 10px;border-radius:7px;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:80;box-shadow:0 4px 12px rgba(0,0,0,.22);transition:opacity .15s ease,transform .15s ease}
 
-[data-tip]::before{content:"";position:absolute;bottom:calc(100% + 3px);left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:#0f172a;opacity:0;visibility:hidden;pointer-events:none;z-index:80;transition:opacity .15s ease}
+[data-tip]::before{content:"";position:absolute;bottom:calc(100% + 3px);left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:#333333;opacity:0;visibility:hidden;pointer-events:none;z-index:80;transition:opacity .15s ease}
 
 [data-tip]:hover::after,[data-tip]:focus-visible::after{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
 
 [data-tip]:hover::before,[data-tip]:focus-visible::before{opacity:1;visibility:visible}
 
-.tt-icon-btn{width:36px;height:36px;padding:0;border-radius:9px;border:1px solid var(--tt-border);background:var(--tt-card);color:var(--tt-text);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:.94rem;transition:all .15s ease}
+.tt-icon-btn{width:36px;height:36px;padding:0;border-radius:8px;border:1px solid #667799;background:#eff6ef;color:#333333;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:14px;transition:all .15s ease}
 
-.tt-icon-btn:hover{border-color:var(--tt-pri);color:var(--tt-pri);background:var(--tt-soft)}
+.tt-icon-btn:hover{border-color:var(--tt-pri);color:var(--tt-pri);background:var(--tt-hi-bg)}
 
 .tt-icon-btn.active{background:var(--tt-pri);color:#ffffff;border-color:var(--tt-pri)}
-
-.tt-dark .tt-icon-btn.active{color:#0b1120}
 
 .tt-topstrip{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:9px 14px;border-radius:12px;background:var(--tt-bg);border:1px solid var(--tt-border);margin-bottom:14px;transition:opacity .25s ease}
 
 .tt-streak-info{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.84rem;font-weight:700;color:var(--tt-text)}
 
-.tt-st-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:99px;background:var(--tt-card);border:1px solid var(--tt-border);font-size:.8rem;cursor:default}
+.tt-st-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:99px;background:var(--tt-card);border:1px solid var(--tt-border-s);font-size:.8rem;cursor:default}
 
-.tt-st-fire{color:#c2410c;background:#fff7ed;border-color:#fdba74}
-
-.tt-dark .tt-st-fire{background:#431407;border-color:#9a3412;color:#fdba74}
-
-.tt-theme-sw{display:inline-flex;gap:4px;background:var(--tt-surf);padding:3px;border-radius:10px;border:1px solid var(--tt-border)}
-
-.tt-th-btn{width:34px;height:30px;border:none;background:transparent;color:var(--tt-muted);font-size:.88rem;padding:0;border-radius:7px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:all .15s ease}
-
-.tt-th-btn:hover{color:var(--tt-pri)}
-
-.tt-th-btn.active{background:var(--tt-card);color:var(--tt-pri);box-shadow:0 1px 4px rgba(15,23,42,.12)}
+.tt-st-fire{color:#9a3412;background:#fdece5;border-color:#667799}
 
 .tt-focusing .tt-topstrip,.tt-focusing .tt-tabs,.tt-focusing .tt-qbar{opacity:.42}
 
 .tt-focusing .tt-topstrip:hover,.tt-focusing .tt-tabs:hover,.tt-focusing .tt-qbar:hover{opacity:1}
 
-.tt-banner{background:#fffbeb;color:#92400e;border:1px solid #f59e0b;border-radius:12px;padding:11px 16px;margin-bottom:14px;font-size:.9rem;display:none}
+.tt-banner{background:#fdece5;color:#333333;border:1px solid #667799;border-radius:12px;padding:11px 16px;margin-bottom:14px;font-size:.9rem;display:none}
 
 .tt-banner.show{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 
-.tt-tabs{display:flex;gap:6px;flex-wrap:wrap;background:var(--tt-surf);padding:6px;border-radius:14px;margin-bottom:16px;border:1px solid var(--tt-border);transition:opacity .25s ease}
+.tt-tabs{display:flex;gap:6px;flex-wrap:wrap;background:#f8f8ff;padding:6px;border-radius:14px;margin-bottom:16px;border:1px solid #d5dce8;transition:opacity .25s ease}
 
-.tt-tab{flex:1 1 auto;min-width:115px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 14px;border:none;border-radius:10px;background:transparent;color:var(--tt-muted);font-weight:700;cursor:pointer;font-size:.9rem;transition:all .16s ease}
+.tt-tab{flex:1 1 auto;min-width:115px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 14px;border:1px solid transparent;border-radius:50px;background:transparent;color:var(--tt-text);font-weight:700;cursor:pointer;font-size:14px;transition:all .16s ease}
 
-.tt-tab:hover{color:var(--tt-pri);background:rgba(0,0,153,.06)}
+.tt-tab:hover{color:#00079e;background:#fdece5}
 
-.tt-tab.active{background:var(--tt-pri);color:#fff;box-shadow:0 3px 10px rgba(0,0,153,.24)}
-
-.tt-dark .tt-tab.active{color:#0b1120}
+.tt-tab.active{background:#eff6ef;color:#00079e;border-color:#667799}
 
 .tt-tab:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
 
@@ -170,47 +142,39 @@
 
 .tt-field label{font-size:.73rem;font-weight:800;color:var(--tt-muted);text-transform:uppercase;letter-spacing:.45px}
 
-.tt-field select,.tt-field input,.tt-field textarea{padding:9px 12px;border:1px solid var(--tt-border);border-radius:10px;background:var(--tt-card);color:var(--tt-text);font-size:.91rem;transition:border-color .15s ease,box-shadow .15s ease}
+.tt-field select,.tt-field input,.tt-field textarea{padding:9px 12px;border:1px solid var(--tt-border-s);border-radius:10px;background:var(--tt-card);color:var(--tt-text);font-size:.91rem;transition:border-color .15s ease,box-shadow .15s ease}
 
 .tt-field select:disabled,.tt-field input:disabled{opacity:.6;cursor:not-allowed}
 
-.tt-field select:focus,.tt-field input:focus,.tt-field textarea:focus{border-color:var(--tt-pri);box-shadow:0 0 0 3px rgba(0,0,153,.12)}
+.tt-field select:focus,.tt-field input:focus,.tt-field textarea:focus{border-color:var(--tt-pri);box-shadow:0 0 0 3px rgba(0,7,158,.12)}
 
-.tt-adv-btn{width:40px;height:40px;padding:0;border-radius:10px;border:1px solid var(--tt-border-s);background:var(--tt-card);color:var(--tt-pri);font-weight:700;cursor:pointer;font-size:.98rem;display:inline-flex;align-items:center;justify-content:center;transition:all .15s ease}
+.tt-adv-btn{width:40px;height:40px;padding:0;border-radius:8px;border:1px solid #667799;background:#eff6ef;color:#00079e;font-weight:700;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;justify-content:center;transition:all .15s ease}
 
-.tt-adv-btn:hover,.tt-adv-btn.active{background:var(--tt-pri);color:#ffffff;border-color:var(--tt-pri)}
+.tt-adv-btn:hover{background:var(--tt-hi-bg);border-color:var(--tt-pri);color:var(--tt-pri)}
 
-.tt-dark .tt-adv-btn.active{color:#0b1120}
+.tt-adv-btn.active{background:var(--tt-pri);color:#ffffff;border-color:var(--tt-pri)}
 
-.tt-adv-box{display:none;border:1px solid var(--tt-border);border-radius:14px;padding:16px;background:var(--tt-bg);margin-bottom:14px}
+.tt-adv-box{display:none;border:1px solid var(--tt-border-s);border-radius:14px;padding:16px;background:var(--tt-bg);margin-bottom:14px}
 
 .tt-adv-box.open{display:block}
 
 .tt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 
-.tt-hud{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:11px 15px;border:1px solid var(--tt-border);border-radius:14px;background:linear-gradient(180deg,var(--tt-card) 0%,var(--tt-bg) 100%);margin-bottom:12px}
+.tt-hud{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:11px 15px;border:1px solid var(--tt-border);border-radius:14px;background:var(--tt-bg);margin-bottom:12px}
 
 .tt-hud-stats{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 
-.tt-pill{background:var(--tt-card);border:1px solid var(--tt-border);border-radius:10px;padding:6px 11px;font-size:.84rem;font-weight:700;color:var(--tt-text);box-shadow:0 1px 2px rgba(15,23,42,.04);transition:background .2s ease,color .2s ease,border-color .2s ease}
+.tt-pill{background:var(--tt-card);border:1px solid var(--tt-border);border-radius:10px;padding:6px 11px;font-size:.84rem;font-weight:700;color:var(--tt-text);box-shadow:0 1px 2px rgba(0,7,158,.04);transition:background .2s ease,color .2s ease,border-color .2s ease}
 
-.tt-pill-time{background:#0f172a;color:#fff;border-color:#0f172a;font-size:1.08rem;min-width:88px;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:.5px;box-shadow:0 2px 8px rgba(15,23,42,.18)}
+.tt-pill-time{background:#00079e;color:#ffffff;border-color:#00079e;font-size:1.08rem;min-width:88px;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:.5px;box-shadow:0 2px 8px rgba(0,7,158,.2)}
 
-.tt-pill-wpm{background:#f1f5f9;color:#000099;border-color:#94a3b8}
+.tt-pill-wpm{background:#eff6ef;color:#00079e;border-color:#667799}
 
-.tt-pill-pace-near{background:#fffbeb!important;color:#b45309!important;border-color:#fcd34d!important}
+.tt-pill-pace-near{background:#fdece5!important;color:#9a3412!important;border-color:#667799!important}
 
 .tt-pill-pace-hit{background:#dcfce7!important;color:#15803d!important;border-color:#86efac!important}
 
-.tt-pill-acc{background:#f0fdf4;color:#15803d;border-color:#bbf7d0}
-
-.tt-dark .tt-pill-wpm{background:#172554;color:#93c5fd;border-color:#1e40af}
-
-.tt-dark .tt-pill-acc{background:#052e16;color:#86efac;border-color:#166534}
-
-.tt-dark .tt-pill-pace-near{background:#451a03!important;color:#fde68a!important;border-color:#b45309!important}
-
-.tt-dark .tt-pill-pace-hit{background:#052e16!important;color:#86efac!important;border-color:#16a34a!important}
+.tt-pill-acc{background:#eff6ef;color:#15803d;border-color:#a7d7b8}
 
 .tt-hud-acts{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
 
@@ -218,97 +182,53 @@
 
 .tt-prog-track{flex:1;height:7px;border-radius:99px;background:var(--tt-surf);overflow:hidden;border:1px solid var(--tt-border)}
 
-.tt-prog-fill{height:100%;width:0%;border-radius:99px;background:linear-gradient(90deg,#000099 0%,#16a34a 100%);transition:width .2s ease}
+.tt-prog-fill{height:100%;width:0%;border-radius:99px;background:linear-gradient(90deg,#00079e 0%,#15803d 100%);transition:width .2s ease}
 
 .tt-prog-lbl{font-size:.78rem;font-weight:700;color:var(--tt-muted);white-space:nowrap}
 
-.tt-passage{border:1px solid var(--tt-border);border-top:4px solid var(--tt-pri);border-radius:14px;padding:20px 22px;background:var(--tt-bg);max-height:220px;overflow-y:auto;margin-bottom:10px;user-select:none;word-wrap:break-word;font-size:19px;line-height:1.95;letter-spacing:.2px;box-shadow:inset 0 2px 6px rgba(15,23,42,.03)}
+.tt-passage{border:1px solid var(--tt-border-s);border-top:4px solid var(--tt-pri);border-radius:14px;padding:20px 22px;background:var(--tt-bg);min-height:110px;max-height:220px;overflow-y:auto;margin-bottom:10px;user-select:none;word-wrap:break-word;font-size:18px;line-height:1.8;letter-spacing:.2px;box-shadow:inset 0 2px 6px rgba(0,7,158,.03)}
 
 .tt-passage.hi-font,.tt-input.hi-font{font-family:var(--tt-hi)!important}
 
 .tt-w{padding:2px 5px;border-radius:6px;display:inline-block;margin:1px 2px}
 
-.tt-w-cur{background:#fef08a;color:#0f172a;box-shadow:0 0 0 1px #eab308;font-weight:700}
+.tt-w-cur{background:#fef08a;color:#333333;box-shadow:0 0 0 1px #eab308;font-weight:700}
 
 .tt-w-ok{color:var(--tt-ok)}
 
 .tt-w-err{color:var(--tt-err);text-decoration:underline;text-decoration-thickness:2px;background:#fee2e2}
 
-.tt-hint-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:7px 14px;border-radius:10px;background:var(--tt-soft);border:1px solid var(--tt-border);font-size:.83rem;font-weight:700;color:var(--tt-text);margin-bottom:10px}
+.tt-hint-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:7px 14px;border-radius:10px;background:var(--tt-soft);border:1px solid var(--tt-border-s);font-size:.83rem;font-weight:700;color:var(--tt-text);margin-bottom:10px}
 
-.tt-hint-key{display:inline-block;background:var(--tt-pri);color:#fff;padding:1px 9px;border-radius:6px;margin:0 4px;font-size:.9rem}
+.tt-hint-key{display:inline-block;background:var(--tt-pri);color:#ffffff;padding:1px 9px;border-radius:6px;margin:0 4px;font-size:.9rem}
 
-.tt-dark .tt-hint-key{color:#0b1120}
+.tt-input{width:100%;min-height:118px;padding:15px 18px;border:2px solid var(--tt-border-s);border-radius:14px;background:var(--tt-card);color:var(--tt-text);resize:vertical;box-sizing:border-box;margin-bottom:14px;font-size:18px;line-height:1.8;transition:border-color .15s ease,box-shadow .15s ease}
 
-.tt-input{width:100%;min-height:118px;padding:15px 18px;border:2px solid var(--tt-border);border-radius:14px;background:var(--tt-card);color:var(--tt-text);resize:vertical;box-sizing:border-box;margin-bottom:14px;font-size:18px;line-height:1.75;transition:border-color .15s ease,box-shadow .15s ease}
-
-.tt-input:focus{border-color:var(--tt-pri);box-shadow:0 0 0 4px rgba(0,0,153,.12)}
+.tt-input:focus{border-color:var(--tt-pri);box-shadow:0 0 0 4px rgba(0,7,158,.12)}
 
 .tt-action-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:16px}
 
 .tt-btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 
-.btn-pri,.btn-sec,.btn-dng,.btn-sm{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:10px;border:none;font-weight:700;cursor:pointer;font-size:.9rem;transition:all .15s ease}
-
-.btn-pri:disabled,.btn-sec:disabled{opacity:.55;cursor:not-allowed;transform:none}
-
-.btn-pri{background:var(--tt-pri);color:#fff;box-shadow:0 3px 10px rgba(0,0,153,.22)}
-
-.btn-pri:hover{background:var(--tt-pri-h);transform:translateY(-1px)}
-
-.tt-dark .btn-pri{color:#0b1120}
-
-.btn-sec{background:var(--tt-card);color:var(--tt-text);border:1px solid var(--tt-border-s)}
-
-.btn-sec:hover{border-color:var(--tt-pri);color:var(--tt-pri);background:var(--tt-soft)}
-
-.btn-dng{background:#dc2626;color:#fff}
-
-.btn-dng:hover{background:#b91c1c}
-
-.btn-sm{padding:7px 12px;font-size:.82rem;background:var(--tt-card);color:var(--tt-text);border:1px solid var(--tt-border)}
-
-.btn-sm:hover{border-color:var(--tt-pri);color:var(--tt-pri);background:var(--tt-soft)}
-
-.kb-wrap{background:#eef2f6;border:1px solid #cbd5e1;border-radius:16px;padding:14px;overflow-x:auto;margin-bottom:14px;box-shadow:inset 0 2px 6px rgba(15,23,42,.05)}
-
-.tt-sepia .kb-wrap{background:#efe6d5;border-color:#cbbba0}
-
-.tt-dark .kb-wrap{background:#0b1120;border-color:#334155}
+.kb-wrap{background:#f8f8ff;border:1px solid #667799;border-radius:16px;padding:14px;overflow-x:auto;margin-bottom:14px;box-shadow:inset 0 2px 6px rgba(0,7,158,.04)}
 
 .kb-row{display:flex;justify-content:center;gap:6px;margin-bottom:6px;min-width:820px}
 
-.kb-key{flex:1 1 0;min-width:48px;height:56px;border:1.5px solid #cbd5e1;border-radius:9px;background:#ffffff;color:#0f172a;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:2px 4px;user-select:none;box-shadow:0 2px 0 rgba(15,23,42,.12);transition:transform .08s ease,box-shadow .08s ease}
-
-.tt-dark .kb-key{background:#1e293b;color:#f8fafc;border-color:#475569;box-shadow:0 2px 0 rgba(0,0,0,.45)}
+.kb-key{flex:1 1 0;min-width:48px;height:56px;border:1.5px solid #cbd5e1;border-radius:9px;background:#ffffff;color:#333333;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:2px 4px;user-select:none;box-shadow:0 2px 0 rgba(0,7,158,.1);transition:transform .08s ease,box-shadow .08s ease}
 
 .kb-f-LP,.kb-f-RP{background:#fff1f2;border-color:#fda4af}
 
 .kb-f-LR,.kb-f-RR{background:#fffbeb;border-color:#fcd34d}
 
-.kb-f-LM,.kb-f-RM{background:#ecfdf5;border-color:#6ee7b7}
+.kb-f-LM,.kb-f-RM{background:#eff6ef;border-color:#86efac}
 
 .kb-f-LI,.kb-f-RI{background:#eff6ff;border-color:#93c5fd}
 
-.kb-f-TH{background:#eef2ff;border-color:#a5b4fc}
+.kb-f-TH{background:#f8f8ff;border-color:#a5b4fc}
 
-.tt-dark .kb-f-LP,.tt-dark .kb-f-RP{background:#2d1520;border-color:#be123c}
+.kb-home::after{content:"";position:absolute;bottom:5px;width:14px;height:2.5px;background:#333333;border-radius:2px}
 
-.tt-dark .kb-f-LR,.tt-dark .kb-f-RR{background:#2b2110;border-color:#b45309}
-
-.tt-dark .kb-f-LM,.tt-dark .kb-f-RM{background:#0f2920;border-color:#047857}
-
-.tt-dark .kb-f-LI,.tt-dark .kb-f-RI{background:#132340;border-color:#1d4ed8}
-
-.tt-dark .kb-f-TH{background:#1e1b4b;border-color:#4338ca}
-
-.kb-home::after{content:"";position:absolute;bottom:5px;width:14px;height:2.5px;background:#334155;border-radius:2px}
-
-.tt-dark .kb-home::after{background:#cbd5e1}
-
-.kb-sp{background:#e2e8f0!important;border-color:#94a3b8!important;color:#1e293b!important;font-weight:700}
-
-.tt-dark .kb-sp{background:#334155!important;border-color:#475569!important;color:#e2e8f0!important}
+.kb-sp{background:#e2e8f0!important;border-color:#667799!important;color:#333333!important;font-weight:700}
 
 .kb-sp-lbl{font-size:.76rem;font-weight:700;letter-spacing:.2px}
 
@@ -324,45 +244,35 @@
 
 .kb-c-controlleft,.kb-c-controlright,.kb-c-metaleft,.kb-c-metaright,.kb-c-altleft,.kb-c-altright{flex:1.25 1 0;min-width:56px}
 
-.kb-c-space{flex:6 1 0;min-width:240px;background:#eef2ff!important;border-color:#a5b4fc!important;color:#1e1b4b!important}
+.kb-c-space{flex:6 1 0;min-width:240px;background:#eff6ef!important;border-color:#667799!important;color:#00079e!important}
 
-.tt-dark .kb-c-space{background:#1e1b4b!important;border-color:#4338ca!important;color:#e0e7ff!important}
+.kb-s,.kb-en{position:absolute;top:4px;left:6px;font-size:.66rem;color:#4a5878;line-height:1;font-weight:700}
 
-.kb-s,.kb-en{position:absolute;top:4px;left:6px;font-size:.66rem;color:#64748b;line-height:1;font-weight:700}
-
-.tt-dark .kb-s,.tt-dark .kb-en{color:#94a3b8}
-
-.kb-s-r{position:absolute;top:4px;right:6px;font-size:.78rem;color:#334155;line-height:1;font-weight:700}
-
-.tt-dark .kb-s-r{color:#cbd5e1}
+.kb-s-r{position:absolute;top:4px;right:6px;font-size:.78rem;color:#333333;line-height:1;font-weight:700}
 
 .kb-n{font-size:1.05rem;font-weight:800;line-height:1.1;margin-top:8px}
 
-.kb-fc{position:absolute;bottom:3px;right:5px;font-size:.56rem;color:#64748b;line-height:1;font-weight:700}
+.kb-fc{position:absolute;bottom:3px;right:5px;font-size:.56rem;color:#4a5878;line-height:1;font-weight:700}
 
-.tt-dark .kb-fc{color:#94a3b8}
+.kb-active{background:#f59e0b!important;color:#333333!important;border-color:#b45309!important;transform:translateY(2px);box-shadow:0 0 0 3px rgba(245,158,11,.4)!important}
 
-.kb-active{background:#f59e0b!important;color:#0f172a!important;border-color:#b45309!important;transform:translateY(2px);box-shadow:0 0 0 3px rgba(245,158,11,.4)!important}
-
-.kb-active .kb-s,.kb-active .kb-en,.kb-active .kb-s-r,.kb-active .kb-fc{color:#0f172a!important}
+.kb-active .kb-s,.kb-active .kb-en,.kb-active .kb-s-r,.kb-active .kb-fc{color:#333333!important}
 
 .kb-weak-hi{background:#fecaca!important;border-color:#dc2626!important;color:#7f1d1d!important}
 
 .kb-weak-md{background:#fef3c7!important;border-color:#d97706!important;color:#78350f!important}
 
-.kb-legend{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px;padding-top:8px;border-top:1px solid rgba(148,163,184,.35);font-size:.78rem;color:#334155;font-weight:700}
-
-.tt-dark .kb-legend{color:#cbd5e1}
+.kb-legend{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px;padding-top:8px;border-top:1px solid rgba(102,119,153,.28);font-size:.78rem;color:#4a5878;font-weight:700}
 
 .kb-lg{display:inline-flex;align-items:center;gap:5px}
 
-.lg-dot{width:11px;height:11px;border-radius:3px;display:inline-block;border:1px solid rgba(15,23,42,.25)}
+.lg-dot{width:11px;height:11px;border-radius:3px;display:inline-block;border:1px solid rgba(51,51,51,.22)}
 
-.lg-p{background:#fda4af}.lg-r{background:#fcd34d}.lg-m{background:#6ee7b7}.lg-i{background:#93c5fd}.lg-t{background:#a5b4fc}
+.lg-p{background:#fda4af}.lg-r{background:#fcd34d}.lg-m{background:#86efac}.lg-i{background:#93c5fd}.lg-t{background:#a5b4fc}
 
-.kb-hint-pill{background:#f59e0b;color:#0f172a;padding:3px 11px;border-radius:99px;font-weight:800}
+.kb-hint-pill{background:#fdece5;color:#00079e;border:1px solid #667799;padding:3px 11px;border-radius:99px;font-weight:800}
 
-.tt-disc{font-size:.82rem;color:var(--tt-muted);padding:10px 14px;border-radius:10px;background:var(--tt-soft);border-left:4px solid var(--tt-pri);margin-top:8px}
+.tt-disc{font-size:.86rem;color:var(--tt-text);padding:12px 16px;border-radius:10px;background:var(--tt-soft);border:1px solid var(--tt-border-s);border-left:4px solid var(--tt-pri);margin-top:10px}
 
 .tt-card-box{border:1px solid var(--tt-border);border-radius:14px;padding:18px;background:var(--tt-bg);margin-bottom:14px}
 
@@ -372,7 +282,7 @@
 
 .tt-status{font-size:.88rem;font-weight:700;color:var(--tt-pri);margin:6px 0}
 
-.rep-card{border:1px solid var(--tt-border);border-radius:16px;padding:20px;background:var(--tt-card);margin-top:18px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+.rep-card{border:1.5px solid var(--tt-border-s);border-radius:16px;padding:20px;background:var(--tt-card);margin-top:18px;box-shadow:0 6px 20px rgba(0,7,158,.06)}
 
 .rep-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:14px}
 
@@ -384,11 +294,11 @@
 
 .badge{display:inline-block;padding:4px 11px;border-radius:99px;font-size:.78rem;font-weight:700;margin-left:8px;vertical-align:middle}
 
-.badge-pass{background:#dcfce7;color:#166534}
+.badge-pass{background:#eff6ef;color:#15803d;border:1px solid #86efac}
 
-.badge-fail{background:#fee2e2;color:#991b1b}
+.badge-fail{background:#fee2e2;color:#991b1b;border:1px solid #fca5a5}
 
-.badge-prac{background:#e2e8f0;color:#000099}
+.badge-prac{background:#eff6ef;color:#00079e;border:1px solid #667799}
 
 .kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-bottom:14px}
 
@@ -400,7 +310,7 @@
 
 .kpi-card small{font-size:.74rem;color:var(--tt-muted)}
 
-.rep-cmp{background:var(--tt-soft);padding:11px 14px;border-radius:10px;font-size:.9rem;margin-bottom:12px}
+.rep-cmp{background:var(--tt-soft);border:1px solid var(--tt-border);padding:11px 14px;border-radius:10px;font-size:.9rem;margin-bottom:12px}
 
 .delta-up{color:#15803d;font-weight:700}
 
@@ -442,81 +352,97 @@
 
 .tt-tbl th,.tt-tbl td{border:1px solid var(--tt-border);padding:10px 11px;text-align:left}
 
-.tt-tbl th{background:var(--tt-card);font-weight:700}
+.tt-tbl th{background:var(--tt-bg);color:var(--tt-text);font-weight:700}
 
-.tt-sec-head{text-align:center;margin:0 0 20px}
+.section-main{margin:32px 0 36px!important}
 
-.tt-sec-pill{display:inline-block;background:#eef2ff;color:#000099;border:1px solid #cbd5e1;padding:4px 14px;border-radius:99px;font-size:.78rem;font-weight:700;margin-bottom:8px}
+.section-container{margin:36px 0!important}
 
-.tt-dark .tt-sec-pill{background:#172554;color:#93c5fd;border-color:#334155}
+.rs-hero{text-align:center;margin:0 auto 28px;max-width:780px}
 
-.tt-sec-h{margin:0 0 10px!important;font-size:1.55rem;font-weight:900;color:#1e293b;text-align:center}
+.rs-hero-badge{display:inline-flex;align-items:center;gap:6px;background:#eff6ef;color:#00079e;border:1px solid #667799;border-radius:50px;padding:5px 14px;font-size:12px;font-weight:700;margin:0 0 12px}
 
-.tt-dark .tt-sec-h{color:#f8fafc}
+.rs-hero h1{font-size:34px;font-weight:900;color:#1f2937;margin:0 0 10px;line-height:1.25}
 
-.tt-sec-line{width:46px;height:3px;background:var(--tt-pri);border-radius:99px;margin:0 auto}
+.rs-hero p{font-size:16px;color:#4a5878;margin:0;line-height:1.65}
 
-.tt-steps-sec{display:block!important;margin-top:30px}
+.btn-pri,.btn-sec,.btn-dng,.btn-sm{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 22px;border-radius:50px;border:1px solid #667799;font-weight:700;cursor:pointer;font-size:15px;transition:all .3s ease}
 
-.tt-step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.btn-pri{background:#eff6ef;color:#00079e}
 
-.tt-step-card{position:relative;background:var(--tt-card);border:1px solid var(--tt-border);border-radius:14px;padding:22px 16px 18px;text-align:center;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+.btn-sec{background:#ffffff;color:#333333}
 
-.tt-step-num{position:absolute;top:10px;right:12px;font-size:.78rem;font-weight:800;color:#94a3b8}
+.btn-dng{background:#b91c1c;color:#ffffff;border-color:#b91c1c}
 
-.tt-step-ico{width:44px;height:44px;margin:0 auto 12px;border-radius:10px;background:#eef2ff;border:1px solid #cbd5e1;color:#000099;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.btn-sm{padding:7px 14px;font-size:13px;background:#eff6ef;color:#00079e}
 
-.tt-dark .tt-step-ico{background:#172554;border-color:#334155;color:#93c5fd}
+.btn-pri:hover,.btn-sec:hover,.btn-sm:hover{background:#fdece5;color:#1f2937;border-color:#00079e;transform:translateY(-2px)}
 
-.tt-step-card h3{margin:0 0 6px;font-size:1rem;font-weight:800;color:var(--tt-text)}
+.btn-dng:hover{background:#991b1b}
 
-.tt-step-card p{margin:0;font-size:.86rem;color:var(--tt-muted);line-height:1.55}
+.btn-pri:disabled,.btn-sec:disabled{opacity:.55;cursor:not-allowed;transform:none}
 
-.tt-guide{display:block!important;margin-top:28px;background:var(--tt-card);border:1.5px solid #5c6f89;border-radius:16px;padding:28px 30px;line-height:1.8;box-shadow:0 6px 20px rgba(15,23,42,.05)}
+.rs-ver{text-align:center;font-size:12px;color:#4a5878;margin:12px 0 0}
 
-.tt-dark .tt-guide{border-color:#475569}
+.rs-section-head{text-align:center;margin:0 0 26px}
 
-.tt-guide h3{margin:24px 0 12px;font-size:1.15rem;color:var(--tt-pri);font-weight:800}
+.rs-section-tag{display:inline-block;background:#eff6ef;color:#00079e;border:1px solid #c5d5c5;border-radius:50px;padding:4px 14px;font-size:12px;font-weight:700;margin:0 0 10px}
 
-.tt-guide p{margin:0 0 14px;color:var(--tt-text);font-size:.96rem}
+.rs-section-title{font-size:26px;font-weight:900;color:#1f2937;margin:0;line-height:1.3}
 
-.tt-guide-fig{max-width:700px;margin:16px auto 22px;border:1px solid var(--tt-border);border-radius:14px;overflow:hidden;background:var(--tt-bg);box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.rs-section-line{width:54px;height:4px;background:#00079e;border-radius:4px;margin:12px auto 0}
 
-.tt-guide-fig img{display:block;width:100%;height:auto}
+.how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 
-.tt-guide-fig figcaption{padding:9px 14px;font-size:.85rem;color:var(--tt-muted);text-align:center;font-weight:600;border-top:1px solid var(--tt-border)}
+.how-card{position:relative;background:#ffffff;border:1px solid #d5dce8;border-radius:16px;padding:26px 18px 22px;text-align:center;transition:all .25s ease;box-shadow:0 4px 14px rgba(0,7,158,0.04)}
 
-.tt-feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none;padding:0;margin:14px 0 20px}
+.how-card:hover{border-color:#00079e;background:#fdece5;transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,7,158,0.09)}
 
-.tt-feat-grid li{background:var(--tt-bg);border:1px solid var(--tt-border);border-left:4px solid var(--tt-pri);border-radius:12px;padding:16px;font-size:.92rem;line-height:1.68}
+.how-num{position:absolute;top:12px;right:14px;font-size:12px;font-weight:700;color:#4a5878;background:#f4f6fb;padding:2px 8px;border-radius:20px}
 
-.tt-f-ico{width:34px;height:34px;border-radius:8px;background:#eef2ff;border:1px solid #cbd5e1;color:#000099;display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;margin-bottom:10px}
+.how-icon{width:54px;height:54px;border-radius:14px;background:#eff6ef;border:1px solid #c5d5c5;color:#00079e;font-size:22px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
 
-.tt-dark .tt-f-ico{background:#172554;border-color:#334155;color:#93c5fd}
+.how-step{font-size:16px;font-weight:700;color:#1f2937;margin:0 0 6px}
 
-.tt-f-t{display:block;font-size:.97rem;font-weight:800;color:var(--tt-text);margin-bottom:5px}
+.how-desc{font-size:14px;color:#4a5878;line-height:1.6;margin:0}
 
-.tt-faq-wrap{display:block!important;margin-top:28px;background:var(--tt-card);border:1.5px solid #5c6f89;border-radius:16px;padding:28px 26px;box-shadow:0 6px 20px rgba(15,23,42,.05)}
+.rs-guide-card{background:#ffffff;border:1px solid #d5dce8;border-radius:20px;padding:36px;box-shadow:0 6px 24px rgba(0,7,158,0.05);text-align:left}
 
-.tt-dark .tt-faq-wrap{border-color:#475569}
+.rs-guide-card>p{font-size:15px;color:#333333;line-height:1.8;margin:0 0 14px}
 
-.faq-list{display:grid!important;grid-template-columns:repeat(2,1fr)!important;gap:14px!important;margin-top:14px}
+.rs-guide-card>h3{font-size:17px;font-weight:900;color:#1f2937;margin:24px 0 12px}
 
-.faq-item{background:var(--tt-bg);border:1px solid var(--tt-border);border-radius:12px;overflow:hidden}
+.rs-guide-figure{margin:0 auto 28px;max-width:700px;text-align:center;border-radius:14px;overflow:hidden;border:1px solid #e2e8f0;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
 
-.faq-question{padding:15px 18px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--tt-text);font-size:.95rem}
+.rs-guide-figure img{width:100%;height:auto;display:block}
 
-.faq-icon{font-size:1.15rem;font-weight:800;color:var(--tt-pri);flex-shrink:0;transition:transform .2s ease}
+.rs-guide-figure figcaption{padding:10px 8px;font-size:14px;color:#4a5878}
 
-.faq-answer{display:none;padding:12px 18px 16px;color:var(--tt-muted);font-size:.91rem;line-height:1.68;border-top:1px solid var(--tt-border)}
+.rs-info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;list-style:none;padding:0;margin:0 0 24px}
 
-.faq-item.active .faq-answer{display:block}
+.rs-info-item{background:#f8f8ff;border:1px solid #e0e6f5;border-left:4px solid #00079e;border-radius:12px;padding:20px;font-size:15px;color:#333333;line-height:1.8}
 
-.faq-item.active .faq-icon{transform:rotate(45deg)}
+.rs-info-icon{width:38px;height:38px;border-radius:10px;background:#ffffff;border:1px solid #d5dce8;color:#00079e;font-size:16px;display:flex;align-items:center;justify-content:center;margin:0 0 12px}
 
-@media print{header,footer,.ad-manager-placeholder,.tt-hero,.tt-topstrip,.tt-tabs,.tt-guide,.tt-faq-wrap,.no-print,.tt-banner,.tt-qbar,.tt-adv-box,.tt-hud,.tt-prog-wrap,.tt-hint-bar,.tt-input,.tt-action-row,#kbContainer,.tt-disc{display:none!important}.tt-app,.rep-card,.tt-passage{border:none!important;box-shadow:none!important;max-height:none!important;overflow:visible!important}}
+.rs-info-title{display:block;font-size:16px;font-weight:700;color:#1f2937;margin:0 0 6px;line-height:1.5}
 
-@media(max-width:860px){.tt-qbar{grid-template-columns:1fr 1fr}.tt-adv-btn{grid-column:1/-1;width:100%}.tt-hero h1{font-size:25px}.tt-hero p{font-size:14.5px}.tt-step-grid,.tt-feat-grid{grid-template-columns:1fr}.faq-list{grid-template-columns:1fr!important}.tt-guide,.tt-faq-wrap{padding:20px 16px}.tt-app{padding:14px}}
+.rs-faq-card{background:#ffffff;border:1px solid #d5dce8;border-radius:20px;padding:36px;margin-top:32px;box-shadow:0 6px 24px rgba(0,7,158,0.05)}
+
+.rs-faq-card .faq-list{display:grid;grid-template-columns:repeat(2,1fr);column-gap:14px;align-items:start;margin:0 auto!important;max-width:100%!important}
+
+.rs-faq-card .faq-item{border:1px solid #d5dce8!important;border-radius:12px!important;margin-bottom:12px!important;text-align:left!important}
+
+.rs-faq-card .faq-item.active{border-color:#00079e!important;background:#f8f8ff!important}
+
+.rs-faq-card .faq-question{padding:18px 22px!important;font-size:16px!important;text-align:left!important;gap:14px}
+
+.rs-faq-card .faq-answer p{font-size:15px!important;line-height:1.75!important;color:#374151!important;margin:0!important;text-align:left!important}
+
+@media print{header,footer,.ad-manager-placeholder,.rs-hero,.tt-topstrip,.tt-tabs,.tt-after,.rs-ver,.no-print,.tt-banner,.tt-qbar,.tt-adv-box,.tt-hud,.tt-prog-wrap,.tt-hint-bar,.tt-input,.tt-action-row,#kbContainer,.tt-disc{display:none!important}.tt-app,.rep-card,.tt-passage{border:none!important;box-shadow:none!important;max-height:none!important;overflow:visible!important}}
+
+@media screen and (max-width:900px){.how-grid{grid-template-columns:repeat(2,1fr)}.rs-info-grid{grid-template-columns:1fr}.tt-qbar{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.tt-field{min-width:0}.tt-field select,.tt-field input{width:100%;min-width:0}.tt-adv-btn{grid-column:1/-1;width:100%}}
+
+@media screen and (max-width:640px){.rs-hero h1{font-size:26px}.tt-app{padding:20px 14px;min-width:0}.row-container{min-width:0}.tt-qbar{grid-template-columns:minmax(0,1fr)}.rs-guide-card,.rs-faq-card{padding:22px 18px}.how-grid{grid-template-columns:1fr}.rs-faq-card .faq-list{grid-template-columns:1fr}}
 
 </style>
 
@@ -526,13 +452,25 @@
 
 <header id="header-placeholder"></header>
 
-<main class="tt-wrap" id="ttRoot">
+<main role="main" id="ttRoot">
+
+<section class="section" style="margin:30px 0 0!important">
+
+<div class="row-container">
 
 <div class="ad-manager-placeholder ad-leaderboard" data-ad-type="leaderboard"></div>
 
-<div class="tt-hero">
+</div>
 
-<div class="tt-hero-badge"><i class="fa-solid fa-keyboard"></i> 14 Govt Exams &middot; English QWERTY &amp; Hindi Mangal InScript &middot; 100% Free</div>
+</section>
+
+<section class="section-main">
+
+<div class="row-container">
+
+<div class="rs-hero">
+
+<span class="rs-hero-badge"><i class="fa-solid fa-keyboard"></i> 14 Govt Exams &middot; English QWERTY &amp; Hindi Mangal InScript &middot; 100% Free</span>
 
 <h1>Typing Test: सरकारी परीक्षा Hindi व English अभ्यास</h1>
 
@@ -551,16 +489,6 @@
 <span class="tt-st-chip" data-tip="Tests Completed Today"><i class="fa-solid fa-calendar-check"></i> <strong id="stToday">0 Tests</strong></span>
 
 <span class="tt-st-chip" data-tip="All-Time Best Net WPM"><i class="fa-solid fa-trophy"></i> <strong id="stBest">0 WPM</strong></span>
-
-</div>
-
-<div class="tt-theme-sw" role="group" aria-label="Reading Theme">
-
-<button type="button" class="tt-th-btn" data-th="light" data-tip="Light Theme" aria-label="Light Theme"><i class="fa-solid fa-sun"></i></button>
-
-<button type="button" class="tt-th-btn" data-th="sepia" data-tip="Eye-Care Theme" aria-label="Eye-Care Theme"><i class="fa-solid fa-book-open"></i></button>
-
-<button type="button" class="tt-th-btn" data-th="dark" data-tip="Dark Theme" aria-label="Dark Theme"><i class="fa-solid fa-moon"></i></button>
 
 </div>
 
@@ -742,7 +670,7 @@
 
 <div id="tabSettings" class="tt-panel" role="tabpanel">
 
-<div class="tt-card-box"><div class="tt-card-h">Display &amp; Typing Preferences</div><div class="tt-grid"><div class="tt-field"><label for="setFont">Font Size (px)</label><input type="number" id="setFont" min="14" max="28" value="18"></div><div class="tt-field"><label for="setLine">Line Spacing</label><input type="number" id="setLine" min="1.3" max="2.5" step="0.1" value="1.8"></div><div class="tt-field"><label for="setTheme">Theme</label><select id="setTheme"><option value="light">Light</option><option value="sepia">Eye-Care (Warm Paper)</option><option value="dark">Dark</option></select></div><div class="tt-field"><label for="setSound">Key Click Sound</label><select id="setSound"><option value="0">Off</option><option value="1">On</option></select></div><div class="tt-field"><label for="setHigh">Live Word Highlight</label><select id="setHigh"><option value="1">On (Practice Mode)</option><option value="0">Off</option></select></div><div class="tt-field"><label for="setShift">Shift Keystroke Count</label><select id="setShift"><option value="1">1 Keystroke (Default)</option><option value="2">2 Keystrokes</option></select></div></div><div class="tt-row-flex" style="margin-top:12px"><button type="button" class="btn-pri" id="btnSaveSet">Save Settings</button><span id="setMsg" class="tt-status"></span></div></div>
+<div class="tt-card-box"><div class="tt-card-h">Display &amp; Typing Preferences</div><div class="tt-grid"><div class="tt-field"><label for="setFont">Font Size (px)</label><input type="number" id="setFont" min="14" max="28" value="18"></div><div class="tt-field"><label for="setLine">Line Spacing</label><input type="number" id="setLine" min="1.3" max="2.5" step="0.1" value="1.8"></div><div class="tt-field"><label for="setSound">Key Click Sound</label><select id="setSound"><option value="0">Off</option><option value="1">On</option></select></div><div class="tt-field"><label for="setHigh">Live Word Highlight</label><select id="setHigh"><option value="1">On (Practice Mode)</option><option value="0">Off</option></select></div><div class="tt-field"><label for="setShift">Shift Keystroke Count</label><select id="setShift"><option value="1">1 Keystroke (Default)</option><option value="2">2 Keystrokes</option></select></div></div><div class="tt-row-flex" style="margin-top:12px"><button type="button" class="btn-pri" id="btnSaveSet">Save Settings</button><span id="setMsg" class="tt-status"></span></div></div>
 
 <div class="tt-card-box"><div class="tt-card-h">Backup, Export &amp; Import (Browser Storage)</div><p class="muted">Clearing browser data removes your history. Export a backup regularly. Safari may clear inactive site storage after 7 days.</p><div id="storagePersistInfo" class="tt-status"></div><div class="tt-row-flex"><button type="button" class="btn-pri" id="btnExportJson">Export Backup (JSON)</button><button type="button" class="btn-sec" id="btnSetCsv">Export History (CSV)</button><button type="button" class="btn-sec" id="btnReqPersist">Request Persistent Storage</button></div><div class="tt-field" style="margin-top:10px"><label for="inpImportFile">Import JSON Backup File</label><input type="file" id="inpImportFile" accept=".json,application/json"></div><div id="importPreview" class="tt-disc" style="display:none;margin-top:8px"></div><div id="importBtns" class="tt-row-flex" style="display:none;margin-top:8px"><button type="button" class="btn-pri" id="btnImpMerge">Merge Backup (Recommended)</button><button type="button" class="btn-dng" id="btnImpReplace">Replace All Data</button></div><div id="impMsg" class="tt-status"></div></div>
 
@@ -754,45 +682,63 @@
 
 <div class="ad-manager-placeholder ad-rectangle" data-ad-type="rectangle"></div>
 
-<div class="tt-steps-sec">
-
-<div class="tt-sec-head">
-
-<span class="tt-sec-pill">कैसे करें</span>
-
-<h2 class="tt-sec-h">Typing Test कैसे इस्तेमाल करें</h2>
-
-<div class="tt-sec-line"></div>
+<p class="rs-ver">Typing Test v4.0</p>
 
 </div>
 
-<div class="tt-step-grid">
+</section>
 
-<div class="tt-step-card"><span class="tt-step-num">01</span><div class="tt-step-ico"><i class="fa-solid fa-sliders"></i></div><h3>स्टेप 1</h3><p>अपनी सरकारी परीक्षा, भाषा और Typing Mode चुनें।</p></div>
+<div class="tt-after">
 
-<div class="tt-step-card"><span class="tt-step-num">02</span><div class="tt-step-ico"><i class="fa-solid fa-keyboard"></i></div><h3>स्टेप 2</h3><p>टाइपिंग बॉक्स में लिखना शुरू करें, टाइमर अपने आप चलेगा।</p></div>
+<section class="section-container">
 
-<div class="tt-step-card"><span class="tt-step-num">03</span><div class="tt-step-ico"><i class="fa-solid fa-chart-simple"></i></div><h3>स्टेप 3</h3><p>लाइव Net WPM, Accuracy और फिंगर गाइड के साथ अभ्यास करें।</p></div>
+<div class="row-container">
 
-<div class="tt-step-card"><span class="tt-step-num">04</span><div class="tt-step-ico"><i class="fa-solid fa-file-pdf"></i></div><h3>स्टेप 4</h3><p>टेस्ट पूरा होने पर गलती रिपोर्ट देखें और PDF डाउनलोड करें।</p></div>
+<div class="rs-section-head">
+
+<span class="rs-section-tag">कैसे करें</span>
+
+<h2 class="rs-section-title">Typing Test कैसे इस्तेमाल करें</h2>
+
+<div class="rs-section-line"></div>
+
+</div>
+
+<div class="how-grid">
+
+<div class="how-card"><span class="how-num">01</span><div class="how-icon"><i class="fa-solid fa-sliders"></i></div><div class="how-step">स्टेप 1</div><p class="how-desc">अपनी सरकारी परीक्षा, भाषा और Typing Mode चुनें।</p></div>
+
+<div class="how-card"><span class="how-num">02</span><div class="how-icon"><i class="fa-solid fa-keyboard"></i></div><div class="how-step">स्टेप 2</div><p class="how-desc">टाइपिंग बॉक्स में लिखना शुरू करें, टाइमर अपने आप चलेगा।</p></div>
+
+<div class="how-card"><span class="how-num">03</span><div class="how-icon"><i class="fa-solid fa-chart-simple"></i></div><div class="how-step">स्टेप 3</div><p class="how-desc">लाइव Net WPM, Accuracy और फिंगर गाइड के साथ अभ्यास करें।</p></div>
+
+<div class="how-card"><span class="how-num">04</span><div class="how-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="how-step">स्टेप 4</div><p class="how-desc">टेस्ट पूरा होने पर गलती रिपोर्ट देखें और PDF डाउनलोड करें।</p></div>
 
 </div>
 
 </div>
 
-<div class="tt-guide">
+</div>
 
-<div class="tt-sec-head">
+</section>
 
-<span class="tt-sec-pill">जानकारी</span>
+<section class="section-container">
 
-<h2 class="tt-sec-h">सरकारी परीक्षा Typing Test की पूरी जानकारी</h2>
+<div class="row-container">
 
-<div class="tt-sec-line"></div>
+<div class="rs-guide-card">
+
+<div class="rs-section-head">
+
+<span class="rs-section-tag">जानकारी</span>
+
+<h2 class="rs-section-title">सरकारी परीक्षा Typing Test की पूरी जानकारी</h2>
+
+<div class="rs-section-line"></div>
 
 </div>
 
-<figure class="tt-guide-fig">
+<figure class="rs-guide-figure">
 
 <img src="/images/og/typing-test-online-free-rojgar-sangam.webp" alt="Online Typing Test Free Hindi Mangal InScript English QWERTY for SSC CGL DEST CHSL RRB NTPC UPSSSC Junior Assistant Allahabad High Court UPPSC RO ARO CPCT Rojgar Sangam Tools" title="Government Exam Typing Skill Test Online Free Hindi and English" width="1200" height="630" loading="lazy" decoding="async">
 
@@ -802,19 +748,19 @@
 
 <p>यह <strong>Online Typing Test Free</strong> टूल भारत की प्रमुख सरकारी परीक्षाओं जैसे <strong>SSC CGL DEST Typing Test</strong>, <strong>SSC CHSL Typing Test</strong>, <strong>RRB NTPC Typing Test</strong>, <strong>UPSSSC Junior Assistant Typing Test</strong>, <strong>Allahabad High Court Typing Test</strong>, <strong>UPPSC RO ARO Typing Test</strong>, <strong>UP Police</strong>, <strong>CAPF</strong>, <strong>Delhi Police HCM</strong>, <strong>MP CPCT Typing Test</strong>, <strong>Rajasthan LDC</strong> और <strong>DSSSB</strong> की सटीक तैयारी के लिए बनाया गया है। बिना किसी लॉगिन के आप <strong>English Typing Test</strong> और <strong>Hindi Mangal InScript Typing Test</strong> सीधे अपने ब्राउज़र में दे सकते हैं।</p>
 
-<ul class="tt-feat-grid">
+<ul class="rs-info-grid">
 
-<li><span class="tt-f-ico"><i class="fa-solid fa-award"></i></span><span class="tt-f-t">14 सरकारी परीक्षाओं के Preset</span>हर परीक्षा के समय, लक्ष्य स्पीड, Backspace नियम और Error Limit पहले से सेट हैं। Options आइकन से किसी भी नियम को बदल सकते हैं।</li>
+<li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-award"></i></span><span class="rs-info-title">14 सरकारी परीक्षाओं के Preset</span>हर परीक्षा के समय, लक्ष्य स्पीड, Backspace नियम और Error Limit पहले से सेट हैं। Options आइकन से किसी भी नियम को बदल सकते हैं।</li>
 
-<li><span class="tt-f-ico"><i class="fa-solid fa-language"></i></span><span class="tt-f-t">English QWERTY और Hindi Mangal InScript</span>कंप्यूटर की भाषा या IME बदले बिना सीधे हिंदी मंगल इनस्क्रिप्ट टाइप करें, या पहले से इंस्टॉल कीबोर्ड के लिए Device Keyboard चुनें।</li>
+<li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-language"></i></span><span class="rs-info-title">English QWERTY और Hindi Mangal InScript</span>कंप्यूटर की भाषा या IME बदले बिना सीधे हिंदी मंगल इनस्क्रिप्ट टाइप करें, या पहले से इंस्टॉल कीबोर्ड के लिए Device Keyboard चुनें।</li>
 
-<li><span class="tt-f-ico"><i class="fa-solid fa-eye"></i></span><span class="tt-f-t">Eye-Care थीम और 10 Adaptive Level</span>लंबे अभ्यास के लिए Eye-Care व Dark थीम उपलब्ध है। लगातार 3 टेस्ट में लक्ष्य गति और 95% Accuracy लाने पर अगला लेवल खुलता है।</li>
+<li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-eye"></i></span><span class="rs-info-title">10 Adaptive Level</span>लगातार 3 टेस्ट में लक्ष्य गति और 95% Accuracy लाने पर अगला लेवल खुलता है।</li>
 
-<li><span class="tt-f-ico"><i class="fa-solid fa-bullseye"></i></span><span class="tt-f-t">Weak Key Drill और लाइव फिंगर गाइड</span>जिन अक्षरों या हिंदी मात्राओं में आपकी गलती अधिक होती है, टूल उन्हीं से अलग अभ्यास पैसेज तैयार करता है।</li>
+<li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-bullseye"></i></span><span class="rs-info-title">Weak Key Drill और लाइव फिंगर गाइड</span>जिन अक्षरों या हिंदी मात्राओं में आपकी गलती अधिक होती है, टूल उन्हीं से अलग अभ्यास पैसेज तैयार करता है।</li>
 
-<li><span class="tt-f-ico"><i class="fa-solid fa-file-pdf"></i></span><span class="tt-f-t">WPM, KDPH रिपोर्ट और PDF डाउनलोड</span>हर टेस्ट के बाद Gross व Net WPM, KDPH, Accuracy, Full और Half Mistake, Word Diff व स्पीड ग्राफ सहित साफ PDF डाउनलोड करें।</li>
+<li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="rs-info-title">WPM, KDPH रिपोर्ट और PDF डाउनलोड</span>हर टेस्ट के बाद Gross व Net WPM, KDPH, Accuracy, Full और Half Mistake, Word Diff व स्पीड ग्राफ सहित साफ PDF डाउनलोड करें।</li>
 
-<li><span class="tt-f-ico"><i class="fa-solid fa-shield-halved"></i></span><span class="tt-f-t">100% प्राइवेट और JSON बैकअप</span>आपका सारा डेटा सीधे आपके ब्राउज़र में सुरक्षित रहता है। Settings टैब से कभी भी JSON बैकअप सेव या वापस इम्पोर्ट कर सकते हैं।</li>
+<li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-shield-halved"></i></span><span class="rs-info-title">100% प्राइवेट और JSON बैकअप</span>आपका सारा डेटा सीधे आपके ब्राउज़र में सुरक्षित रहता है। Settings टैब से कभी भी JSON बैकअप सेव या वापस इम्पोर्ट कर सकते हैं।</li>
 
 </ul>
 
@@ -850,33 +796,39 @@
 
 </div>
 
-<div class="tt-faq-wrap">
+<div class="rs-faq-card">
 
-<div class="tt-sec-head">
+<div class="rs-section-head">
 
-<span class="tt-sec-pill">FAQ</span>
+<span class="rs-section-tag">FAQ</span>
 
-<h2 class="tt-sec-h">अक्सर पूछे जाने वाले सवाल</h2>
+<h2 class="rs-section-title">अक्सर पूछे जाने वाले सवाल</h2>
 
-<div class="tt-sec-line"></div>
+<div class="rs-section-line"></div>
 
 </div>
 
 <div class="faq-list">
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>क्या बिना Hindi IME इंस्टॉल किए Hindi Mangal InScript Typing Test दे सकते हैं?</span><span class="faq-icon">+</span></div><div class="faq-answer">हाँ, <strong>Language &amp; Keyboard</strong> में <em>Hindi Mangal InScript</em> चुनते ही आप अपने सामान्य अंग्रेज़ी कीबोर्ड से सीधे हिंदी मंगल इनस्क्रिप्ट टाइप कर सकते हैं।</div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>क्या बिना Hindi IME इंस्टॉल किए Hindi Mangal InScript Typing Test दे सकते हैं?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>हाँ, <strong>Language &amp; Keyboard</strong> में <em>Hindi Mangal InScript</em> चुनते ही आप अपने सामान्य अंग्रेज़ी कीबोर्ड से सीधे हिंदी मंगल इनस्क्रिप्ट टाइप कर सकते हैं।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Typing Speed Test में Gross WPM, Net WPM और KDPH कैसे निकलता है?</span><span class="faq-icon">+</span></div><div class="faq-answer">सरकारी परीक्षाओं में 5 key depressions को 1 शब्द माना जाता है। <strong>Gross WPM</strong> कुल कीस्ट्रोक्स से और <strong>Net WPM</strong> गलतियों की कटौती के बाद निकलता है, जबकि <strong>KDPH</strong> प्रति घंटे की कुल टाइपिंग गति दिखाता है।</div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>Typing Speed Test में Gross WPM, Net WPM और KDPH कैसे निकलता है?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>सरकारी परीक्षाओं में 5 key depressions को 1 शब्द माना जाता है। <strong>Gross WPM</strong> कुल कीस्ट्रोक्स से और <strong>Net WPM</strong> गलतियों की कटौती के बाद निकलता है, जबकि <strong>KDPH</strong> प्रति घंटे की कुल टाइपिंग गति दिखाता है।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>SSC CGL DEST, RRB NTPC और UPSSSC Junior Assistant के Backspace नियम कैसे काम करते हैं?</span><span class="faq-icon">+</span></div><div class="faq-answer">हर परीक्षा के Preset में उसका सही Backspace नियम पहले से सेट है, जैसे <strong>RRB NTPC Typing Test</strong> में Backspace बंद रहता है और <strong>UPSSSC Junior Assistant</strong> में केवल मौजूदा व पिछले शब्द तक सीमित रहता है।</div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>SSC CGL DEST, RRB NTPC और UPSSSC Junior Assistant के Backspace नियम कैसे काम करते हैं?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>हर परीक्षा के Preset में उसका सही Backspace नियम पहले से सेट है, जैसे <strong>RRB NTPC Typing Test</strong> में Backspace बंद रहता है और <strong>UPSSSC Junior Assistant</strong> में केवल मौजूदा व पिछले शब्द तक सीमित रहता है।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>क्या मैं अपनी Typing Test Report और Speed Graph PDF में डाउनलोड कर सकता हूँ?</span><span class="faq-icon">+</span></div><div class="faq-answer">हाँ, टेस्ट पूरा होने के बाद रिपोर्ट के ऊपर दिए <strong>Download PDF</strong> बटन से आप Net WPM, KDPH, Accuracy, Full और Half Mistake, Word Diff व प्रति मिनट स्पीड ग्राफ सहित साफ PDF डाउनलोड कर सकते हैं।</div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>क्या मैं अपनी Typing Test Report और Speed Graph PDF में डाउनलोड कर सकता हूँ?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>हाँ, टेस्ट पूरा होने के बाद रिपोर्ट के ऊपर दिए <strong>Download PDF</strong> बटन से आप Net WPM, KDPH, Accuracy, Full और Half Mistake, Word Diff व प्रति मिनट स्पीड ग्राफ सहित साफ PDF डाउनलोड कर सकते हैं।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>क्या मेरी टाइपिंग हिस्ट्री किसी सर्वर पर जाती है और डिवाइस बदलने पर बैकअप कैसे मिलेगा?</span><span class="faq-icon">+</span></div><div class="faq-answer">नहीं, यह टूल पूरी तरह आपके ब्राउज़र में काम करता है। <em>Settings &amp; Backup</em> टैब से <strong>Export Backup</strong> फाइल सेव करें और दूसरे कंप्यूटर पर <strong>Merge Backup</strong> से पूरा रिकॉर्ड वापस पाएं।</div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>क्या मेरी टाइपिंग हिस्ट्री किसी सर्वर पर जाती है और डिवाइस बदलने पर बैकअप कैसे मिलेगा?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>नहीं, यह टूल पूरी तरह आपके ब्राउज़र में काम करता है। <em>Settings &amp; Backup</em> टैब से <strong>Export Backup</strong> फाइल सेव करें और दूसरे कंप्यूटर पर <strong>Merge Backup</strong> से पूरा रिकॉर्ड वापस पाएं।</p></div></div>
 
-<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>क्या यह Online Typing Test मोबाइल पर भी चलता है?</span><span class="faq-icon">+</span></div><div class="faq-answer">रिपोर्ट, हिस्ट्री और बैकअप मोबाइल पर भी खुलते हैं, लेकिन SSC, RRB या High Court जैसी असली परीक्षा की स्पीड और उँगलियों के अभ्यास के लिए कंप्यूटर या एक्सटर्नल कीबोर्ड सबसे बेहतर है।</div></div>
+<div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><span>क्या यह Online Typing Test मोबाइल पर भी चलता है?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>रिपोर्ट, हिस्ट्री और बैकअप मोबाइल पर भी खुलते हैं, लेकिन SSC, RRB या High Court जैसी असली परीक्षा की स्पीड और उँगलियों के अभ्यास के लिए कंप्यूटर या एक्सटर्नल कीबोर्ड सबसे बेहतर है।</p></div></div>
 
 </div>
+
+</div>
+
+</div>
+
+</section>
 
 </div>
 
@@ -884,23 +836,23 @@
 
 <footer id="footer-placeholder"></footer>
 
-<script src="/js/typing/engine.js?v=3"></script>
+<script src="/js/typing/engine.js?v=3" defer></script>
 
-<script src="/js/typing/presets.js"></script>
+<script src="/js/typing/presets.js" defer></script>
 
-<script src="/js/typing/keyboards.js?v=2"></script>
+<script src="/js/typing/keyboards.js?v=2" defer></script>
 
-<script src="/js/typing/passages.js"></script>
+<script src="/js/typing/passages.js" defer></script>
 
-<script src="/js/typing/storage.js?v=3"></script>
+<script src="/js/typing/storage.js?v=3" defer></script>
 
-<script src="/js/typing/report.js?v=3"></script>
+<script src="/js/typing/report.js?v=3" defer></script>
 
 <script>
 
 window.toggleFAQ=function(el){if(!el||!el.parentElement)return;el.parentElement.classList.toggle("active")};
 
-(function(){
+document.addEventListener("DOMContentLoaded",function(){
 
 const E=window.RSTypingEngine;
 
@@ -944,7 +896,7 @@ let audioCtx=null;
 
 function playClick(){if(!settings.sound)return;try{if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator();const g=audioCtx.createGain();o.type="triangle";o.frequency.value=520;g.gain.value=0.03;o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+0.025)}catch(e){}}
 
-function applySettingsToUi(){const root=$("ttRoot");root.classList.remove("tt-dark","tt-sepia");if(settings.theme==="dark")root.classList.add("tt-dark");else if(settings.theme==="sepia")root.classList.add("tt-sepia");document.querySelectorAll(".tt-th-btn").forEach(b=>b.classList.toggle("active",b.dataset.th===(settings.theme||"light")));$("passageBox").style.fontSize=settings.fontSize+"px";$("passageBox").style.lineHeight=settings.lineHeight;$("typingInput").style.fontSize=settings.fontSize+"px";$("typingInput").style.lineHeight=settings.lineHeight;$("setFont").value=settings.fontSize;$("setLine").value=settings.lineHeight;$("setTheme").value=settings.theme||"light";$("setSound").value=settings.sound?"1":"0";$("setHigh").value=settings.highlight?"1":"0";$("setShift").value=String(settings.shiftCountsKey||1)}
+function applySettingsToUi(){$("passageBox").style.fontSize=settings.fontSize+"px";$("passageBox").style.lineHeight=settings.lineHeight;$("typingInput").style.fontSize=settings.fontSize+"px";$("typingInput").style.lineHeight=settings.lineHeight;$("setFont").value=settings.fontSize;$("setLine").value=settings.lineHeight;$("setSound").value=settings.sound?"1":"0";$("setHigh").value=settings.highlight?"1":"0";$("setShift").value=String(settings.shiftCountsKey||1)}
 
 function updateStreakBar(){S.getAllTests().then(tests=>{const todayKey=new Date().toISOString().slice(0,10);const todayCount=tests.filter(t=>String(t.createdAt||"").slice(0,10)===todayKey).length;const bestWpm=tests.length?Math.round(Math.max.apply(null,tests.map(t=>Number(t.netWpm)||0))):0;const daysSet=new Set(tests.map(t=>String(t.createdAt||"").slice(0,10)).filter(Boolean));let streak=0;const d=new Date();if(!daysSet.has(d.toISOString().slice(0,10)))d.setDate(d.getDate()-1);while(daysSet.has(d.toISOString().slice(0,10))){streak++;d.setDate(d.getDate()-1)}$("stDays").textContent=streak+"d";$("stToday").textContent=todayCount+(todayCount===1?" Test":" Tests");$("stBest").textContent=bestWpm+" WPM"})}
 
@@ -1036,8 +988,6 @@ function switchTab(id){document.querySelectorAll(".tt-tab").forEach(b=>{const on
 
 document.querySelectorAll(".tt-tab").forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.tab)));
 
-document.querySelectorAll(".tt-th-btn").forEach(b=>b.addEventListener("click",()=>{const th=b.dataset.th||"light";S.saveSettings({theme:th}).then(next=>{settings=next;applySettingsToUi()})}));
-
 $("btnToggleAdv").addEventListener("click",()=>{const open=$("advBox").classList.toggle("open");$("btnToggleAdv").classList.toggle("active",open);$("btnToggleAdv").setAttribute("aria-expanded",open?"true":"false");$("btnToggleAdv").setAttribute("data-tip",open?"Hide Options":"Exam Rules & Custom Options")});
 
 $("btnToggleKb").addEventListener("click",()=>{showKb=!showKb;renderOnScreenKb()});
@@ -1112,7 +1062,7 @@ $("btnImpReplace").addEventListener("click",()=>{if(!pendingImportRaw)return;if(
 
 $("btnClearAll").addEventListener("click",()=>{S.clearAllData($("inpClearConfirm").value).then(()=>{$("inpClearConfirm").value="";$("clearMsg").textContent="All local typing data cleared.";$("reportContainer").innerHTML="";updateStreakBar();refreshProgressTab();renderPassageBank()}).catch(e=>{$("clearMsg").textContent=e.message})});
 
-$("btnSaveSet").addEventListener("click",()=>{S.saveSettings({fontSize:Math.max(14,Math.min(28,Number($("setFont").value)||18)),lineHeight:Math.max(1.3,Math.min(2.5,Number($("setLine").value)||1.8)),theme:$("setTheme").value,sound:$("setSound").value==="1",highlight:$("setHigh").value==="1",shiftCountsKey:Number($("setShift").value)||1}).then(next=>{settings=next;applySettingsToUi();renderPassageBox();$("setMsg").textContent="Settings saved."})});
+$("btnSaveSet").addEventListener("click",()=>{S.saveSettings({fontSize:Math.max(14,Math.min(28,Number($("setFont").value)||18)),lineHeight:Math.max(1.3,Math.min(2.5,Number($("setLine").value)||1.8)),sound:$("setSound").value==="1",highlight:$("setHigh").value==="1",shiftCountsKey:Number($("setShift").value)||1}).then(next=>{settings=next;applySettingsToUi();renderPassageBox();$("setMsg").textContent="Settings saved."})});
 
 $("btnSaveCp").addEventListener("click",()=>{const txt=$("cpText").value.trim();if(B.countWords(txt)<5){$("cpMsg").textContent="Enter at least 5 words.";return}S.saveCustomPassage({lang:$("cpLang").value,level:$("cpLevel").value,topic:$("cpTopic").value.trim()||"Custom",text:txt}).then(()=>{$("cpText").value="";$("cpTopic").value="";$("cpMsg").textContent="Custom passage saved.";renderPassageBank()})});
 
@@ -1142,7 +1092,7 @@ $("selMode").value=settings.mode||"practice";showKb=$("selMode").value!=="exam"&
 
 S.getCustomPassages().then(cp=>{customPassages=cp;syncPresetControls();updateStreakBar();checkBackupReminder();const dr=S.loadDraft();if(dr&&dr.typed&&dr.typed.trim())$("draftBanner").classList.add("show")});
 
-})();
+});
 
 </script>
 
