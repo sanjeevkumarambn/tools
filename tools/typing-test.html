@@ -684,7 +684,7 @@ body{background:#f4f6fb}
 
 <div class="ad-manager-placeholder ad-rectangle" data-ad-type="rectangle"></div>
 
-<p class="rs-ver">Typing Test v5.0</p>
+<p class="rs-ver">Typing Test v5.2</p>
 
 </div>
 
@@ -715,8 +715,6 @@ body{background:#f4f6fb}
 <div class="how-card"><span class="how-num">03</span><div class="how-icon"><i class="fa-solid fa-chart-simple"></i></div><div class="how-step">स्टेप 3</div><p class="how-desc">लाइव Net WPM, Accuracy और फिंगर गाइड के साथ अभ्यास करें।</p></div>
 
 <div class="how-card"><span class="how-num">04</span><div class="how-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="how-step">स्टेप 4</div><p class="how-desc">टेस्ट पूरा होने पर गलती रिपोर्ट देखें और PDF डाउनलोड करें।</p></div>
-
-</div>
 
 </div>
 
@@ -756,7 +754,7 @@ body{background:#f4f6fb}
 
 <li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-language"></i></span><span class="rs-info-title">English QWERTY और Hindi Mangal InScript</span>कंप्यूटर की भाषा या IME बदले बिना सीधे हिंदी मंगल इनस्क्रिप्ट टाइप करें, या पहले से इंस्टॉल कीबोर्ड के लिए Device Keyboard चुनें।</li>
 
-<li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-eye"></i></span><span class="rs-info-title">10 Adaptive Level</span>लगातार 3 टेस्ट में लक्ष्य गति और 95% Accuracy लाने पर अगला लेवल खुलता है।</li>
+<li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-layer-group"></i></span><span class="rs-info-title">10 Adaptive Level</span>लगातार 3 टेस्ट में लक्ष्य गति और 95% Accuracy लाने पर अगला लेवल खुलता है।</li>
 
 <li class="rs-info-item"><span class="rs-info-icon"><i class="fa-solid fa-bullseye"></i></span><span class="rs-info-title">Weak Key Drill और लाइव फिंगर गाइड</span>जिन अक्षरों या हिंदी मात्राओं में आपकी गलती अधिक होती है, टूल उन्हीं से अलग अभ्यास पैसेज तैयार करता है।</li>
 
@@ -904,7 +902,7 @@ function applySettingsToUi(){$("passageBox").style.fontSize=settings.fontSize+"p
 
 function updateStreakBar(){S.getAllTests().then(tests=>{const todayKey=new Date().toISOString().slice(0,10);const todayCount=tests.filter(t=>String(t.createdAt||"").slice(0,10)===todayKey).length;const bestWpm=tests.length?Math.round(Math.max.apply(null,tests.map(t=>Number(t.netWpm)||0))):0;const daysSet=new Set(tests.map(t=>String(t.createdAt||"").slice(0,10)).filter(Boolean));let streak=0;const d=new Date();if(!daysSet.has(d.toISOString().slice(0,10)))d.setDate(d.getDate()-1);while(daysSet.has(d.toISOString().slice(0,10))){streak++;d.setDate(d.getDate()-1)}$("stDays").textContent=streak+"d";$("stToday").textContent=todayCount+(todayCount===1?" Test":" Tests");$("stBest").textContent=bestWpm+" WPM"})}
 
-function setControlsLocked(locked){["selExam","selLangLay","selMode","inpDur","selCat","selLevel","selWarmup","ovBackspace"].forEach(id=>{const el=$(id);if(el)el.disabled=Boolean(locked)});$("ttApp").classList.toggle("tt-focusing",Boolean(locked))}
+function setControlsLocked(locked){["selExam","selLangLay","selMode","inpDur","selCat","selLevel","selWarmup","ovBackspace"].forEach(id=>{const el=$(id);if(el)el.disabled=Boolean(locked)||($("selMode").value==="task"&&["inpDur","ovBackspace","selLevel"].indexOf(id)!==-1)});$("ttApp").classList.toggle("tt-focusing",Boolean(locked))}
 
 function populateExamSelect(){const sel=$("selExam");sel.innerHTML="";P.getAllPresets().forEach(p=>{const opt=document.createElement("option");opt.value=p.id;opt.textContent=p.name;sel.appendChild(opt)});sel.value=currentPreset.id}
 
@@ -972,7 +970,7 @@ function showTaskInfo(){const el=$("taskInfo");const on=$("selMode").value==="ta
 
 function checkTaskDone(){if(!currentPassage||!currentPassage.isTask||testState.submitted||testState.warmup||$("selMode").value!=="task")return;const raw=$("typingInput").value;const ref=E.splitWords(currentPassage.text);const typed=E.splitWords(raw);if(typed.length>ref.length||(typed.length===ref.length&&(/\s$/.test(raw)||typed[typed.length-1]===ref[ref.length-1])))submitTest(false)}
 
-function finishTask(res){const st=getTaskState();(testState.taskKeys||[]).forEach(p=>{st.k[p[0]]=(String(st.k[p[0]]||"")+(p[1]?"1":"0")).slice(-10)});const ref=E.splitWords(currentPassage.text).length;const typed=E.splitWords($("typingInput").value).length;const passed=ref>0&&typed/ref>=0.5&&res.accuracy>=50;const done=st.n;if(passed)st.n=done+1;saveTaskState(st);const note=passed?"\u092A\u093F\u091B\u0932\u093E \u091F\u093E\u0938\u094D\u0915: "+res.netWpm+" WPM, "+res.accuracy+"%":"\u091F\u093E\u0938\u094D\u0915 "+done+" \u0905\u0927\u0942\u0930\u093E \u0930\u0939\u093E, \u0907\u0938\u0947 \u0926\u094B\u092C\u093E\u0930\u093E \u0915\u0930\u0947\u0902";const focused=document.activeElement===$("typingInput");clearTimeout(taskTimer);taskTimer=setTimeout(()=>{if($("selMode").value!=="task")return;loadFreshPassage();currentPassage.last=note;showTaskInfo();if(focused)$("typingInput").focus({preventScroll:true})},1500)}
+function finishTask(res){const st=getTaskState();(testState.taskKeys||[]).forEach(p=>{st.k[p[0]]=(String(st.k[p[0]]||"")+(p[1]?"1":"0")).slice(-10)});const ref=E.splitWords(currentPassage.text).length;const typed=E.splitWords($("typingInput").value).length;const passed=ref>0&&typed/ref>=0.5&&res.accuracy>=50;const done=st.n;if(passed)st.n=done+1;saveTaskState(st);const note=passed?"\u092A\u093F\u091B\u0932\u093E \u091F\u093E\u0938\u094D\u0915: "+res.netWpm+" WPM, "+res.accuracy+"%":"\u091F\u093E\u0938\u094D\u0915 "+done+" \u0905\u0927\u0942\u0930\u093E \u0930\u0939\u093E, \u0907\u0938\u0947 \u0926\u094B\u092C\u093E\u0930\u093E \u0915\u0930\u0947\u0902";clearTimeout(taskTimer);taskTimer=setTimeout(()=>{if($("selMode").value!=="task")return;loadFreshPassage();currentPassage.last=note;showTaskInfo();$("typingInput").focus({preventScroll:true})},1500)}
 
 function loadFreshPassage(customText){clearTimeout(taskTimer);const mins=Number($("inpDur").value)||10;const lvSpec=P.getLevelSpec(currentLevel);if(customText){const clean=String(customText).replace(/\s+/g," ").trim();currentPassage={id:"drill-"+Date.now(),lang:curLang,level:lvSpec.passageLevel,topic:"Custom / Drill",text:clean,wordCount:B.countWords(clean)}}else if($("selMode").value==="task"){currentPassage=buildTask()}else if($("selMode").value==="practice"&&currentLevel<=3){const drillTxt=buildLevelDrillText(currentLevel,curLang,mins);if(drillTxt){currentPassage={id:"lv"+currentLevel+"-"+Date.now(),lang:curLang,level:"easy",topic:"Level "+currentLevel+": "+lvSpec.name,text:drillTxt,wordCount:B.countWords(drillTxt)}}else{currentPassage=B.buildPassageForDuration(curLang,lvSpec.passageLevel,mins,recentPassageIds,customPassages)}}else{currentPassage=B.buildPassageForDuration(curLang,lvSpec.passageLevel,mins,recentPassageIds,customPassages);if(currentPassage&&currentPassage.id){recentPassageIds.push(currentPassage.id);if(recentPassageIds.length>15)recentPassageIds=recentPassageIds.slice(-15)}}if(currentPassage&&currentPassage.text)currentPassage.text=currentPassage.text.replace(/\s+/g," ").trim();resetTestState();renderPassageBox();showTaskInfo()}
 
@@ -1062,9 +1060,9 @@ $("typingInput").addEventListener("input",handleTypingInput);
 
 $("typingInput").addEventListener("mouseup",()=>enforceCaretLock($("typingInput")));
 
-$("typingInput").addEventListener("paste",ev=>{if($("selMode").value==="exam"||$("ovBackspace").value!=="full")ev.preventDefault()});
+$("typingInput").addEventListener("paste",ev=>{if($("selMode").value==="exam"||$("selMode").value==="task"||$("ovBackspace").value!=="full")ev.preventDefault()});
 
-$("typingInput").addEventListener("drop",ev=>{if($("selMode").value==="exam"||$("ovBackspace").value!=="full")ev.preventDefault()});
+$("typingInput").addEventListener("drop",ev=>{if($("selMode").value==="exam"||$("selMode").value==="task"||$("ovBackspace").value!=="full")ev.preventDefault()});
 
 $("btnStart").addEventListener("click",()=>{$("typingInput").focus();startTestTimer()});
 
